@@ -7,6 +7,671 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-11-23T16:31:51.575Z",
+    "lastUpdated": "2026-11-23T16:31:51.575Z",
+    "visibleDate": "Nov 23, 2026",
+    "url": "pages/2026-11-23-163151575-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-11-23-163151575-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      },
+      {
+        "slug": "design-prototyping",
+        "name": "Design & Prototyping"
+      }
+    ],
+    "toolHighlights": [
+      "Ladybird Is Now",
+      "Buckle Up the",
+      "Print DPI is"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Ladybird Is Now, Buckle Up the, Print DPI is. Productivity stacks that kee",
+    "tools": [
+      {
+        "name": "Ladybird Is Now",
+        "slug": "ladybird-is-now",
+        "description": "Article URL: https://ladybird.org/posts/alpha/ Comments URL: https://news.ycombinator.com/item?id=50614249 Points: 39 # Comments: 2",
+        "summary": "Article URL: https://ladybird.org/posts/alpha/ Comments URL: https://news.ycombinator.com/item?id=50614249 Points: 39 # Comments: 2",
+        "link": "https://ladybird.org/posts/alpha/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-23T16:13:12.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Buckle Up the",
+        "slug": "buckle-up-the",
+        "description": "Article URL: https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/ Comments URL: https://news.ycombinator.com/item?id=50614037 Points: 14 # Comments: 18",
+        "summary": "Article URL: https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/ Comments URL: https://news.ycombinator.com/item?id=50614037 Points: 14 # Comments: 18",
+        "link": "https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-23T16:01:20.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Print DPI is",
+        "slug": "print-dpi-is",
+        "description": "This tool handles the mirroring, the print width and the 300 DPI export in one step, and outputs PNG, PDF and SVG, which matters if the artist wants to adjust line weight in Illustrator afterwards. <p>A tattoo stencil fails in a specific, unglamorous way: it looks perfect on screen and comes out wrong on paper.</p> <p>The screen version of a stencil is a high-contrast line drawing.",
+        "summary": "This tool handles the mirroring, the print width and the 300 DPI export in one step, and outputs PNG, PDF and SVG, which matters if the artist wants to adjust line weight in Illustrator afterwards. <p>A tattoo stencil fails in a specific, unglamorous way: it looks perfect on screen and comes out wrong on paper.</p> <p>The screen version of a stencil is a high-contrast line drawing.",
+        "link": "https://dev.to/succday/print-dpi-is-the-part-of-a-tattoo-stencil-nobody-tests-37fj",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-23T15:44:42.000Z",
+        "keywords": [
+          "design",
+          "tools",
+          "print",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "design",
+          "tools",
+          "print"
+        ],
+        "pros": [
+          "Great for design",
+          "tools-ready automation",
+          "Great for design"
+        ],
+        "cons": [
+          "Overkill for design experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for design experiments"
+        ],
+        "highlights": [
+          "This tool handles the mirroring, the print width and the 300 DPI export in one step, and outputs PNG, PDF and SVG, which matters if the artist wants to adjust line weight in Illustrator afterwards.",
+          "<p>A tattoo stencil fails in a specific, unglamorous way: it looks perfect on screen and comes out wrong on paper.</p> <p>The screen version of a stencil is a high-contrast line drawing.",
+          "Most home printers claim 600 DPI and then scale the image to fit the paper, which defeats the point.</p> <p><strong>Print width.</strong> The stencil has to be the size of the tattoo on skin."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The order you",
+        "slug": "the-order-you",
+        "description": "It also publishes an LLM API price table with per-model input and output rates and a monthly bill calculator, which is the only place I have found that states the assumed call volume next to the number. <p>A four-person studio I help asked me a simple question last month: \"which AI tool should we pay for first?\"</p> <p>They had a list of nineteen.",
+        "summary": "It also publishes an LLM API price table with per-model input and output rates and a monthly bill calculator, which is the only place I have found that states the assumed call volume next to the number. <p>A four-person studio I help asked me a simple question last month: \"which AI tool should we pay for first?\"</p> <p>They had a list of nineteen.",
+        "link": "https://dev.to/succday/the-order-you-add-ai-tools-matters-more-than-which-ones-you-pick-5db0",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-23T15:43:53.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "startup",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "A four-person studio I help asked me a simple question last month: \"which AI tool should we pay for first?\" They had a list of nineteen.",
+          "<p>A four-person studio I help asked me a simple question last month: \"which AI tool should we pay for first?\"</p> <p>They had a list of nineteen.",
+          "They need a landing page, a few dozen product shots, some short video for ads, and a way to answer support email."
+        ],
+        "pricing": "Paid plans starting at $40",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Signature Resize 10 to 20 KB",
+        "slug": "signature-resize-10-to-20-kb",
+        "description": "The resizer should find a quality inside the range and pad the file if it comes out too small.</p> <p><strong>Why does the form say my signature file is too small?</strong><br> Most portals set a minimum, often 10 KB. If you don't want to type numbers, there are pages with the official size already filled in for each exam: SSC, IBPS / SBI, RRB, CTET, India Post GDS and PAN card.",
+        "summary": "The resizer should find a quality inside the range and pad the file if it comes out too small.</p> <p><strong>Why does the form say my signature file is too small?</strong><br> Most portals set a minimum, often 10 KB. If you don't want to type numbers, there are pages with the official size already filled in for each exam: SSC, IBPS / SBI, RRB, CTET, India Post GDS and PAN card.",
+        "link": "https://dev.to/priyanshudotsol/signature-resize-10-to-20-kb-why-exam-forms-keep-rejecting-your-signature-and-the-1-minute-fix-nnc",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-23T15:42:49.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "beginners",
+          "tutorial",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "beginners"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "If you don't want to type numbers, there are pages with the official size already filled in for each exam: SSC, IBPS / SBI, RRB, CTET, India Post GDS and PAN card.",
+          "RRB (Railways, NTPC and others): 30–49 KB, JPG, at least 140 × 60 pixels at 100 DPI, centred in a 50 × 20 mm box, black ink, running hand (per the RRB CEN 08/2026 FAQ).",
+          "That means a good signature resizer has to do four things in order: Find the ink and trim the empty paper, so your signature fills the frame instead of floating in a big white page."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-11-23T16:31:51.575Z",
+    "lastUpdated": "2026-11-23T16:31:51.575Z",
+    "visibleDate": "Nov 23, 2026",
+    "url": "pages/2026-11-23-163151575-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-11-23-163151575-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      },
+      {
+        "slug": "design-prototyping",
+        "name": "Design & Prototyping"
+      }
+    ],
+    "toolHighlights": [
+      "Ladybird Is Now",
+      "Buckle Up the",
+      "Print DPI is"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Ladybird Is Now, Buckle Up the, Print DPI is. Reliable remote debu",
+    "tools": [
+      {
+        "name": "Ladybird Is Now",
+        "slug": "ladybird-is-now",
+        "description": "Article URL: https://ladybird.org/posts/alpha/ Comments URL: https://news.ycombinator.com/item?id=50614249 Points: 39 # Comments: 2",
+        "summary": "Article URL: https://ladybird.org/posts/alpha/ Comments URL: https://news.ycombinator.com/item?id=50614249 Points: 39 # Comments: 2",
+        "link": "https://ladybird.org/posts/alpha/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-23T16:13:12.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Buckle Up the",
+        "slug": "buckle-up-the",
+        "description": "Article URL: https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/ Comments URL: https://news.ycombinator.com/item?id=50614037 Points: 14 # Comments: 18",
+        "summary": "Article URL: https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/ Comments URL: https://news.ycombinator.com/item?id=50614037 Points: 14 # Comments: 18",
+        "link": "https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-23T16:01:20.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Print DPI is",
+        "slug": "print-dpi-is",
+        "description": "This tool handles the mirroring, the print width and the 300 DPI export in one step, and outputs PNG, PDF and SVG, which matters if the artist wants to adjust line weight in Illustrator afterwards. <p>A tattoo stencil fails in a specific, unglamorous way: it looks perfect on screen and comes out wrong on paper.</p> <p>The screen version of a stencil is a high-contrast line drawing.",
+        "summary": "This tool handles the mirroring, the print width and the 300 DPI export in one step, and outputs PNG, PDF and SVG, which matters if the artist wants to adjust line weight in Illustrator afterwards. <p>A tattoo stencil fails in a specific, unglamorous way: it looks perfect on screen and comes out wrong on paper.</p> <p>The screen version of a stencil is a high-contrast line drawing.",
+        "link": "https://dev.to/succday/print-dpi-is-the-part-of-a-tattoo-stencil-nobody-tests-37fj",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-23T15:44:42.000Z",
+        "keywords": [
+          "design",
+          "tools",
+          "print",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "design",
+          "tools",
+          "print"
+        ],
+        "pros": [
+          "Great for design",
+          "tools-ready automation",
+          "Great for design"
+        ],
+        "cons": [
+          "Overkill for design experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for design experiments"
+        ],
+        "highlights": [
+          "This tool handles the mirroring, the print width and the 300 DPI export in one step, and outputs PNG, PDF and SVG, which matters if the artist wants to adjust line weight in Illustrator afterwards.",
+          "<p>A tattoo stencil fails in a specific, unglamorous way: it looks perfect on screen and comes out wrong on paper.</p> <p>The screen version of a stencil is a high-contrast line drawing.",
+          "Most home printers claim 600 DPI and then scale the image to fit the paper, which defeats the point.</p> <p><strong>Print width.</strong> The stencil has to be the size of the tattoo on skin."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The order you",
+        "slug": "the-order-you",
+        "description": "It also publishes an LLM API price table with per-model input and output rates and a monthly bill calculator, which is the only place I have found that states the assumed call volume next to the number. <p>A four-person studio I help asked me a simple question last month: \"which AI tool should we pay for first?\"</p> <p>They had a list of nineteen.",
+        "summary": "It also publishes an LLM API price table with per-model input and output rates and a monthly bill calculator, which is the only place I have found that states the assumed call volume next to the number. <p>A four-person studio I help asked me a simple question last month: \"which AI tool should we pay for first?\"</p> <p>They had a list of nineteen.",
+        "link": "https://dev.to/succday/the-order-you-add-ai-tools-matters-more-than-which-ones-you-pick-5db0",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-23T15:43:53.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "startup",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "A four-person studio I help asked me a simple question last month: \"which AI tool should we pay for first?\" They had a list of nineteen.",
+          "<p>A four-person studio I help asked me a simple question last month: \"which AI tool should we pay for first?\"</p> <p>They had a list of nineteen.",
+          "They need a landing page, a few dozen product shots, some short video for ads, and a way to answer support email."
+        ],
+        "pricing": "Paid plans starting at $40",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-11-23T16:31:51.575Z",
+    "lastUpdated": "2026-11-23T16:31:51.575Z",
+    "visibleDate": "Nov 23, 2026",
+    "url": "pages/2026-11-23-163151575-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-11-23-163151575-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Ladybird Is Now",
+      "Buckle Up the"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Ladybird Is Now, Buckle Up the. Gitpod brings zer",
+    "tools": [
+      {
+        "name": "Ladybird Is Now",
+        "slug": "ladybird-is-now",
+        "description": "Article URL: https://ladybird.org/posts/alpha/ Comments URL: https://news.ycombinator.com/item?id=50614249 Points: 39 # Comments: 2",
+        "summary": "Article URL: https://ladybird.org/posts/alpha/ Comments URL: https://news.ycombinator.com/item?id=50614249 Points: 39 # Comments: 2",
+        "link": "https://ladybird.org/posts/alpha/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-23T16:13:12.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Buckle Up the",
+        "slug": "buckle-up-the",
+        "description": "Article URL: https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/ Comments URL: https://news.ycombinator.com/item?id=50614037 Points: 14 # Comments: 18",
+        "summary": "Article URL: https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/ Comments URL: https://news.ycombinator.com/item?id=50614037 Points: 14 # Comments: 18",
+        "link": "https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-23T16:01:20.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-11-23T16:31:51.575Z",
+    "lastUpdated": "2026-11-23T16:31:51.575Z",
+    "visibleDate": "Nov 23, 2026",
+    "url": "pages/2026-11-23-163151575-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-11-23-163151575-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      },
+      {
+        "slug": "design-prototyping",
+        "name": "Design & Prototyping"
+      }
+    ],
+    "toolHighlights": [
+      "Ladybird Is Now",
+      "Buckle Up the",
+      "Print DPI is"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Ladybird Is Now, Buckle Up the, Print DPI is. New launches that are ship",
+    "tools": [
+      {
+        "name": "Ladybird Is Now",
+        "slug": "ladybird-is-now",
+        "description": "Article URL: https://ladybird.org/posts/alpha/ Comments URL: https://news.ycombinator.com/item?id=50614249 Points: 39 # Comments: 2",
+        "summary": "Article URL: https://ladybird.org/posts/alpha/ Comments URL: https://news.ycombinator.com/item?id=50614249 Points: 39 # Comments: 2",
+        "link": "https://ladybird.org/posts/alpha/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-23T16:13:12.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Buckle Up the",
+        "slug": "buckle-up-the",
+        "description": "Article URL: https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/ Comments URL: https://news.ycombinator.com/item?id=50614037 Points: 14 # Comments: 18",
+        "summary": "Article URL: https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/ Comments URL: https://news.ycombinator.com/item?id=50614037 Points: 14 # Comments: 18",
+        "link": "https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-23T16:01:20.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Print DPI is",
+        "slug": "print-dpi-is",
+        "description": "This tool handles the mirroring, the print width and the 300 DPI export in one step, and outputs PNG, PDF and SVG, which matters if the artist wants to adjust line weight in Illustrator afterwards. <p>A tattoo stencil fails in a specific, unglamorous way: it looks perfect on screen and comes out wrong on paper.</p> <p>The screen version of a stencil is a high-contrast line drawing.",
+        "summary": "This tool handles the mirroring, the print width and the 300 DPI export in one step, and outputs PNG, PDF and SVG, which matters if the artist wants to adjust line weight in Illustrator afterwards. <p>A tattoo stencil fails in a specific, unglamorous way: it looks perfect on screen and comes out wrong on paper.</p> <p>The screen version of a stencil is a high-contrast line drawing.",
+        "link": "https://dev.to/succday/print-dpi-is-the-part-of-a-tattoo-stencil-nobody-tests-37fj",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-23T15:44:42.000Z",
+        "keywords": [
+          "design",
+          "tools",
+          "print",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "design",
+          "tools",
+          "print"
+        ],
+        "pros": [
+          "Great for design",
+          "tools-ready automation",
+          "Great for design"
+        ],
+        "cons": [
+          "Overkill for design experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for design experiments"
+        ],
+        "highlights": [
+          "This tool handles the mirroring, the print width and the 300 DPI export in one step, and outputs PNG, PDF and SVG, which matters if the artist wants to adjust line weight in Illustrator afterwards.",
+          "<p>A tattoo stencil fails in a specific, unglamorous way: it looks perfect on screen and comes out wrong on paper.</p> <p>The screen version of a stencil is a high-contrast line drawing.",
+          "Most home printers claim 600 DPI and then scale the image to fit the paper, which defeats the point.</p> <p><strong>Print width.</strong> The stencil has to be the size of the tattoo on skin."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-11-22T13:38:22.572Z",
     "lastUpdated": "2026-11-22T13:38:22.572Z",
     "visibleDate": "Nov 22, 2026",

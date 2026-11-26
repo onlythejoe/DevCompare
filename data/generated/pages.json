@@ -7,6 +7,683 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-11-26T15:50:54.002Z",
+    "lastUpdated": "2026-11-26T15:50:54.002Z",
+    "visibleDate": "Nov 26, 2026",
+    "url": "pages/2026-11-26-155054002-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-11-26-155054002-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Evaluate",
+      "ToolSewa – 160+",
+      "How to Search"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include How to Evaluate, ToolSewa – 160+, How to Search. Productivity stacks that ",
+    "tools": [
+      {
+        "name": "How to Evaluate",
+        "slug": "how-to-evaluate",
+        "description": "If you start from a general box, you will spend the first several generations restating constraints that a scene-specific tool can already hold.</p> <p>Organize your AI image generation tools by output contract. Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+        "summary": "If you start from a general box, you will spend the first several generations restating constraints that a scene-specific tool can already hold.</p> <p>Organize your AI image generation tools by output contract. Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+        "link": "https://dev.to/jay_pixbloom/how-to-evaluate-ai-image-generation-tools-for-real-production-jobs-3g97",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:38:34.000Z",
+        "keywords": [
+          "ai",
+          "tools",
+          "ecommerce",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "tools",
+          "ecommerce"
+        ],
+        "pros": [
+          "Great for ai",
+          "tools-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "They need a white-background product shot, an Amazon main image, a poster, a social cover, a coloring page, or a restored family photo that will hold up in a listing or a campaign.",
+          "Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+          "There is an e-commerce set workflow that takes one real product photo and produces a white-background main image, a lifestyle scene, a detail close-up, and an alternate angle."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "ToolSewa – 160+",
+        "slug": "toolsewa-160",
+        "description": "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device.",
+        "summary": "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device.",
+        "link": "https://dev.to/roman_reigns_e9c81e890139/toolsewa-160-free-online-tools-for-everyday-tasks-4e8k",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:37:41.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "opensource",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "opensource"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Search",
+        "slug": "how-to-search",
+        "description": "Fuzzy matching trades precision for speed: a short query gives loose matches, and a longer, specific string narrows faster.</p> <p>The sidebar filter is a view, not a saved query, and clearing it returns the full tree. It ranks fuzzy matches and covers more than the sidebar filter: a request can surface through its name, URL, or description, and environments share the list, so context switching needs no separate dialog.",
+        "summary": "Fuzzy matching trades precision for speed: a short query gives loose matches, and a longer, specific string narrows faster.</p> <p>The sidebar filter is a view, not a saved query, and clearing it returns the full tree. It ranks fuzzy matches and covers more than the sidebar filter: a request can surface through its name, URL, or description, and environments share the list, so context switching needs no separate dialog.",
+        "link": "https://dev.to/jeff_pdc/how-to-search-requests-inside-an-insomnia-collection-59c4",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:30:31.000Z",
+        "keywords": [
+          "api",
+          "testing",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "api",
+          "testing",
+          "tools"
+        ],
+        "pros": [
+          "Great for api",
+          "testing-ready automation",
+          "Great for api"
+        ],
+        "cons": [
+          "Overkill for api experiments",
+          "Needs extra setup for testing workflows",
+          "Overkill for api experiments"
+        ],
+        "highlights": [
+          "If you compare tools for keeping a large API workspace navigable, Powerduck keeps request lookup and the actions on that request in one window instead of behind a separate search screen.",
+          "Press Shift+Cmd+F on Mac (Ctrl+Shift+F on Windows and Linux) to focus the sidebar filter and narrow the current tree to matching names without leaving the collection.",
+          "Press Shift+Cmd+F on Mac (Ctrl+Shift+F on Windows and Linux) to focus the sidebar filter and narrow the current tree to matching names without leaving the collection."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The Notch Is",
+        "slug": "the-notch-is",
+        "description": "<a href=\"https://github.com/swiftbar/SwiftBar\" rel=\"noopener noreferrer\">SwiftBar</a> turns any shell script into a menu bar item: name the file like <code>ci-status.5m.sh</code> and it reruns every five minutes. So the real question isn't \"which menu bar apps are good?\" It's \"which ones deserve one of the few visible slots?\" Here's how I'd fill a developer's menu bar in 2026, starting with the app that makes room for the rest.",
+        "summary": "<a href=\"https://github.com/swiftbar/SwiftBar\" rel=\"noopener noreferrer\">SwiftBar</a> turns any shell script into a menu bar item: name the file like <code>ci-status.5m.sh</code> and it reruns every five minutes. So the real question isn't \"which menu bar apps are good?\" It's \"which ones deserve one of the few visible slots?\" Here's how I'd fill a developer's menu bar in 2026, starting with the app that makes room for the rest.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/the-notch-is-hiding-your-menu-bar-icons-9-mac-menu-bar-apps-developers-should-keep-visible-in-2026-2gbf",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:19:21.000Z",
+        "keywords": [
+          "macos",
+          "productivity",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for macos",
+          "productivity-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "<a href=\"https://keepingyouawake.app/\" rel=\"noopener noreferrer\">KeepingYouAwake</a> keeps the Mac awake with one click, for preset durations, and can turn itself off when the battery runs low.",
+          "MeetingBar shows your current or next meeting in the menu bar and joins it in one click, with links detected for 50+ services like Google Meet, Zoom and Teams.",
+          "The base app is free; a one-time Hand Mirror Plus adds a Mic Check, a resizable always-on-top window and a Notch Trigger."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why I built",
+        "slug": "why-i-built",
+        "description": "If Pinterest served a 1080p file, that is what you get; many videos are 720p, and a higher resolution is kept only when Pinterest actually published that file.</p> <p>A public Pin is not automatically free to reuse. You copy a public Pinterest Pin or a pin.it link, paste it into the box, and download the file Pinterest already published: an MP4 for a video, a still image, or a GIF when that is the source.",
+        "summary": "If Pinterest served a 1080p file, that is what you get; many videos are 720p, and a higher resolution is kept only when Pinterest actually published that file.</p> <p>A public Pin is not automatically free to reuse. You copy a public Pinterest Pin or a pin.it link, paste it into the box, and download the file Pinterest already published: an MP4 for a video, a still image, or a GIF when that is the source.",
+        "link": "https://dev.to/luci_pvd/why-i-built-pintrestvideodl-a-simple-pinterest-video-downloader-2cj1",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:15:48.000Z",
+        "keywords": [
+          "pinterest",
+          "video",
+          "webdev",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "pinterest",
+          "video",
+          "webdev"
+        ],
+        "pros": [
+          "Great for pinterest",
+          "video-ready automation",
+          "Great for pinterest"
+        ],
+        "cons": [
+          "Overkill for pinterest experiments",
+          "Needs extra setup for video workflows",
+          "Overkill for pinterest experiments"
+        ],
+        "highlights": [
+          "You copy a public Pinterest Pin or a pin.it link, paste it into the box, and download the file Pinterest already published: an MP4 for a video, a still image, or a GIF when that is the source.",
+          "If Pinterest served a 1080p file, that is what you get; many videos are 720p, and a higher resolution is kept only when Pinterest actually published that file.",
+          "The site never asks for a Pinterest username or password and cannot open secret boards or private Pins."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-11-26T15:50:54.002Z",
+    "lastUpdated": "2026-11-26T15:50:54.002Z",
+    "visibleDate": "Nov 26, 2026",
+    "url": "pages/2026-11-26-155054002-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-11-26-155054002-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Evaluate",
+      "ToolSewa – 160+",
+      "How to Search"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include How to Evaluate, ToolSewa – 160+, How to Search. Reliable remote d",
+    "tools": [
+      {
+        "name": "How to Evaluate",
+        "slug": "how-to-evaluate",
+        "description": "If you start from a general box, you will spend the first several generations restating constraints that a scene-specific tool can already hold.</p> <p>Organize your AI image generation tools by output contract. Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+        "summary": "If you start from a general box, you will spend the first several generations restating constraints that a scene-specific tool can already hold.</p> <p>Organize your AI image generation tools by output contract. Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+        "link": "https://dev.to/jay_pixbloom/how-to-evaluate-ai-image-generation-tools-for-real-production-jobs-3g97",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:38:34.000Z",
+        "keywords": [
+          "ai",
+          "tools",
+          "ecommerce",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "tools",
+          "ecommerce"
+        ],
+        "pros": [
+          "Great for ai",
+          "tools-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "They need a white-background product shot, an Amazon main image, a poster, a social cover, a coloring page, or a restored family photo that will hold up in a listing or a campaign.",
+          "Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+          "There is an e-commerce set workflow that takes one real product photo and produces a white-background main image, a lifestyle scene, a detail close-up, and an alternate angle."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "ToolSewa – 160+",
+        "slug": "toolsewa-160",
+        "description": "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device.",
+        "summary": "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device.",
+        "link": "https://dev.to/roman_reigns_e9c81e890139/toolsewa-160-free-online-tools-for-everyday-tasks-4e8k",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:37:41.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "opensource",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "opensource"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Search",
+        "slug": "how-to-search",
+        "description": "Fuzzy matching trades precision for speed: a short query gives loose matches, and a longer, specific string narrows faster.</p> <p>The sidebar filter is a view, not a saved query, and clearing it returns the full tree. It ranks fuzzy matches and covers more than the sidebar filter: a request can surface through its name, URL, or description, and environments share the list, so context switching needs no separate dialog.",
+        "summary": "Fuzzy matching trades precision for speed: a short query gives loose matches, and a longer, specific string narrows faster.</p> <p>The sidebar filter is a view, not a saved query, and clearing it returns the full tree. It ranks fuzzy matches and covers more than the sidebar filter: a request can surface through its name, URL, or description, and environments share the list, so context switching needs no separate dialog.",
+        "link": "https://dev.to/jeff_pdc/how-to-search-requests-inside-an-insomnia-collection-59c4",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:30:31.000Z",
+        "keywords": [
+          "api",
+          "testing",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "api",
+          "testing",
+          "tools"
+        ],
+        "pros": [
+          "Great for api",
+          "testing-ready automation",
+          "Great for api"
+        ],
+        "cons": [
+          "Overkill for api experiments",
+          "Needs extra setup for testing workflows",
+          "Overkill for api experiments"
+        ],
+        "highlights": [
+          "If you compare tools for keeping a large API workspace navigable, Powerduck keeps request lookup and the actions on that request in one window instead of behind a separate search screen.",
+          "Press Shift+Cmd+F on Mac (Ctrl+Shift+F on Windows and Linux) to focus the sidebar filter and narrow the current tree to matching names without leaving the collection.",
+          "Press Shift+Cmd+F on Mac (Ctrl+Shift+F on Windows and Linux) to focus the sidebar filter and narrow the current tree to matching names without leaving the collection."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The Notch Is",
+        "slug": "the-notch-is",
+        "description": "<a href=\"https://github.com/swiftbar/SwiftBar\" rel=\"noopener noreferrer\">SwiftBar</a> turns any shell script into a menu bar item: name the file like <code>ci-status.5m.sh</code> and it reruns every five minutes. So the real question isn't \"which menu bar apps are good?\" It's \"which ones deserve one of the few visible slots?\" Here's how I'd fill a developer's menu bar in 2026, starting with the app that makes room for the rest.",
+        "summary": "<a href=\"https://github.com/swiftbar/SwiftBar\" rel=\"noopener noreferrer\">SwiftBar</a> turns any shell script into a menu bar item: name the file like <code>ci-status.5m.sh</code> and it reruns every five minutes. So the real question isn't \"which menu bar apps are good?\" It's \"which ones deserve one of the few visible slots?\" Here's how I'd fill a developer's menu bar in 2026, starting with the app that makes room for the rest.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/the-notch-is-hiding-your-menu-bar-icons-9-mac-menu-bar-apps-developers-should-keep-visible-in-2026-2gbf",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:19:21.000Z",
+        "keywords": [
+          "macos",
+          "productivity",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for macos",
+          "productivity-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "<a href=\"https://keepingyouawake.app/\" rel=\"noopener noreferrer\">KeepingYouAwake</a> keeps the Mac awake with one click, for preset durations, and can turn itself off when the battery runs low.",
+          "MeetingBar shows your current or next meeting in the menu bar and joins it in one click, with links detected for 50+ services like Google Meet, Zoom and Teams.",
+          "The base app is free; a one-time Hand Mirror Plus adds a Mic Check, a resizable always-on-top window and a Notch Trigger."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-11-26T15:50:54.002Z",
+    "lastUpdated": "2026-11-26T15:50:54.002Z",
+    "visibleDate": "Nov 26, 2026",
+    "url": "pages/2026-11-26-155054002-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-11-26-155054002-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Evaluate",
+      "ToolSewa – 160+"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include How to Evaluate, ToolSewa – 160+. Gitpod brings z",
+    "tools": [
+      {
+        "name": "How to Evaluate",
+        "slug": "how-to-evaluate",
+        "description": "If you start from a general box, you will spend the first several generations restating constraints that a scene-specific tool can already hold.</p> <p>Organize your AI image generation tools by output contract. Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+        "summary": "If you start from a general box, you will spend the first several generations restating constraints that a scene-specific tool can already hold.</p> <p>Organize your AI image generation tools by output contract. Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+        "link": "https://dev.to/jay_pixbloom/how-to-evaluate-ai-image-generation-tools-for-real-production-jobs-3g97",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:38:34.000Z",
+        "keywords": [
+          "ai",
+          "tools",
+          "ecommerce",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "tools",
+          "ecommerce"
+        ],
+        "pros": [
+          "Great for ai",
+          "tools-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "They need a white-background product shot, an Amazon main image, a poster, a social cover, a coloring page, or a restored family photo that will hold up in a listing or a campaign.",
+          "Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+          "There is an e-commerce set workflow that takes one real product photo and produces a white-background main image, a lifestyle scene, a detail close-up, and an alternate angle."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "ToolSewa – 160+",
+        "slug": "toolsewa-160",
+        "description": "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device.",
+        "summary": "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device.",
+        "link": "https://dev.to/roman_reigns_e9c81e890139/toolsewa-160-free-online-tools-for-everyday-tasks-4e8k",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:37:41.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "opensource",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "opensource"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-11-26T15:50:54.002Z",
+    "lastUpdated": "2026-11-26T15:50:54.002Z",
+    "visibleDate": "Nov 26, 2026",
+    "url": "pages/2026-11-26-155054002-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-11-26-155054002-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Evaluate",
+      "ToolSewa – 160+",
+      "How to Search"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include How to Evaluate, ToolSewa – 160+, How to Search. New launches that are s",
+    "tools": [
+      {
+        "name": "How to Evaluate",
+        "slug": "how-to-evaluate",
+        "description": "If you start from a general box, you will spend the first several generations restating constraints that a scene-specific tool can already hold.</p> <p>Organize your AI image generation tools by output contract. Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+        "summary": "If you start from a general box, you will spend the first several generations restating constraints that a scene-specific tool can already hold.</p> <p>Organize your AI image generation tools by output contract. Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+        "link": "https://dev.to/jay_pixbloom/how-to-evaluate-ai-image-generation-tools-for-real-production-jobs-3g97",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:38:34.000Z",
+        "keywords": [
+          "ai",
+          "tools",
+          "ecommerce",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "tools",
+          "ecommerce"
+        ],
+        "pros": [
+          "Great for ai",
+          "tools-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "They need a white-background product shot, an Amazon main image, a poster, a social cover, a coloring page, or a restored family photo that will hold up in a listing or a campaign.",
+          "Unused capacity sits in a plan you did not need, and auto-renew is easy to forget.</p> <p>A pay-per-image credit model is easier to reason about for occasional or campaign-based work.",
+          "There is an e-commerce set workflow that takes one real product photo and produces a white-background main image, a lifestyle scene, a detail close-up, and an alternate angle."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "ToolSewa – 160+",
+        "slug": "toolsewa-160",
+        "description": "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device.",
+        "summary": "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device.",
+        "link": "https://dev.to/roman_reigns_e9c81e890139/toolsewa-160-free-online-tools-for-everyday-tasks-4e8k",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:37:41.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "opensource",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "opensource"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "ToolSewa is a free collection of 160+ online tools for everyday tasks — no signup, no cost, and your files never leave your device."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Search",
+        "slug": "how-to-search",
+        "description": "Fuzzy matching trades precision for speed: a short query gives loose matches, and a longer, specific string narrows faster.</p> <p>The sidebar filter is a view, not a saved query, and clearing it returns the full tree. It ranks fuzzy matches and covers more than the sidebar filter: a request can surface through its name, URL, or description, and environments share the list, so context switching needs no separate dialog.",
+        "summary": "Fuzzy matching trades precision for speed: a short query gives loose matches, and a longer, specific string narrows faster.</p> <p>The sidebar filter is a view, not a saved query, and clearing it returns the full tree. It ranks fuzzy matches and covers more than the sidebar filter: a request can surface through its name, URL, or description, and environments share the list, so context switching needs no separate dialog.",
+        "link": "https://dev.to/jeff_pdc/how-to-search-requests-inside-an-insomnia-collection-59c4",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-26T15:30:31.000Z",
+        "keywords": [
+          "api",
+          "testing",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "api",
+          "testing",
+          "tools"
+        ],
+        "pros": [
+          "Great for api",
+          "testing-ready automation",
+          "Great for api"
+        ],
+        "cons": [
+          "Overkill for api experiments",
+          "Needs extra setup for testing workflows",
+          "Overkill for api experiments"
+        ],
+        "highlights": [
+          "If you compare tools for keeping a large API workspace navigable, Powerduck keeps request lookup and the actions on that request in one window instead of behind a separate search screen.",
+          "Press Shift+Cmd+F on Mac (Ctrl+Shift+F on Windows and Linux) to focus the sidebar filter and narrow the current tree to matching names without leaving the collection.",
+          "Press Shift+Cmd+F on Mac (Ctrl+Shift+F on Windows and Linux) to focus the sidebar filter and narrow the current tree to matching names without leaving the collection."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-11-25T16:10:53.430Z",
     "lastUpdated": "2026-11-25T16:10:53.430Z",
     "visibleDate": "Nov 25, 2026",

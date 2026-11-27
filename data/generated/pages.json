@@ -7,6 +7,667 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-11-27T15:39:12.343Z",
+    "lastUpdated": "2026-11-27T15:39:12.343Z",
+    "visibleDate": "Nov 27, 2026",
+    "url": "pages/2026-11-27-153912343-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-11-27-153912343-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "API Docs Hosting Cost at Scale",
+      "GPT 6.2 Astra",
+      "Show HN"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include API Docs Hosting Cost at Scale, GPT 6.2 Astra, Show HN. Productivity stack",
+    "tools": [
+      {
+        "name": "API Docs Hosting Cost at Scale",
+        "slug": "api-docs-hosting-cost-at-scale",
+        "description": "One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use. One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use.",
+        "summary": "One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use. One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use.",
+        "link": "https://dev.to/jeff_pdc/api-docs-hosting-cost-at-scale-what-drives-the-bill-3j81",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-27T15:30:31.000Z",
+        "keywords": [
+          "api",
+          "saas",
+          "tools",
+          "programming",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "api",
+          "saas",
+          "tools"
+        ],
+        "pros": [
+          "Great for api",
+          "saas-ready automation",
+          "Great for api"
+        ],
+        "cons": [
+          "Overkill for api experiments",
+          "Needs extra setup for saas workflows",
+          "Overkill for api experiments"
+        ],
+        "highlights": [
+          "A repository host may publish a soft monthly cap without a service contract.</p> <p>Docs fit this model well because a page is a few text and script requests, not a video stream.",
+          "The bill that grows with scale comes from three other lines: editor seats or hosted projects, reader AI usage, and the engineering hours you spend if you self-host.",
+          "One vendor bills by project with unlimited editors, readers, and Git contributors, while others keep a seat count for the web editor and charge per editor above the quota."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "GPT 6.2 Astra",
+        "slug": "gpt-6-2-astra",
+        "description": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 5 # Comments: 1",
+        "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 5 # Comments: 1",
+        "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+        "source": "Hacker News",
+        "isoDate": "2026-11-27T15:03:17.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Show HN",
+        "slug": "show-hn",
+        "description": "trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+        "summary": "trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+        "link": "https://bouncemarket.minhanhday.com/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-27T15:01:50.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "drop"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [
+          "trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+          "I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+          "Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Stanford Physicist Uses",
+        "slug": "stanford-physicist-uses",
+        "description": "Article URL: https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/ Comments URL: https://news.ycombinator.com/item?id=50667664 Points: 6 # Comments: 1",
+        "summary": "Article URL: https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/ Comments URL: https://news.ycombinator.com/item?id=50667664 Points: 6 # Comments: 1",
+        "link": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-27T14:55:57.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Reading a paycheck",
+        "slug": "reading-a-paycheck",
+        "description": "An estimate that admits its limits is more useful than a confident number built on invented inputs.</p> <h2> The check that actually works </h2> <p>If your own paycheck looks wrong, don't start with the net pay. Most of the time, the stub is right and the surprise is just a deduction you forgot about — a 401(k) increase from open enrolment, a new health premium, a one-off garnishment.</p> <p>A paycheck is not one number.",
+        "summary": "An estimate that admits its limits is more useful than a confident number built on invented inputs.</p> <h2> The check that actually works </h2> <p>If your own paycheck looks wrong, don't start with the net pay. Most of the time, the stub is right and the surprise is just a deduction you forgot about — a 401(k) increase from open enrolment, a new health premium, a one-off garnishment.</p> <p>A paycheck is not one number.",
+        "link": "https://dev.to/mobeenahmedgondal/reading-a-paycheck-gross-taxable-wages-and-why-they-never-match-2oii",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-27T14:50:19.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "showdev",
+          "javascript",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "showdev"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "It is a short chain of numbers, each one feeding the next, and once you can read the chain, the gap between gross and net stops feeling like a mystery and starts looking like arithmetic.",
+          "It is a short chain of numbers, each one feeding the next, and once you can read the chain, the gap between gross and net stops feeling like a mystery and starts looking like arithmetic.</p>",
+          "Most of the time, the stub is right and the surprise is just a deduction you forgot about — a 401(k) increase from open enrolment, a new health premium, a one-off garnishment."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-11-27T15:39:12.343Z",
+    "lastUpdated": "2026-11-27T15:39:12.343Z",
+    "visibleDate": "Nov 27, 2026",
+    "url": "pages/2026-11-27-153912343-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-11-27-153912343-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "API Docs Hosting Cost at Scale",
+      "GPT 6.2 Astra",
+      "Show HN"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include API Docs Hosting Cost at Scale, GPT 6.2 Astra, Show HN. Reliable r",
+    "tools": [
+      {
+        "name": "API Docs Hosting Cost at Scale",
+        "slug": "api-docs-hosting-cost-at-scale",
+        "description": "One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use. One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use.",
+        "summary": "One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use. One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use.",
+        "link": "https://dev.to/jeff_pdc/api-docs-hosting-cost-at-scale-what-drives-the-bill-3j81",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-27T15:30:31.000Z",
+        "keywords": [
+          "api",
+          "saas",
+          "tools",
+          "programming",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "api",
+          "saas",
+          "tools"
+        ],
+        "pros": [
+          "Great for api",
+          "saas-ready automation",
+          "Great for api"
+        ],
+        "cons": [
+          "Overkill for api experiments",
+          "Needs extra setup for saas workflows",
+          "Overkill for api experiments"
+        ],
+        "highlights": [
+          "A repository host may publish a soft monthly cap without a service contract.</p> <p>Docs fit this model well because a page is a few text and script requests, not a video stream.",
+          "The bill that grows with scale comes from three other lines: editor seats or hosted projects, reader AI usage, and the engineering hours you spend if you self-host.",
+          "One vendor bills by project with unlimited editors, readers, and Git contributors, while others keep a seat count for the web editor and charge per editor above the quota."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "GPT 6.2 Astra",
+        "slug": "gpt-6-2-astra",
+        "description": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 5 # Comments: 1",
+        "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 5 # Comments: 1",
+        "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+        "source": "Hacker News",
+        "isoDate": "2026-11-27T15:03:17.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Show HN",
+        "slug": "show-hn",
+        "description": "trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+        "summary": "trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+        "link": "https://bouncemarket.minhanhday.com/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-27T15:01:50.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "drop"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [
+          "trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+          "I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+          "Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Stanford Physicist Uses",
+        "slug": "stanford-physicist-uses",
+        "description": "Article URL: https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/ Comments URL: https://news.ycombinator.com/item?id=50667664 Points: 6 # Comments: 1",
+        "summary": "Article URL: https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/ Comments URL: https://news.ycombinator.com/item?id=50667664 Points: 6 # Comments: 1",
+        "link": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-27T14:55:57.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-11-27T15:39:12.343Z",
+    "lastUpdated": "2026-11-27T15:39:12.343Z",
+    "visibleDate": "Nov 27, 2026",
+    "url": "pages/2026-11-27-153912343-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-11-27-153912343-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "API Docs Hosting Cost at Scale",
+      "GPT 6.2 Astra"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include API Docs Hosting Cost at Scale, GPT 6.2 Astra. Gi",
+    "tools": [
+      {
+        "name": "API Docs Hosting Cost at Scale",
+        "slug": "api-docs-hosting-cost-at-scale",
+        "description": "One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use. One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use.",
+        "summary": "One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use. One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use.",
+        "link": "https://dev.to/jeff_pdc/api-docs-hosting-cost-at-scale-what-drives-the-bill-3j81",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-27T15:30:31.000Z",
+        "keywords": [
+          "api",
+          "saas",
+          "tools",
+          "programming",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "api",
+          "saas",
+          "tools"
+        ],
+        "pros": [
+          "Great for api",
+          "saas-ready automation",
+          "Great for api"
+        ],
+        "cons": [
+          "Overkill for api experiments",
+          "Needs extra setup for saas workflows",
+          "Overkill for api experiments"
+        ],
+        "highlights": [
+          "A repository host may publish a soft monthly cap without a service contract.</p> <p>Docs fit this model well because a page is a few text and script requests, not a video stream.",
+          "The bill that grows with scale comes from three other lines: editor seats or hosted projects, reader AI usage, and the engineering hours you spend if you self-host.",
+          "One vendor bills by project with unlimited editors, readers, and Git contributors, while others keep a seat count for the web editor and charge per editor above the quota."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "GPT 6.2 Astra",
+        "slug": "gpt-6-2-astra",
+        "description": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 5 # Comments: 1",
+        "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 5 # Comments: 1",
+        "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+        "source": "Hacker News",
+        "isoDate": "2026-11-27T15:03:17.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-11-27T15:39:12.343Z",
+    "lastUpdated": "2026-11-27T15:39:12.343Z",
+    "visibleDate": "Nov 27, 2026",
+    "url": "pages/2026-11-27-153912343-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-11-27-153912343-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "API Docs Hosting Cost at Scale",
+      "GPT 6.2 Astra",
+      "Show HN"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include API Docs Hosting Cost at Scale, GPT 6.2 Astra, Show HN. New launches tha",
+    "tools": [
+      {
+        "name": "API Docs Hosting Cost at Scale",
+        "slug": "api-docs-hosting-cost-at-scale",
+        "description": "One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use. One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use.",
+        "summary": "One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use. One host treats static requests as free and unlimited with hundreds of builds a month, another meters bandwidth in a shared credit pool, and a third bundles fixed transfer but limits that tier to non-commercial use.",
+        "link": "https://dev.to/jeff_pdc/api-docs-hosting-cost-at-scale-what-drives-the-bill-3j81",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-27T15:30:31.000Z",
+        "keywords": [
+          "api",
+          "saas",
+          "tools",
+          "programming",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "api",
+          "saas",
+          "tools"
+        ],
+        "pros": [
+          "Great for api",
+          "saas-ready automation",
+          "Great for api"
+        ],
+        "cons": [
+          "Overkill for api experiments",
+          "Needs extra setup for saas workflows",
+          "Overkill for api experiments"
+        ],
+        "highlights": [
+          "A repository host may publish a soft monthly cap without a service contract.</p> <p>Docs fit this model well because a page is a few text and script requests, not a video stream.",
+          "The bill that grows with scale comes from three other lines: editor seats or hosted projects, reader AI usage, and the engineering hours you spend if you self-host.",
+          "One vendor bills by project with unlimited editors, readers, and Git contributors, while others keep a seat count for the web editor and charge per editor above the quota."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "GPT 6.2 Astra",
+        "slug": "gpt-6-2-astra",
+        "description": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 5 # Comments: 1",
+        "summary": "Article URL: https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical Comments URL: https://news.ycombinator.com/item?id=50667744 Points: 5 # Comments: 1",
+        "link": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+        "source": "Hacker News",
+        "isoDate": "2026-11-27T15:03:17.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Show HN",
+        "slug": "show-hn",
+        "description": "trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+        "summary": "trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer. I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+        "link": "https://bouncemarket.minhanhday.com/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-27T15:01:50.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "drop"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [
+          "trade on where it lands.<p>I made this game! Some technical details:<p>The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+          "I made this game! Some technical details: The entire drop of the ball is simulated server-side, then streamed to each client as server-sent events with a small buffer.",
+          "Every drop is deterministic from its starting position, so rounds can be replayed exactly for later analysis, but tiny variations in starting position can change the ultimate outcome."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-11-26T15:50:54.002Z",
     "lastUpdated": "2026-11-26T15:50:54.002Z",
     "visibleDate": "Nov 26, 2026",

@@ -7,6 +7,687 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-11-28T14:34:49.402Z",
+    "lastUpdated": "2026-11-28T14:34:49.402Z",
+    "visibleDate": "Nov 28, 2026",
+    "url": "pages/2026-11-28-143449402-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-11-28-143449402-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "6 Free Printable",
+      "What the Genspark",
+      "CodeStilt 1.2.0"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include 6 Free Printable, What the Genspark, CodeStilt 1.2.0. Productivity stacks ",
+    "tools": [
+      {
+        "name": "6 Free Printable",
+        "slug": "6-free-printable",
+        "description": "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p> /r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+        "summary": "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p> /r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+        "link": "https://dev.to/asura_the_7638583a9fe782d/6-free-printable-speech-therapy-german-logopadie-autism-social-story-pdfs-a4-us-letter-4ahf",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:18:27.000Z",
+        "keywords": [
+          "a11y",
+          "education",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "a11y",
+          "education",
+          "tools"
+        ],
+        "pros": [
+          "Great for a11y",
+          "education-ready automation",
+          "Great for a11y"
+        ],
+        "cons": [
+          "Overkill for a11y experiments",
+          "Needs extra setup for education workflows",
+          "Overkill for a11y experiments"
+        ],
+        "highlights": [
+          "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p>",
+          "/r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+          "Create Your Own Custom Cards or Print Your Existing Images Already have your own images?"
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "What the Genspark",
+        "slug": "what-the-genspark",
+        "description": "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations. That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+        "summary": "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations. That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+        "link": "https://dev.to/franklinai/what-the-genspark-voice-pad-adds-to-voice-driven-computer-workflows-2639",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:14:14.000Z",
+        "keywords": [
+          "hardware",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "hardware",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for hardware",
+          "productivity-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations.",
+          "That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+          "A five-button interface for voice-driven computer actions The Genspark Voice Pad is a handheld device that combines voice input with programmable computer shortcuts."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "CodeStilt 1.2.0",
+        "slug": "codestilt-1-2-0",
+        "description": "Privacy: Code sent to your computer is wiped from our server as soon as your computer has</p> <p>Read the full post on <a href=\"https://codestilt.com/changelog\" rel=\"noopener noreferrer\">codestilt.com</a>.</p> Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+        "summary": "Privacy: Code sent to your computer is wiped from our server as soon as your computer has</p> <p>Read the full post on <a href=\"https://codestilt.com/changelog\" rel=\"noopener noreferrer\">codestilt.com</a>.</p> Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+        "link": "https://dev.to/codestilt/codestilt-120-4bai",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:04:34.000Z",
+        "keywords": [
+          "ai",
+          "programming",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "programming",
+          "productivity"
+        ],
+        "pros": [
+          "Great for ai",
+          "programming-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+          "Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+          "Privacy: Code sent to your computer is wiped from our server as soon as your computer has Read the full post on codestilt.com."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Kindle’s higher prices",
+        "slug": "kindle-s-higher-prices",
+        "description": "The tempting reading is that returning page-turn buttons define this generation; that misses the more consequential change: user-replaceable batteries make keeping the device a stronger alternative to replacing it. Its listed battery-life claim remains “Up to 12 weeks.” The $250 Signature Edition adds an aluminum enclosure, but loses the wireless charging included in its 2024 predecessor.",
+        "summary": "The tempting reading is that returning page-turn buttons define this generation; that misses the more consequential change: user-replaceable batteries make keeping the device a stronger alternative to replacing it. Its listed battery-life claim remains “Up to 12 weeks.” The $250 Signature Edition adds an aluminum enclosure, but loses the wireless charging included in its 2024 predecessor.",
+        "link": "https://dev.to/siftsignal/kindles-higher-prices-make-repairability-matter-more-than-the-upgrade-3g3b",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:00:37.000Z",
+        "keywords": [
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity",
+          "paperwhite"
+        ],
+        "useCases": [
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "pros": [
+          "Great for tools",
+          "dev-ready automation",
+          "Great for tools"
+        ],
+        "cons": [
+          "Overkill for tools experiments",
+          "Needs extra setup for dev workflows",
+          "Overkill for tools experiments"
+        ],
+        "highlights": [
+          "Its listed battery-life claim remains “Up to 12 weeks.” The $250 Signature Edition adds an aluminum enclosure, but loses the wireless charging included in its 2024 predecessor.",
+          "Ars reports that both the Paperwhite and basic Kindle now have user-replaceable batteries, partly to comply with right-to-repair regulations taking effect in some countries.",
+          "Its listed battery-life claim remains “Up to 12 weeks.”</p> <p>The $250 Signature Edition adds an aluminum enclosure, but loses the wireless charging included in its 2024 predecessor."
+        ],
+        "pricing": "Paid plans starting at $160",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "FCC approves 1M",
+        "slug": "fcc-approves-1m",
+        "description": "Article URL: https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/ Comments URL: https://news.ycombinator.com/item?id=50677340 Points: 17 # Comments: 16",
+        "summary": "Article URL: https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/ Comments URL: https://news.ycombinator.com/item?id=50677340 Points: 17 # Comments: 16",
+        "link": "https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/",
+        "source": "Hacker News",
+        "isoDate": "2026-11-28T13:21:21.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-11-28T14:34:49.402Z",
+    "lastUpdated": "2026-11-28T14:34:49.402Z",
+    "visibleDate": "Nov 28, 2026",
+    "url": "pages/2026-11-28-143449402-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-11-28-143449402-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "6 Free Printable",
+      "What the Genspark",
+      "CodeStilt 1.2.0"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include 6 Free Printable, What the Genspark, CodeStilt 1.2.0. Reliable rem",
+    "tools": [
+      {
+        "name": "6 Free Printable",
+        "slug": "6-free-printable",
+        "description": "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p> /r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+        "summary": "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p> /r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+        "link": "https://dev.to/asura_the_7638583a9fe782d/6-free-printable-speech-therapy-german-logopadie-autism-social-story-pdfs-a4-us-letter-4ahf",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:18:27.000Z",
+        "keywords": [
+          "a11y",
+          "education",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "a11y",
+          "education",
+          "tools"
+        ],
+        "pros": [
+          "Great for a11y",
+          "education-ready automation",
+          "Great for a11y"
+        ],
+        "cons": [
+          "Overkill for a11y experiments",
+          "Needs extra setup for education workflows",
+          "Overkill for a11y experiments"
+        ],
+        "highlights": [
+          "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p>",
+          "/r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+          "Create Your Own Custom Cards or Print Your Existing Images Already have your own images?"
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "What the Genspark",
+        "slug": "what-the-genspark",
+        "description": "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations. That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+        "summary": "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations. That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+        "link": "https://dev.to/franklinai/what-the-genspark-voice-pad-adds-to-voice-driven-computer-workflows-2639",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:14:14.000Z",
+        "keywords": [
+          "hardware",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "hardware",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for hardware",
+          "productivity-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations.",
+          "That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+          "A five-button interface for voice-driven computer actions The Genspark Voice Pad is a handheld device that combines voice input with programmable computer shortcuts."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "CodeStilt 1.2.0",
+        "slug": "codestilt-1-2-0",
+        "description": "Privacy: Code sent to your computer is wiped from our server as soon as your computer has</p> <p>Read the full post on <a href=\"https://codestilt.com/changelog\" rel=\"noopener noreferrer\">codestilt.com</a>.</p> Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+        "summary": "Privacy: Code sent to your computer is wiped from our server as soon as your computer has</p> <p>Read the full post on <a href=\"https://codestilt.com/changelog\" rel=\"noopener noreferrer\">codestilt.com</a>.</p> Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+        "link": "https://dev.to/codestilt/codestilt-120-4bai",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:04:34.000Z",
+        "keywords": [
+          "ai",
+          "programming",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "programming",
+          "productivity"
+        ],
+        "pros": [
+          "Great for ai",
+          "programming-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+          "Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+          "Privacy: Code sent to your computer is wiped from our server as soon as your computer has Read the full post on codestilt.com."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Kindle’s higher prices",
+        "slug": "kindle-s-higher-prices",
+        "description": "The tempting reading is that returning page-turn buttons define this generation; that misses the more consequential change: user-replaceable batteries make keeping the device a stronger alternative to replacing it. Its listed battery-life claim remains “Up to 12 weeks.” The $250 Signature Edition adds an aluminum enclosure, but loses the wireless charging included in its 2024 predecessor.",
+        "summary": "The tempting reading is that returning page-turn buttons define this generation; that misses the more consequential change: user-replaceable batteries make keeping the device a stronger alternative to replacing it. Its listed battery-life claim remains “Up to 12 weeks.” The $250 Signature Edition adds an aluminum enclosure, but loses the wireless charging included in its 2024 predecessor.",
+        "link": "https://dev.to/siftsignal/kindles-higher-prices-make-repairability-matter-more-than-the-upgrade-3g3b",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:00:37.000Z",
+        "keywords": [
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity",
+          "paperwhite"
+        ],
+        "useCases": [
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "pros": [
+          "Great for tools",
+          "dev-ready automation",
+          "Great for tools"
+        ],
+        "cons": [
+          "Overkill for tools experiments",
+          "Needs extra setup for dev workflows",
+          "Overkill for tools experiments"
+        ],
+        "highlights": [
+          "Its listed battery-life claim remains “Up to 12 weeks.” The $250 Signature Edition adds an aluminum enclosure, but loses the wireless charging included in its 2024 predecessor.",
+          "Ars reports that both the Paperwhite and basic Kindle now have user-replaceable batteries, partly to comply with right-to-repair regulations taking effect in some countries.",
+          "Its listed battery-life claim remains “Up to 12 weeks.”</p> <p>The $250 Signature Edition adds an aluminum enclosure, but loses the wireless charging included in its 2024 predecessor."
+        ],
+        "pricing": "Paid plans starting at $160",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-11-28T14:34:49.402Z",
+    "lastUpdated": "2026-11-28T14:34:49.402Z",
+    "visibleDate": "Nov 28, 2026",
+    "url": "pages/2026-11-28-143449402-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-11-28-143449402-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "6 Free Printable",
+      "What the Genspark"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include 6 Free Printable, What the Genspark. Gitpod bring",
+    "tools": [
+      {
+        "name": "6 Free Printable",
+        "slug": "6-free-printable",
+        "description": "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p> /r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+        "summary": "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p> /r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+        "link": "https://dev.to/asura_the_7638583a9fe782d/6-free-printable-speech-therapy-german-logopadie-autism-social-story-pdfs-a4-us-letter-4ahf",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:18:27.000Z",
+        "keywords": [
+          "a11y",
+          "education",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "a11y",
+          "education",
+          "tools"
+        ],
+        "pros": [
+          "Great for a11y",
+          "education-ready automation",
+          "Great for a11y"
+        ],
+        "cons": [
+          "Overkill for a11y experiments",
+          "Needs extra setup for education workflows",
+          "Overkill for a11y experiments"
+        ],
+        "highlights": [
+          "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p>",
+          "/r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+          "Create Your Own Custom Cards or Print Your Existing Images Already have your own images?"
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "What the Genspark",
+        "slug": "what-the-genspark",
+        "description": "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations. That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+        "summary": "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations. That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+        "link": "https://dev.to/franklinai/what-the-genspark-voice-pad-adds-to-voice-driven-computer-workflows-2639",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:14:14.000Z",
+        "keywords": [
+          "hardware",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "hardware",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for hardware",
+          "productivity-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations.",
+          "That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+          "A five-button interface for voice-driven computer actions The Genspark Voice Pad is a handheld device that combines voice input with programmable computer shortcuts."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-11-28T14:34:49.402Z",
+    "lastUpdated": "2026-11-28T14:34:49.402Z",
+    "visibleDate": "Nov 28, 2026",
+    "url": "pages/2026-11-28-143449402-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-11-28-143449402-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "6 Free Printable",
+      "What the Genspark",
+      "CodeStilt 1.2.0"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include 6 Free Printable, What the Genspark, CodeStilt 1.2.0. New launches that ",
+    "tools": [
+      {
+        "name": "6 Free Printable",
+        "slug": "6-free-printable",
+        "description": "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p> /r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+        "summary": "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p> /r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+        "link": "https://dev.to/asura_the_7638583a9fe782d/6-free-printable-speech-therapy-german-logopadie-autism-social-story-pdfs-a4-us-letter-4ahf",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:18:27.000Z",
+        "keywords": [
+          "a11y",
+          "education",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "a11y",
+          "education",
+          "tools"
+        ],
+        "pros": [
+          "Great for a11y",
+          "education-ready automation",
+          "Great for a11y"
+        ],
+        "cons": [
+          "Overkill for a11y experiments",
+          "Needs extra setup for education workflows",
+          "Overkill for a11y experiments"
+        ],
+        "highlights": [
+          "<code>/r/</code>, <code>/l/</code>, minimal pairs <code>p/b</code>, <code>k/g</code>) or classroom visual schedules would save you the most prep time next?</p>",
+          "/r/, /l/, minimal pairs p/b, k/g) or classroom visual schedules would save you the most prep time next?",
+          "Create Your Own Custom Cards or Print Your Existing Images Already have your own images?"
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "What the Genspark",
+        "slug": "what-the-genspark",
+        "description": "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations. That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+        "summary": "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations. That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+        "link": "https://dev.to/franklinai/what-the-genspark-voice-pad-adds-to-voice-driven-computer-workflows-2639",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:14:14.000Z",
+        "keywords": [
+          "hardware",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "hardware",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for hardware",
+          "productivity-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "Operating systems already offer voice typing, AI tools can rewrite text, shortcut hardware can launch applications, and meeting software can record conversations.",
+          "That may be useful for people who frequently switch between apps or need to dictate quietly, but the source does not provide independent benchmarks or a comparison with competing hardware.",
+          "A five-button interface for voice-driven computer actions The Genspark Voice Pad is a handheld device that combines voice input with programmable computer shortcuts."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "CodeStilt 1.2.0",
+        "slug": "codestilt-1-2-0",
+        "description": "Privacy: Code sent to your computer is wiped from our server as soon as your computer has</p> <p>Read the full post on <a href=\"https://codestilt.com/changelog\" rel=\"noopener noreferrer\">codestilt.com</a>.</p> Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+        "summary": "Privacy: Code sent to your computer is wiped from our server as soon as your computer has</p> <p>Read the full post on <a href=\"https://codestilt.com/changelog\" rel=\"noopener noreferrer\">codestilt.com</a>.</p> Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+        "link": "https://dev.to/codestilt/codestilt-120-4bai",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-28T14:04:34.000Z",
+        "keywords": [
+          "ai",
+          "programming",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "programming",
+          "productivity"
+        ],
+        "pros": [
+          "Great for ai",
+          "programming-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+          "Web: New home screen: choose the computer under Start on, Add a computer, Connect GitHub; Lighter design across the app; Connect GitHub works with any GitHub app setup.",
+          "Privacy: Code sent to your computer is wiped from our server as soon as your computer has Read the full post on codestilt.com."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-11-27T15:39:12.343Z",
     "lastUpdated": "2026-11-27T15:39:12.343Z",
     "visibleDate": "Nov 27, 2026",

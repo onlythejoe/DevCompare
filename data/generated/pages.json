@@ -7,6 +7,656 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-11-29T14:36:01.704Z",
+    "lastUpdated": "2026-11-29T14:36:01.704Z",
+    "visibleDate": "Nov 29, 2026",
+    "url": "pages/2026-11-29-143601704-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-11-29-143601704-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Google account banned",
+      "Crowdsourcing AI Agents",
+      "Super Script Runner v1.1.2"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Google account banned, Crowdsourcing AI Agents, Super Script Runner v1.1.2",
+    "tools": [
+      {
+        "name": "Google account banned",
+        "slug": "google-account-banned",
+        "description": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 50 # Comments: 13",
+        "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 50 # Comments: 13",
+        "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "source": "Hacker News",
+        "isoDate": "2026-11-29T14:01:07.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Crowdsourcing AI Agents",
+        "slug": "crowdsourcing-ai-agents",
+        "description": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 22 # Comments: 13",
+        "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 22 # Comments: 13",
+        "link": "https://pequalnp.com/pnp",
+        "source": "Hacker News",
+        "isoDate": "2026-11-29T13:43:04.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Super Script Runner v1.1.2",
+        "slug": "super-script-runner-v1-1-2",
+        "description": "100% Local Execution: Removed background remote script auto-updating to strictly follow Chrome Web Store security policies — no external code fetching, everything stays strictly local in your browser. Quick setup tip: Since v1.1.2 runs on Chrome's native userScripts API, make sure to toggle \"Allow user scripts\" ON in the extension's Details page (chrome://extensions -> Details) after installing or updating.",
+        "summary": "100% Local Execution: Removed background remote script auto-updating to strictly follow Chrome Web Store security policies — no external code fetching, everything stays strictly local in your browser. Quick setup tip: Since v1.1.2 runs on Chrome's native userScripts API, make sure to toggle \"Allow user scripts\" ON in the extension's Details page (chrome://extensions -> Details) after installing or updating.",
+        "link": "https://dev.to/lunsy/super-script-runner-v112-clean-ad-free-userscript-manager-native-mv3-3poh",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-29T13:39:34.000Z",
+        "keywords": [
+          "javascript",
+          "showdev",
+          "software",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "javascript",
+          "showdev",
+          "software"
+        ],
+        "pros": [
+          "Great for javascript",
+          "showdev-ready automation",
+          "Great for javascript"
+        ],
+        "cons": [
+          "Overkill for javascript experiments",
+          "Needs extra setup for showdev workflows",
+          "Overkill for javascript experiments"
+        ],
+        "highlights": [
+          "Hey everyone! Quick update on Super Script Runner — a lightweight, ad-free userscript manager I built as a clean alternative to bloated tools like Ace Script.",
+          "Zero Ads & Zero Tracking: No telemetry, no injected ads, and no hidden network requests."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Choosing media formats",
+        "slug": "choosing-media-formats",
+        "description": "Use ffprobe on the local file and store the JSON report alongside it: ffprobe -v error -show_format -show_streams -of json \"archive-copy.mp4\" > \"archive-copy.ffprobe.json\" Check these fields: Video. YouTube’s help page describes downloading your own uploads as MP4 at 720p or 360p, depending on the video size, and points to Google Takeout for exporting all your uploads.",
+        "summary": "Use ffprobe on the local file and store the JSON report alongside it: ffprobe -v error -show_format -show_streams -of json \"archive-copy.mp4\" > \"archive-copy.ffprobe.json\" Check these fields: Video. YouTube’s help page describes downloading your own uploads as MP4 at 720p or 360p, depending on the video size, and points to Google Takeout for exporting all your uploads.",
+        "link": "https://dev.to/yu_zhao_77cc49fce75f2bcca/choosing-media-formats-before-archiving-your-own-videos-500k",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-29T13:36:47.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "tutorial",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "tutorial"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Use ffprobe on the local file and store the JSON report alongside it: ffprobe -v error -show_format -show_streams -of json \"archive-copy.mp4\" > \"archive-copy.ffprobe.json\" Check these fields: Video.",
+          "A copy from a publishing platform may have been re-encoded, and changing its file extension or converting it to a larger frame size cannot recover lost detail.",
+          "YouTube’s help page describes downloading your own uploads as MP4 at 720p or 360p, depending on the video size, and points to Google Takeout for exporting all your uploads."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "GitHub Copilot alternatives for Mac in 2026",
+        "slug": "github-copilot-alternatives-for-mac-in-2026",
+        "description": "Zed </h3> <p><a href=\"https://zed.dev/pricing\" rel=\"noopener noreferrer\">Zed</a> is a fast native editor that's free forever if you bring your own API keys or plug in external agents like Claude Agent and Codex CLI. TokenBar is a macOS 14+ menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place, so you can see which tool still has room before starting a long task.",
+        "summary": "Zed </h3> <p><a href=\"https://zed.dev/pricing\" rel=\"noopener noreferrer\">Zed</a> is a fast native editor that's free forever if you bring your own API keys or plug in external agents like Claude Agent and Codex CLI. TokenBar is a macOS 14+ menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place, so you can see which tool still has room before starting a long task.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/github-copilot-alternatives-for-mac-in-2026-8-ai-coding-tools-id-try-from-cursor-and-zed-to-2pk2",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-29T13:22:29.000Z",
+        "keywords": [
+          "ai",
+          "macos",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "macos",
+          "productivity"
+        ],
+        "pros": [
+          "Great for ai",
+          "macos-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for macos workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "TokenBar is a macOS 14+ menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place, so you can see which tool still has room before starting a long task.",
+          "If you used Gemini Code Assist on a personal account, note that its IDE extensions and Gemini CLI stopped serving consumer tiers on June 18, 2026; Google points those users to Antigravity.",
+          "Windsurf </h3> <p><a href=\"https://windsurf.com/pricing\" rel=\"noopener noreferrer\">Windsurf</a> gives you unlimited Tab completions and inline edits on the free plan, plus a light agent quota."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": "https://github.com?ref=XXXX"
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-11-29T14:36:01.704Z",
+    "lastUpdated": "2026-11-29T14:36:01.704Z",
+    "visibleDate": "Nov 29, 2026",
+    "url": "pages/2026-11-29-143601704-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-11-29-143601704-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Google account banned",
+      "Crowdsourcing AI Agents",
+      "Super Script Runner v1.1.2"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Google account banned, Crowdsourcing AI Agents, Super Script Runne",
+    "tools": [
+      {
+        "name": "Google account banned",
+        "slug": "google-account-banned",
+        "description": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 50 # Comments: 13",
+        "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 50 # Comments: 13",
+        "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "source": "Hacker News",
+        "isoDate": "2026-11-29T14:01:07.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Crowdsourcing AI Agents",
+        "slug": "crowdsourcing-ai-agents",
+        "description": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 22 # Comments: 13",
+        "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 22 # Comments: 13",
+        "link": "https://pequalnp.com/pnp",
+        "source": "Hacker News",
+        "isoDate": "2026-11-29T13:43:04.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Super Script Runner v1.1.2",
+        "slug": "super-script-runner-v1-1-2",
+        "description": "100% Local Execution: Removed background remote script auto-updating to strictly follow Chrome Web Store security policies — no external code fetching, everything stays strictly local in your browser. Quick setup tip: Since v1.1.2 runs on Chrome's native userScripts API, make sure to toggle \"Allow user scripts\" ON in the extension's Details page (chrome://extensions -> Details) after installing or updating.",
+        "summary": "100% Local Execution: Removed background remote script auto-updating to strictly follow Chrome Web Store security policies — no external code fetching, everything stays strictly local in your browser. Quick setup tip: Since v1.1.2 runs on Chrome's native userScripts API, make sure to toggle \"Allow user scripts\" ON in the extension's Details page (chrome://extensions -> Details) after installing or updating.",
+        "link": "https://dev.to/lunsy/super-script-runner-v112-clean-ad-free-userscript-manager-native-mv3-3poh",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-29T13:39:34.000Z",
+        "keywords": [
+          "javascript",
+          "showdev",
+          "software",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "javascript",
+          "showdev",
+          "software"
+        ],
+        "pros": [
+          "Great for javascript",
+          "showdev-ready automation",
+          "Great for javascript"
+        ],
+        "cons": [
+          "Overkill for javascript experiments",
+          "Needs extra setup for showdev workflows",
+          "Overkill for javascript experiments"
+        ],
+        "highlights": [
+          "Hey everyone! Quick update on Super Script Runner — a lightweight, ad-free userscript manager I built as a clean alternative to bloated tools like Ace Script.",
+          "Zero Ads & Zero Tracking: No telemetry, no injected ads, and no hidden network requests."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Choosing media formats",
+        "slug": "choosing-media-formats",
+        "description": "Use ffprobe on the local file and store the JSON report alongside it: ffprobe -v error -show_format -show_streams -of json \"archive-copy.mp4\" > \"archive-copy.ffprobe.json\" Check these fields: Video. YouTube’s help page describes downloading your own uploads as MP4 at 720p or 360p, depending on the video size, and points to Google Takeout for exporting all your uploads.",
+        "summary": "Use ffprobe on the local file and store the JSON report alongside it: ffprobe -v error -show_format -show_streams -of json \"archive-copy.mp4\" > \"archive-copy.ffprobe.json\" Check these fields: Video. YouTube’s help page describes downloading your own uploads as MP4 at 720p or 360p, depending on the video size, and points to Google Takeout for exporting all your uploads.",
+        "link": "https://dev.to/yu_zhao_77cc49fce75f2bcca/choosing-media-formats-before-archiving-your-own-videos-500k",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-29T13:36:47.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "tutorial",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "tutorial"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Use ffprobe on the local file and store the JSON report alongside it: ffprobe -v error -show_format -show_streams -of json \"archive-copy.mp4\" > \"archive-copy.ffprobe.json\" Check these fields: Video.",
+          "A copy from a publishing platform may have been re-encoded, and changing its file extension or converting it to a larger frame size cannot recover lost detail.",
+          "YouTube’s help page describes downloading your own uploads as MP4 at 720p or 360p, depending on the video size, and points to Google Takeout for exporting all your uploads."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-11-29T14:36:01.704Z",
+    "lastUpdated": "2026-11-29T14:36:01.704Z",
+    "visibleDate": "Nov 29, 2026",
+    "url": "pages/2026-11-29-143601704-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-11-29-143601704-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Google account banned",
+      "Crowdsourcing AI Agents"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Google account banned, Crowdsourcing AI Agents. G",
+    "tools": [
+      {
+        "name": "Google account banned",
+        "slug": "google-account-banned",
+        "description": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 50 # Comments: 13",
+        "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 50 # Comments: 13",
+        "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "source": "Hacker News",
+        "isoDate": "2026-11-29T14:01:07.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Crowdsourcing AI Agents",
+        "slug": "crowdsourcing-ai-agents",
+        "description": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 22 # Comments: 13",
+        "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 22 # Comments: 13",
+        "link": "https://pequalnp.com/pnp",
+        "source": "Hacker News",
+        "isoDate": "2026-11-29T13:43:04.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-11-29T14:36:01.704Z",
+    "lastUpdated": "2026-11-29T14:36:01.704Z",
+    "visibleDate": "Nov 29, 2026",
+    "url": "pages/2026-11-29-143601704-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-11-29-143601704-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Google account banned",
+      "Crowdsourcing AI Agents",
+      "Super Script Runner v1.1.2"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Google account banned, Crowdsourcing AI Agents, Super Script Runner v1.1",
+    "tools": [
+      {
+        "name": "Google account banned",
+        "slug": "google-account-banned",
+        "description": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 50 # Comments: 13",
+        "summary": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 50 # Comments: 13",
+        "link": "https://twitter.com/complex_maths/status/2126864616538165581",
+        "source": "Hacker News",
+        "isoDate": "2026-11-29T14:01:07.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Crowdsourcing AI Agents",
+        "slug": "crowdsourcing-ai-agents",
+        "description": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 22 # Comments: 13",
+        "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 22 # Comments: 13",
+        "link": "https://pequalnp.com/pnp",
+        "source": "Hacker News",
+        "isoDate": "2026-11-29T13:43:04.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Super Script Runner v1.1.2",
+        "slug": "super-script-runner-v1-1-2",
+        "description": "100% Local Execution: Removed background remote script auto-updating to strictly follow Chrome Web Store security policies — no external code fetching, everything stays strictly local in your browser. Quick setup tip: Since v1.1.2 runs on Chrome's native userScripts API, make sure to toggle \"Allow user scripts\" ON in the extension's Details page (chrome://extensions -> Details) after installing or updating.",
+        "summary": "100% Local Execution: Removed background remote script auto-updating to strictly follow Chrome Web Store security policies — no external code fetching, everything stays strictly local in your browser. Quick setup tip: Since v1.1.2 runs on Chrome's native userScripts API, make sure to toggle \"Allow user scripts\" ON in the extension's Details page (chrome://extensions -> Details) after installing or updating.",
+        "link": "https://dev.to/lunsy/super-script-runner-v112-clean-ad-free-userscript-manager-native-mv3-3poh",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-29T13:39:34.000Z",
+        "keywords": [
+          "javascript",
+          "showdev",
+          "software",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "javascript",
+          "showdev",
+          "software"
+        ],
+        "pros": [
+          "Great for javascript",
+          "showdev-ready automation",
+          "Great for javascript"
+        ],
+        "cons": [
+          "Overkill for javascript experiments",
+          "Needs extra setup for showdev workflows",
+          "Overkill for javascript experiments"
+        ],
+        "highlights": [
+          "Hey everyone! Quick update on Super Script Runner — a lightweight, ad-free userscript manager I built as a clean alternative to bloated tools like Ace Script.",
+          "Zero Ads & Zero Tracking: No telemetry, no injected ads, and no hidden network requests."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-11-28T14:34:49.402Z",
     "lastUpdated": "2026-11-28T14:34:49.402Z",
     "visibleDate": "Nov 28, 2026",

@@ -7,6 +7,687 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-11-30T17:28:55.085Z",
+    "lastUpdated": "2026-11-30T17:28:55.085Z",
+    "visibleDate": "Nov 30, 2026",
+    "url": "pages/2026-11-30-172855085-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-11-30-172855085-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "8 Unpopular Opinions",
+      "Upgrade a Local",
+      "Why Copying an"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include 8 Unpopular Opinions, Upgrade a Local, Why Copying an. Productivity stacks",
+    "tools": [
+      {
+        "name": "8 Unpopular Opinions",
+        "slug": "8-unpopular-opinions",
+        "description": "TokenBar is a menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place (the screenshot above is its Codex view, with session and weekly usage and time until reset). Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+        "summary": "TokenBar is a menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place (the screenshot above is its Codex view, with session and weekly usage and time until reset). Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/8-unpopular-opinions-about-ai-coding-in-2026-and-the-mac-tool-id-pair-with-each-from-claude-code-gn2",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:23:28.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "macos",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "macos"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+          "In Claude Code, plan mode (press Shift+Tab until the status bar says plan mode is on, or start with claude --permission-mode plan) makes it read and propose a plan with no edits until you approve.",
+          "Most AI coding advice in 2026 boils down to \"get a bigger model and a bigger plan.\" I think most of the wins are in the boring stuff around the model, and I'd happily defend that in the comments."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Upgrade a Local",
+        "slug": "upgrade-a-local",
+        "description": "The risk is that a new model changes small behaviors your tools rely on: whether it returns valid JSON, follows a diff-only instruction, handles an unfamiliar file, or declines to invent a missing API. Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+        "summary": "The risk is that a new model changes small behaviors your tools rely on: whether it returns valid JSON, follows a diff-only instruction, handles an unfamiliar file, or declines to invent a missing API. Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+        "link": "https://dev.to/pavelespitia/upgrade-a-local-coding-model-without-breaking-your-workflow-4nnp",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:07:07.000Z",
+        "keywords": [
+          "ai",
+          "llm",
+          "softwaredevelopment",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "llm",
+          "softwaredevelopment"
+        ],
+        "pros": [
+          "Great for ai",
+          "llm-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for llm workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+          "One compact table works well: Task Pass rule Current Candidate Notes JSON output Parses and matches required keys Pass/fail Pass/fail No extra text?",
+          "Keep the old model available until the candidate has passed the tasks in the environment where it will run.</p> <p>Templates, quantization, context windows, and tool behavior can change results too."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why Copying an",
+        "slug": "why-copying-an",
+        "description": "That's a quick way to find bugs.</p> <h2> Wrapping up </h2> <p>Emojis look like a tiny feature, but they touch input handling, text encoding, fonts, and UX all at once. It has all 1,923 standard Unicode emojis (Emoji 18.0), split into the usual groups like smileys, animals, food, travel, objects, symbols, and flags.",
+        "summary": "That's a quick way to find bugs.</p> <h2> Wrapping up </h2> <p>Emojis look like a tiny feature, but they touch input handling, text encoding, fonts, and UX all at once. It has all 1,923 standard Unicode emojis (Emoji 18.0), split into the usual groups like smileys, animals, food, travel, objects, symbols, and flags.",
+        "link": "https://dev.to/parimalmakes/why-copying-an-emoji-is-still-harder-than-it-should-be-24p8",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:05:43.000Z",
+        "keywords": [
+          "productivity",
+          "showdev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "productivity",
+          "showdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "showdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for showdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "That's a quick way to find bugs.</p> <h2> Wrapping up </h2> <p>Emojis look like a tiny feature, but they touch input handling, text encoding, fonts, and UX all at once.",
+          "It has all 1,923 standard Unicode emojis (Emoji 18.0), split into the usual groups like smileys, animals, food, travel, objects, symbols, and flags.",
+          "I opened a new tab, searched \"pleading face emoji\", clicked the first result, scrolled past an ad, and copied it.</p> <p>That took about 40 seconds."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why I Never",
+        "slug": "why-i-never",
+        "description": "resolve.php now returns real status codes instead of a 200 for everything: a 400 when the pasted link is not a supported platform, a 502 when the provider failed to resolve it, and a 503 when the provider is busy. And the support messages I used to get, the angry ones that said \"your downloader does not work\", have almost disappeared, because the page already told them the truth before they clicked.",
+        "summary": "resolve.php now returns real status codes instead of a 200 for everything: a 400 when the pasted link is not a supported platform, a 502 when the provider failed to resolve it, and a 503 when the provider is busy. And the support messages I used to get, the angry ones that said \"your downloader does not work\", have almost disappeared, because the page already told them the truth before they clicked.",
+        "link": "https://dev.to/mobeenahmedgondal/why-i-never-promise-a-download-will-work-19li",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T16:49:38.000Z",
+        "keywords": [
+          "php",
+          "webdev",
+          "showdev",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "php",
+          "webdev",
+          "showdev"
+        ],
+        "pros": [
+          "Great for php",
+          "webdev-ready automation",
+          "Great for php"
+        ],
+        "cons": [
+          "Overkill for php experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for php experiments"
+        ],
+        "highlights": [
+          "It sends the link to a third-party provider API, which fetches the page, works out where the media file lives, and hands back a direct file URL.",
+          "And the support messages I used to get, the angry ones that said \"your downloader does not work\", have almost disappeared, because the page already told them the truth before they clicked.",
+          "It sends the link to a third-party provider API, which fetches the page, works out where the media file lives, and hands back a direct file URL."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Tech Lost Its",
+        "slug": "tech-lost-its",
+        "description": "Article URL: https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct Comments URL: https://news.ycombinator.com/item?id=50702056 Points: 26 # Comments: 23",
+        "summary": "Article URL: https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct Comments URL: https://news.ycombinator.com/item?id=50702056 Points: 26 # Comments: 23",
+        "link": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
+        "source": "Hacker News",
+        "isoDate": "2026-11-30T16:37:44.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-11-30T17:28:55.085Z",
+    "lastUpdated": "2026-11-30T17:28:55.085Z",
+    "visibleDate": "Nov 30, 2026",
+    "url": "pages/2026-11-30-172855085-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-11-30-172855085-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "8 Unpopular Opinions",
+      "Upgrade a Local",
+      "Why Copying an"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include 8 Unpopular Opinions, Upgrade a Local, Why Copying an. Reliable re",
+    "tools": [
+      {
+        "name": "8 Unpopular Opinions",
+        "slug": "8-unpopular-opinions",
+        "description": "TokenBar is a menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place (the screenshot above is its Codex view, with session and weekly usage and time until reset). Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+        "summary": "TokenBar is a menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place (the screenshot above is its Codex view, with session and weekly usage and time until reset). Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/8-unpopular-opinions-about-ai-coding-in-2026-and-the-mac-tool-id-pair-with-each-from-claude-code-gn2",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:23:28.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "macos",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "macos"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+          "In Claude Code, plan mode (press Shift+Tab until the status bar says plan mode is on, or start with claude --permission-mode plan) makes it read and propose a plan with no edits until you approve.",
+          "Most AI coding advice in 2026 boils down to \"get a bigger model and a bigger plan.\" I think most of the wins are in the boring stuff around the model, and I'd happily defend that in the comments."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Upgrade a Local",
+        "slug": "upgrade-a-local",
+        "description": "The risk is that a new model changes small behaviors your tools rely on: whether it returns valid JSON, follows a diff-only instruction, handles an unfamiliar file, or declines to invent a missing API. Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+        "summary": "The risk is that a new model changes small behaviors your tools rely on: whether it returns valid JSON, follows a diff-only instruction, handles an unfamiliar file, or declines to invent a missing API. Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+        "link": "https://dev.to/pavelespitia/upgrade-a-local-coding-model-without-breaking-your-workflow-4nnp",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:07:07.000Z",
+        "keywords": [
+          "ai",
+          "llm",
+          "softwaredevelopment",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "llm",
+          "softwaredevelopment"
+        ],
+        "pros": [
+          "Great for ai",
+          "llm-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for llm workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+          "One compact table works well: Task Pass rule Current Candidate Notes JSON output Parses and matches required keys Pass/fail Pass/fail No extra text?",
+          "Keep the old model available until the candidate has passed the tasks in the environment where it will run.</p> <p>Templates, quantization, context windows, and tool behavior can change results too."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why Copying an",
+        "slug": "why-copying-an",
+        "description": "That's a quick way to find bugs.</p> <h2> Wrapping up </h2> <p>Emojis look like a tiny feature, but they touch input handling, text encoding, fonts, and UX all at once. It has all 1,923 standard Unicode emojis (Emoji 18.0), split into the usual groups like smileys, animals, food, travel, objects, symbols, and flags.",
+        "summary": "That's a quick way to find bugs.</p> <h2> Wrapping up </h2> <p>Emojis look like a tiny feature, but they touch input handling, text encoding, fonts, and UX all at once. It has all 1,923 standard Unicode emojis (Emoji 18.0), split into the usual groups like smileys, animals, food, travel, objects, symbols, and flags.",
+        "link": "https://dev.to/parimalmakes/why-copying-an-emoji-is-still-harder-than-it-should-be-24p8",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:05:43.000Z",
+        "keywords": [
+          "productivity",
+          "showdev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "productivity",
+          "showdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "showdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for showdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "That's a quick way to find bugs.</p> <h2> Wrapping up </h2> <p>Emojis look like a tiny feature, but they touch input handling, text encoding, fonts, and UX all at once.",
+          "It has all 1,923 standard Unicode emojis (Emoji 18.0), split into the usual groups like smileys, animals, food, travel, objects, symbols, and flags.",
+          "I opened a new tab, searched \"pleading face emoji\", clicked the first result, scrolled past an ad, and copied it.</p> <p>That took about 40 seconds."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why I Never",
+        "slug": "why-i-never",
+        "description": "resolve.php now returns real status codes instead of a 200 for everything: a 400 when the pasted link is not a supported platform, a 502 when the provider failed to resolve it, and a 503 when the provider is busy. And the support messages I used to get, the angry ones that said \"your downloader does not work\", have almost disappeared, because the page already told them the truth before they clicked.",
+        "summary": "resolve.php now returns real status codes instead of a 200 for everything: a 400 when the pasted link is not a supported platform, a 502 when the provider failed to resolve it, and a 503 when the provider is busy. And the support messages I used to get, the angry ones that said \"your downloader does not work\", have almost disappeared, because the page already told them the truth before they clicked.",
+        "link": "https://dev.to/mobeenahmedgondal/why-i-never-promise-a-download-will-work-19li",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T16:49:38.000Z",
+        "keywords": [
+          "php",
+          "webdev",
+          "showdev",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "php",
+          "webdev",
+          "showdev"
+        ],
+        "pros": [
+          "Great for php",
+          "webdev-ready automation",
+          "Great for php"
+        ],
+        "cons": [
+          "Overkill for php experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for php experiments"
+        ],
+        "highlights": [
+          "It sends the link to a third-party provider API, which fetches the page, works out where the media file lives, and hands back a direct file URL.",
+          "And the support messages I used to get, the angry ones that said \"your downloader does not work\", have almost disappeared, because the page already told them the truth before they clicked.",
+          "It sends the link to a third-party provider API, which fetches the page, works out where the media file lives, and hands back a direct file URL."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-11-30T17:28:55.085Z",
+    "lastUpdated": "2026-11-30T17:28:55.085Z",
+    "visibleDate": "Nov 30, 2026",
+    "url": "pages/2026-11-30-172855085-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-11-30-172855085-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "8 Unpopular Opinions",
+      "Upgrade a Local"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include 8 Unpopular Opinions, Upgrade a Local. Gitpod bri",
+    "tools": [
+      {
+        "name": "8 Unpopular Opinions",
+        "slug": "8-unpopular-opinions",
+        "description": "TokenBar is a menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place (the screenshot above is its Codex view, with session and weekly usage and time until reset). Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+        "summary": "TokenBar is a menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place (the screenshot above is its Codex view, with session and weekly usage and time until reset). Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/8-unpopular-opinions-about-ai-coding-in-2026-and-the-mac-tool-id-pair-with-each-from-claude-code-gn2",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:23:28.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "macos",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "macos"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+          "In Claude Code, plan mode (press Shift+Tab until the status bar says plan mode is on, or start with claude --permission-mode plan) makes it read and propose a plan with no edits until you approve.",
+          "Most AI coding advice in 2026 boils down to \"get a bigger model and a bigger plan.\" I think most of the wins are in the boring stuff around the model, and I'd happily defend that in the comments."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Upgrade a Local",
+        "slug": "upgrade-a-local",
+        "description": "The risk is that a new model changes small behaviors your tools rely on: whether it returns valid JSON, follows a diff-only instruction, handles an unfamiliar file, or declines to invent a missing API. Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+        "summary": "The risk is that a new model changes small behaviors your tools rely on: whether it returns valid JSON, follows a diff-only instruction, handles an unfamiliar file, or declines to invent a missing API. Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+        "link": "https://dev.to/pavelespitia/upgrade-a-local-coding-model-without-breaking-your-workflow-4nnp",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:07:07.000Z",
+        "keywords": [
+          "ai",
+          "llm",
+          "softwaredevelopment",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "llm",
+          "softwaredevelopment"
+        ],
+        "pros": [
+          "Great for ai",
+          "llm-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for llm workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+          "One compact table works well: Task Pass rule Current Candidate Notes JSON output Parses and matches required keys Pass/fail Pass/fail No extra text?",
+          "Keep the old model available until the candidate has passed the tasks in the environment where it will run.</p> <p>Templates, quantization, context windows, and tool behavior can change results too."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-11-30T17:28:55.085Z",
+    "lastUpdated": "2026-11-30T17:28:55.085Z",
+    "visibleDate": "Nov 30, 2026",
+    "url": "pages/2026-11-30-172855085-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-11-30-172855085-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "8 Unpopular Opinions",
+      "Upgrade a Local",
+      "Why Copying an"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include 8 Unpopular Opinions, Upgrade a Local, Why Copying an. New launches that",
+    "tools": [
+      {
+        "name": "8 Unpopular Opinions",
+        "slug": "8-unpopular-opinions",
+        "description": "TokenBar is a menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place (the screenshot above is its Codex view, with session and weekly usage and time until reset). Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+        "summary": "TokenBar is a menu bar app that shows usage and reset times for Claude, Codex, Cursor, Gemini and Copilot in one place (the screenshot above is its Codex view, with session and weekly usage and time until reset). Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/8-unpopular-opinions-about-ai-coding-in-2026-and-the-mac-tool-id-pair-with-each-from-claude-code-gn2",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:23:28.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "macos",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "macos"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Difftastic parses code with tree-sitter and compares syntax instead of lines, so a formatter reflowing a file doesn't bury the one condition the agent actually changed.",
+          "In Claude Code, plan mode (press Shift+Tab until the status bar says plan mode is on, or start with claude --permission-mode plan) makes it read and propose a plan with no edits until you approve.",
+          "Most AI coding advice in 2026 boils down to \"get a bigger model and a bigger plan.\" I think most of the wins are in the boring stuff around the model, and I'd happily defend that in the comments."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Upgrade a Local",
+        "slug": "upgrade-a-local",
+        "description": "The risk is that a new model changes small behaviors your tools rely on: whether it returns valid JSON, follows a diff-only instruction, handles an unfamiliar file, or declines to invent a missing API. Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+        "summary": "The risk is that a new model changes small behaviors your tools rely on: whether it returns valid JSON, follows a diff-only instruction, handles an unfamiliar file, or declines to invent a missing API. Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+        "link": "https://dev.to/pavelespitia/upgrade-a-local-coding-model-without-breaking-your-workflow-4nnp",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:07:07.000Z",
+        "keywords": [
+          "ai",
+          "llm",
+          "softwaredevelopment",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "llm",
+          "softwaredevelopment"
+        ],
+        "pros": [
+          "Great for ai",
+          "llm-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for llm workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Bug repair Test catches defect; patch passes Pass/fail Pass/fail Review diff Unknown symbol Asks or states uncertainty Pass/fail Pass/fail No invented API Fill the remaining rows with your ten tasks.",
+          "One compact table works well: Task Pass rule Current Candidate Notes JSON output Parses and matches required keys Pass/fail Pass/fail No extra text?",
+          "Keep the old model available until the candidate has passed the tasks in the environment where it will run.</p> <p>Templates, quantization, context windows, and tool behavior can change results too."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why Copying an",
+        "slug": "why-copying-an",
+        "description": "That's a quick way to find bugs.</p> <h2> Wrapping up </h2> <p>Emojis look like a tiny feature, but they touch input handling, text encoding, fonts, and UX all at once. It has all 1,923 standard Unicode emojis (Emoji 18.0), split into the usual groups like smileys, animals, food, travel, objects, symbols, and flags.",
+        "summary": "That's a quick way to find bugs.</p> <h2> Wrapping up </h2> <p>Emojis look like a tiny feature, but they touch input handling, text encoding, fonts, and UX all at once. It has all 1,923 standard Unicode emojis (Emoji 18.0), split into the usual groups like smileys, animals, food, travel, objects, symbols, and flags.",
+        "link": "https://dev.to/parimalmakes/why-copying-an-emoji-is-still-harder-than-it-should-be-24p8",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-11-30T17:05:43.000Z",
+        "keywords": [
+          "productivity",
+          "showdev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "productivity",
+          "showdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "showdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for showdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "That's a quick way to find bugs.</p> <h2> Wrapping up </h2> <p>Emojis look like a tiny feature, but they touch input handling, text encoding, fonts, and UX all at once.",
+          "It has all 1,923 standard Unicode emojis (Emoji 18.0), split into the usual groups like smileys, animals, food, travel, objects, symbols, and flags.",
+          "I opened a new tab, searched \"pleading face emoji\", clicked the first result, scrolled past an ad, and copied it.</p> <p>That took about 40 seconds."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-11-29T14:36:01.704Z",
     "lastUpdated": "2026-11-29T14:36:01.704Z",
     "visibleDate": "Nov 29, 2026",

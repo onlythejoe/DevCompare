@@ -7,6 +7,691 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-02T00:28:58.050Z",
+    "lastUpdated": "2026-12-02T00:28:58.050Z",
+    "visibleDate": "Dec 2, 2026",
+    "url": "pages/2026-12-02-002858050-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-02-002858050-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I measured my",
+      "How AIClaw 3.12.24",
+      "Why does my"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include I measured my, How AIClaw 3.12.24, Why does my. Productivity stacks that k",
+    "tools": [
+      {
+        "name": "I measured my",
+        "slug": "i-measured-my",
+        "description": "Had I only checked \"does the image look right\", I would still be shipping the broken file.</p> <h2> The trap that looks like success </h2> <p>Here is the measurement I did not expect to be interesting. On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+        "summary": "Had I only checked \"does the image look right\", I would still be shipping the broken file.</p> <h2> The trap that looks like success </h2> <p>Here is the measurement I did not expect to be interesting. On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+        "link": "https://dev.to/gem3match/i-measured-my-log-to-rec709-luts-at-18-grey-one-was-broken-and-the-spread-was-measurable-4fcn",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-02T00:10:44.000Z",
+        "keywords": [
+          "video",
+          "color",
+          "testing",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "video",
+          "color",
+          "testing"
+        ],
+        "pros": [
+          "Great for video",
+          "color-ready automation",
+          "Great for video"
+        ],
+        "cons": [
+          "Overkill for video experiments",
+          "Needs extra setup for color workflows",
+          "Overkill for video experiments"
+        ],
+        "highlights": [
+          "On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+          "At 0.5120 (Canon's 18% code) the wrong branch was already on the log segment, so the grey reading came out at 0.3826 — off by a tenth of a stop, but not obviously broken.",
+          "A 3×3 matrix cannot express the hue twist a wide gamut needs, so some error leaks into the luminance of saturated colours — and at neutral grey it should be exactly zero, and it is not."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How AIClaw 3.12.24",
+        "slug": "how-aiclaw-3-12-24",
+        "description": "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff. They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+        "summary": "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff. They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+        "link": "https://dev.to/chowyu12/how-aiclaw-31224-reviews-git-workspaces-without-touching-the-index-4ecc",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:59:59.000Z",
+        "keywords": [
+          "git",
+          "github",
+          "softwaredevelopment",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "git",
+          "github",
+          "softwaredevelopment"
+        ],
+        "pros": [
+          "Great for git",
+          "github-ready automation",
+          "Great for git"
+        ],
+        "cons": [
+          "Overkill for git experiments",
+          "Needs extra setup for github workflows",
+          "Overkill for git experiments"
+        ],
+        "highlights": [
+          "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+          "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+          "The published 3.12.24 release adds a separate conflict group, labels worktree changes that depend on external content filters, and renders a bounded preview for large diffs."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why does my",
+        "slug": "why-does-my",
+        "description": "Neither means that to an absolute mapping.</p> <h2> Use a throwaway mapping before changing the show file </h2> <ol> <li>Start with an empty session and a harmless parameter, not master volume. Turn left once to confirm you can leave the endpoint; an endless knob is not permission for the target value to wrap.</li> </ol> <p>These sequences are examples, not hardware captures.",
+        "summary": "Neither means that to an absolute mapping.</p> <h2> Use a throwaway mapping before changing the show file </h2> <ol> <li>Start with an empty session and a harmless parameter, not master volume. Turn left once to confirm you can leave the endpoint; an endless knob is not permission for the target value to wrap.</li> </ol> <p>These sequences are examples, not hardware captures.",
+        "link": "https://dev.to/shubhra_saha_9b6c62430559/why-does-my-midi-encoder-jump-check-which-way-it-reads-65-dgl",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:27:52.000Z",
+        "keywords": [
+          "hardware",
+          "music",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "hardware",
+          "music",
+          "tools"
+        ],
+        "pros": [
+          "Great for hardware",
+          "music-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for music workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "Neither means that to an absolute mapping.</p> <h2> Use a throwaway mapping before changing the show file </h2> <ol> <li>Start with an empty session and a harmless parameter, not master volume.",
+          "Turn left once to confirm you can leave the endpoint; an endless knob is not permission for the target value to wrap.</li> </ol> <p>These sequences are examples, not hardware captures.",
+          "Turn it two slow clicks right, then one left, and log the last data byte of each Control Change message."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Unpopular Opinion",
+        "slug": "unpopular-opinion",
+        "description": "Run brew bundle dump before the purge and you have a record of every formula, cask, Mac App Store app and even VS Code extension, so deleting something you end up missing costs one brew bundle later. Apple Passwords keeps passwords, passkeys and verification codes in one place across your Apple devices, flags weak or compromised passwords and shows the history of changes to a password.",
+        "summary": "Run brew bundle dump before the purge and you have a record of every formula, cask, Mac App Store app and even VS Code extension, so deleting something you end up missing costs one brew bundle later. Apple Passwords keeps passwords, passkeys and verification codes in one place across your Apple devices, flags weak or compromised passwords and shows the history of changes to a password.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/unpopular-opinion-delete-half-your-mac-apps-before-2027-the-9-id-keep-in-2026-raycast-ghostty-577m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:15:07.000Z",
+        "keywords": [
+          "macos",
+          "productivity",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for macos",
+          "productivity-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "Run brew bundle dump before the purge and you have a record of every formula, cask, Mac App Store app and even VS Code extension, so deleting something you end up missing costs one brew bundle later.",
+          "Apple Passwords keeps passwords, passkeys and verification codes in one place across your Apple devices, flags weak or compromised passwords and shows the history of changes to a password.",
+          "Pro is $10 a month or $96 a year and adds Raycast AI, unlimited clipboard history and Cloud Sync, but you don't need it to make the cut."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Rebirth at 42...",
+        "slug": "rebirth-at-42",
+        "description": "At home, I run a seven-system lab: Linux servers, Docker, Nextcloud, a Plex media server, and self-hosted AI models with retrieval-augmented knowledge bases. I'm here to learn from people further down the road, share what I figure out along the way, and help other career changers who feel like they're starting from zero.",
+        "summary": "At home, I run a seven-system lab: Linux servers, Docker, Nextcloud, a Plex media server, and self-hosted AI models with retrieval-augmented knowledge bases. I'm here to learn from people further down the road, share what I figure out along the way, and help other career changers who feel like they're starting from zero.",
+        "link": "https://dev.to/beararmd/rebirth-at-42-229l",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:08:44.000Z",
+        "keywords": [
+          "startup",
+          "tools",
+          "learning",
+          "development",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "startup",
+          "tools",
+          "learning"
+        ],
+        "pros": [
+          "Great for startup",
+          "tools-ready automation",
+          "Great for startup"
+        ],
+        "cons": [
+          "Overkill for startup experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for startup experiments"
+        ],
+        "highlights": [
+          "At home, I run a seven-system lab: Linux servers, Docker, Nextcloud, a Plex media server, and self-hosted AI models with retrieval-augmented knowledge bases.",
+          "I'm here to learn from people further down the road, share what I figure out along the way, and help other career changers who feel like they're starting from zero.",
+          "Now I'm studying Information Technology: Cybersecurity Coding at Craven Community College and competing in the National Cyber League, where I've placed in the top 3% nationally."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-02T00:28:58.050Z",
+    "lastUpdated": "2026-12-02T00:28:58.050Z",
+    "visibleDate": "Dec 2, 2026",
+    "url": "pages/2026-12-02-002858050-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-02-002858050-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I measured my",
+      "How AIClaw 3.12.24",
+      "Why does my"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include I measured my, How AIClaw 3.12.24, Why does my. Reliable remote de",
+    "tools": [
+      {
+        "name": "I measured my",
+        "slug": "i-measured-my",
+        "description": "Had I only checked \"does the image look right\", I would still be shipping the broken file.</p> <h2> The trap that looks like success </h2> <p>Here is the measurement I did not expect to be interesting. On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+        "summary": "Had I only checked \"does the image look right\", I would still be shipping the broken file.</p> <h2> The trap that looks like success </h2> <p>Here is the measurement I did not expect to be interesting. On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+        "link": "https://dev.to/gem3match/i-measured-my-log-to-rec709-luts-at-18-grey-one-was-broken-and-the-spread-was-measurable-4fcn",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-02T00:10:44.000Z",
+        "keywords": [
+          "video",
+          "color",
+          "testing",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "video",
+          "color",
+          "testing"
+        ],
+        "pros": [
+          "Great for video",
+          "color-ready automation",
+          "Great for video"
+        ],
+        "cons": [
+          "Overkill for video experiments",
+          "Needs extra setup for color workflows",
+          "Overkill for video experiments"
+        ],
+        "highlights": [
+          "On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+          "At 0.5120 (Canon's 18% code) the wrong branch was already on the log segment, so the grey reading came out at 0.3826 — off by a tenth of a stop, but not obviously broken.",
+          "A 3×3 matrix cannot express the hue twist a wide gamut needs, so some error leaks into the luminance of saturated colours — and at neutral grey it should be exactly zero, and it is not."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How AIClaw 3.12.24",
+        "slug": "how-aiclaw-3-12-24",
+        "description": "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff. They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+        "summary": "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff. They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+        "link": "https://dev.to/chowyu12/how-aiclaw-31224-reviews-git-workspaces-without-touching-the-index-4ecc",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:59:59.000Z",
+        "keywords": [
+          "git",
+          "github",
+          "softwaredevelopment",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "git",
+          "github",
+          "softwaredevelopment"
+        ],
+        "pros": [
+          "Great for git",
+          "github-ready automation",
+          "Great for git"
+        ],
+        "cons": [
+          "Overkill for git experiments",
+          "Needs extra setup for github workflows",
+          "Overkill for git experiments"
+        ],
+        "highlights": [
+          "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+          "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+          "The published 3.12.24 release adds a separate conflict group, labels worktree changes that depend on external content filters, and renders a bounded preview for large diffs."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why does my",
+        "slug": "why-does-my",
+        "description": "Neither means that to an absolute mapping.</p> <h2> Use a throwaway mapping before changing the show file </h2> <ol> <li>Start with an empty session and a harmless parameter, not master volume. Turn left once to confirm you can leave the endpoint; an endless knob is not permission for the target value to wrap.</li> </ol> <p>These sequences are examples, not hardware captures.",
+        "summary": "Neither means that to an absolute mapping.</p> <h2> Use a throwaway mapping before changing the show file </h2> <ol> <li>Start with an empty session and a harmless parameter, not master volume. Turn left once to confirm you can leave the endpoint; an endless knob is not permission for the target value to wrap.</li> </ol> <p>These sequences are examples, not hardware captures.",
+        "link": "https://dev.to/shubhra_saha_9b6c62430559/why-does-my-midi-encoder-jump-check-which-way-it-reads-65-dgl",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:27:52.000Z",
+        "keywords": [
+          "hardware",
+          "music",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "hardware",
+          "music",
+          "tools"
+        ],
+        "pros": [
+          "Great for hardware",
+          "music-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for music workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "Neither means that to an absolute mapping.</p> <h2> Use a throwaway mapping before changing the show file </h2> <ol> <li>Start with an empty session and a harmless parameter, not master volume.",
+          "Turn left once to confirm you can leave the endpoint; an endless knob is not permission for the target value to wrap.</li> </ol> <p>These sequences are examples, not hardware captures.",
+          "Turn it two slow clicks right, then one left, and log the last data byte of each Control Change message."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Unpopular Opinion",
+        "slug": "unpopular-opinion",
+        "description": "Run brew bundle dump before the purge and you have a record of every formula, cask, Mac App Store app and even VS Code extension, so deleting something you end up missing costs one brew bundle later. Apple Passwords keeps passwords, passkeys and verification codes in one place across your Apple devices, flags weak or compromised passwords and shows the history of changes to a password.",
+        "summary": "Run brew bundle dump before the purge and you have a record of every formula, cask, Mac App Store app and even VS Code extension, so deleting something you end up missing costs one brew bundle later. Apple Passwords keeps passwords, passkeys and verification codes in one place across your Apple devices, flags weak or compromised passwords and shows the history of changes to a password.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/unpopular-opinion-delete-half-your-mac-apps-before-2027-the-9-id-keep-in-2026-raycast-ghostty-577m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:15:07.000Z",
+        "keywords": [
+          "macos",
+          "productivity",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for macos",
+          "productivity-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "Run brew bundle dump before the purge and you have a record of every formula, cask, Mac App Store app and even VS Code extension, so deleting something you end up missing costs one brew bundle later.",
+          "Apple Passwords keeps passwords, passkeys and verification codes in one place across your Apple devices, flags weak or compromised passwords and shows the history of changes to a password.",
+          "Pro is $10 a month or $96 a year and adds Raycast AI, unlimited clipboard history and Cloud Sync, but you don't need it to make the cut."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-02T00:28:58.050Z",
+    "lastUpdated": "2026-12-02T00:28:58.050Z",
+    "visibleDate": "Dec 2, 2026",
+    "url": "pages/2026-12-02-002858050-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-02-002858050-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I measured my",
+      "How AIClaw 3.12.24"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include I measured my, How AIClaw 3.12.24. Gitpod brings ",
+    "tools": [
+      {
+        "name": "I measured my",
+        "slug": "i-measured-my",
+        "description": "Had I only checked \"does the image look right\", I would still be shipping the broken file.</p> <h2> The trap that looks like success </h2> <p>Here is the measurement I did not expect to be interesting. On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+        "summary": "Had I only checked \"does the image look right\", I would still be shipping the broken file.</p> <h2> The trap that looks like success </h2> <p>Here is the measurement I did not expect to be interesting. On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+        "link": "https://dev.to/gem3match/i-measured-my-log-to-rec709-luts-at-18-grey-one-was-broken-and-the-spread-was-measurable-4fcn",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-02T00:10:44.000Z",
+        "keywords": [
+          "video",
+          "color",
+          "testing",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "video",
+          "color",
+          "testing"
+        ],
+        "pros": [
+          "Great for video",
+          "color-ready automation",
+          "Great for video"
+        ],
+        "cons": [
+          "Overkill for video experiments",
+          "Needs extra setup for color workflows",
+          "Overkill for video experiments"
+        ],
+        "highlights": [
+          "On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+          "At 0.5120 (Canon's 18% code) the wrong branch was already on the log segment, so the grey reading came out at 0.3826 — off by a tenth of a stop, but not obviously broken.",
+          "A 3×3 matrix cannot express the hue twist a wide gamut needs, so some error leaks into the luminance of saturated colours — and at neutral grey it should be exactly zero, and it is not."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How AIClaw 3.12.24",
+        "slug": "how-aiclaw-3-12-24",
+        "description": "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff. They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+        "summary": "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff. They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+        "link": "https://dev.to/chowyu12/how-aiclaw-31224-reviews-git-workspaces-without-touching-the-index-4ecc",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:59:59.000Z",
+        "keywords": [
+          "git",
+          "github",
+          "softwaredevelopment",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "git",
+          "github",
+          "softwaredevelopment"
+        ],
+        "pros": [
+          "Great for git",
+          "github-ready automation",
+          "Great for git"
+        ],
+        "cons": [
+          "Overkill for git experiments",
+          "Needs extra setup for github workflows",
+          "Overkill for git experiments"
+        ],
+        "highlights": [
+          "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+          "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+          "The published 3.12.24 release adds a separate conflict group, labels worktree changes that depend on external content filters, and renders a bounded preview for large diffs."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-02T00:28:58.050Z",
+    "lastUpdated": "2026-12-02T00:28:58.050Z",
+    "visibleDate": "Dec 2, 2026",
+    "url": "pages/2026-12-02-002858050-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-02-002858050-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I measured my",
+      "How AIClaw 3.12.24",
+      "Why does my"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include I measured my, How AIClaw 3.12.24, Why does my. New launches that are sh",
+    "tools": [
+      {
+        "name": "I measured my",
+        "slug": "i-measured-my",
+        "description": "Had I only checked \"does the image look right\", I would still be shipping the broken file.</p> <h2> The trap that looks like success </h2> <p>Here is the measurement I did not expect to be interesting. On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+        "summary": "Had I only checked \"does the image look right\", I would still be shipping the broken file.</p> <h2> The trap that looks like success </h2> <p>Here is the measurement I did not expect to be interesting. On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+        "link": "https://dev.to/gem3match/i-measured-my-log-to-rec709-luts-at-18-grey-one-was-broken-and-the-spread-was-measurable-4fcn",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-02T00:10:44.000Z",
+        "keywords": [
+          "video",
+          "color",
+          "testing",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "video",
+          "color",
+          "testing"
+        ],
+        "pros": [
+          "Great for video",
+          "color-ready automation",
+          "Great for video"
+        ],
+        "cons": [
+          "Overkill for video experiments",
+          "Needs extra setup for color workflows",
+          "Overkill for video experiments"
+        ],
+        "highlights": [
+          "On the Canon C-Log3 file: v=0.2812 out=0.24483 v=0.3125 out=0.27109 v=0.3438 out=0.02705 <-- discontinuity v=0.3750 out=0.11026 The output dropped to a tenth of its value, then climbed back.",
+          "At 0.5120 (Canon's 18% code) the wrong branch was already on the log segment, so the grey reading came out at 0.3826 — off by a tenth of a stop, but not obviously broken.",
+          "A 3×3 matrix cannot express the hue twist a wide gamut needs, so some error leaks into the luminance of saturated colours — and at neutral grey it should be exactly zero, and it is not."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How AIClaw 3.12.24",
+        "slug": "how-aiclaw-3-12-24",
+        "description": "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff. They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+        "summary": "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff. They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+        "link": "https://dev.to/chowyu12/how-aiclaw-31224-reviews-git-workspaces-without-touching-the-index-4ecc",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:59:59.000Z",
+        "keywords": [
+          "git",
+          "github",
+          "softwaredevelopment",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "git",
+          "github",
+          "softwaredevelopment"
+        ],
+        "pros": [
+          "Great for git",
+          "github-ready automation",
+          "Great for git"
+        ],
+        "cons": [
+          "Overkill for git experiments",
+          "Needs extra setup for github workflows",
+          "Overkill for git experiments"
+        ],
+        "highlights": [
+          "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+          "They use temporary Git repositories to check workspace scoping, confirm that review leaves the index unchanged, and exercise filter handling, a real merge conflict, and a large Unicode diff.",
+          "The published 3.12.24 release adds a separate conflict group, labels worktree changes that depend on external content filters, and renders a bounded preview for large diffs."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why does my",
+        "slug": "why-does-my",
+        "description": "Neither means that to an absolute mapping.</p> <h2> Use a throwaway mapping before changing the show file </h2> <ol> <li>Start with an empty session and a harmless parameter, not master volume. Turn left once to confirm you can leave the endpoint; an endless knob is not permission for the target value to wrap.</li> </ol> <p>These sequences are examples, not hardware captures.",
+        "summary": "Neither means that to an absolute mapping.</p> <h2> Use a throwaway mapping before changing the show file </h2> <ol> <li>Start with an empty session and a harmless parameter, not master volume. Turn left once to confirm you can leave the endpoint; an endless knob is not permission for the target value to wrap.</li> </ol> <p>These sequences are examples, not hardware captures.",
+        "link": "https://dev.to/shubhra_saha_9b6c62430559/why-does-my-midi-encoder-jump-check-which-way-it-reads-65-dgl",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-01T23:27:52.000Z",
+        "keywords": [
+          "hardware",
+          "music",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "hardware",
+          "music",
+          "tools"
+        ],
+        "pros": [
+          "Great for hardware",
+          "music-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for music workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "Neither means that to an absolute mapping.</p> <h2> Use a throwaway mapping before changing the show file </h2> <ol> <li>Start with an empty session and a harmless parameter, not master volume.",
+          "Turn left once to confirm you can leave the endpoint; an endless knob is not permission for the target value to wrap.</li> </ol> <p>These sequences are examples, not hardware captures.",
+          "Turn it two slow clicks right, then one left, and log the last data byte of each Control Change message."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-11-30T17:28:55.085Z",
     "lastUpdated": "2026-11-30T17:28:55.085Z",
     "visibleDate": "Nov 30, 2026",

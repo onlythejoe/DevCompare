@@ -7,6 +7,691 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-03T05:40:31.799Z",
+    "lastUpdated": "2026-12-03T05:40:31.799Z",
+    "visibleDate": "Dec 3, 2026",
+    "url": "pages/2026-12-03-054031799-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-03-054031799-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Base64",
+      "OpenBot",
+      "How I Built"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include How to Base64, OpenBot, How I Built. Productivity stacks that keep develop",
+    "tools": [
+      {
+        "name": "How to Base64",
+        "slug": "how-to-base64",
+        "description": "Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth. <p>Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth.",
+        "summary": "Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth. <p>Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth.",
+        "link": "https://dev.to/sujalkhatri/how-to-base64-encode-and-decode-text-and-why-emoji-breaks-most-tools-3n7m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T05:23:43.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "productivity",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "productivity"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "One line on Pro: BulkTextKit Pro ($19 one-time, no subscription) adds bulk mode — encode or decode up to 50 texts at once — plus saved presets and CSV export.",
+          "The part that breaks is the step before it.</p> <h3> The UTF-8 trap that mangles your text </h3> <p>Most quick base64 tools feed your text straight into the browser's built-in <code>btoa()</code>.",
+          "UTF-8 is the only sane default.</li> <li> <strong>Line breaks inside the output.</strong> Some encoders wrap output at 76 characters (the old MIME habit)."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "OpenBot",
+        "slug": "openbot",
+        "description": "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting. The cost is whatever model providers you connect.</p> <ol> <li>Download the installer for your OS from GitHub Releases (macOS, Windows, Linux).</li> <li>Install it and open the app.</li> <li>Pick a provider.",
+        "summary": "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting. The cost is whatever model providers you connect.</p> <ol> <li>Download the installer for your OS from GitHub Releases (macOS, Windows, Linux).</li> <li>Install it and open the app.</li> <li>Pick a provider.",
+        "link": "https://dev.to/ziadtaha/openbot-one-free-app-to-run-codex-claude-and-gemini-agents-together-k0d",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:58:34.000Z",
+        "keywords": [
+          "ai",
+          "opensource",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "opensource",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "opensource-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for opensource workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting.",
+          "Links: https://openbot.run/ and https://github.com/nightly-labs/openbot <p>Most people I talk to use one AI coding tool at a time.",
+          "Free for personal use means teams should check the terms.</p> <p>If you try it, start with one agent and one small repo."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How I Built",
+        "slug": "how-i-built",
+        "description": "A single message file — an .eml, an Outlook .msg or a winmail.dat attachment — opens the same way in the <a href=\"https://www.toolsofweb.com/tools/file/email-file-viewer\" rel=\"noopener noreferrer\">Email File Viewer</a>. RFC 4155, published by the IETF in September 2005, defines the application/mbox media type: each message begins with a separator line starting with \"From \" that names the sender and the date and time it was received.",
+        "summary": "A single message file — an .eml, an Outlook .msg or a winmail.dat attachment — opens the same way in the <a href=\"https://www.toolsofweb.com/tools/file/email-file-viewer\" rel=\"noopener noreferrer\">Email File Viewer</a>. RFC 4155, published by the IETF in September 2005, defines the application/mbox media type: each message begins with a separator line starting with \"From \" that names the sender and the date and time it was received.",
+        "link": "https://dev.to/usamafarooq/how-i-built-a-free-mbox-viewer-for-the-browser-1f1a",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:56:42.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "tutorial",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "tutorial"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Desktop viewers want an install and a licence first; upload-based ones ask you to hand years of private mail to a server you do not control, then cap the free tier and paywall the export.",
+          "How I Built a Free MBOX Viewer for the Browser An .mbox file is email messages stacked one after another in a single plain-text file — and a Gmail Takeout archive can hold 100,000 of them.",
+          "The viewer scans the file in chunks and builds a lightweight index, then only loads a message in full when you open it, so mailboxes with 100,000+ messages and files of several gigabytes stay usable."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "PHP Output Buffering and Corrupt Downloads",
+        "slug": "php-output-buffering-and-corrupt-downloads",
+        "description": "PHP Output Buffering and Corrupt Downloads: The One Line That Broke MP4s Until I Found It When I first built the download proxy for ramrom.io, everything worked on my screen and failed on everyone else's. The lesson is that the cleanup is a safety net, not a substitute for tidy files.</p> <p>I also added a check I should have had from the start: after every deploy, I download a real file through the proxy and open it.",
+        "summary": "PHP Output Buffering and Corrupt Downloads: The One Line That Broke MP4s Until I Found It When I first built the download proxy for ramrom.io, everything worked on my screen and failed on everyone else's. The lesson is that the cleanup is a safety net, not a substitute for tidy files.</p> <p>I also added a check I should have had from the start: after every deploy, I download a real file through the proxy and open it.",
+        "link": "https://dev.to/mobeenahmedgondal/php-output-buffering-and-corrupt-downloads-the-one-line-that-broke-mp4s-39k6",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:49:53.000Z",
+        "keywords": [
+          "php",
+          "webdev",
+          "tools",
+          "showdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "php",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for php",
+          "webdev-ready automation",
+          "Great for php"
+        ],
+        "cons": [
+          "Overkill for php experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for php experiments"
+        ],
+        "highlights": [
+          "One stray newline nearly cost me that trust, and the fix was a single line I now put in every file-streaming endpoint I write.",
+          "One stray newline nearly cost me that trust, and the fix was a single line I now put in every file-streaming endpoint I write.</p>",
+          "It took me an embarrassingly long afternoon to find the cause, and it was one line I had never thought about: PHP's output buffering."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "9 Free Browser",
+        "slug": "9-free-browser",
+        "description": "Fix the chain, not just the final URL.</p> <h3> Markup, styling, and speed </h3> <p>An HTML minifier and a CSS minifier save real bytes on legacy pages where the build step cannot change. I still avoid pasting secrets anywhere, but local processing removes a whole class of worry for routine snippets.</p> <p>That local model also means they work on locked-down networks.",
+        "summary": "Fix the chain, not just the final URL.</p> <h3> Markup, styling, and speed </h3> <p>An HTML minifier and a CSS minifier save real bytes on legacy pages where the build step cannot change. I still avoid pasting secrets anywhere, but local processing removes a whole class of worry for routine snippets.</p> <p>That local model also means they work on locked-down networks.",
+        "link": "https://dev.to/websitegeek/9-free-browser-tools-i-use-for-everyday-web-work-4ijg",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:01:19.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "productivity",
+          "seo",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "productivity"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Fix the chain, not just the final URL.</p> <h3> Markup, styling, and speed </h3> <p>An HTML minifier and a CSS minifier save real bytes on legacy pages where the build step cannot change.",
+          "I still avoid pasting secrets anywhere, but local processing removes a whole class of worry for routine snippets.</p> <p>That local model also means they work on locked-down networks.",
+          "Smaller images load faster and cost less to serve.</p> <h2> Fitting tools into a dev workflow </h2> <p>I group these bookmarks in one folder by task: inspect, pack, and publish."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-03T05:40:31.799Z",
+    "lastUpdated": "2026-12-03T05:40:31.799Z",
+    "visibleDate": "Dec 3, 2026",
+    "url": "pages/2026-12-03-054031799-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-03-054031799-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Base64",
+      "OpenBot",
+      "How I Built"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include How to Base64, OpenBot, How I Built. Reliable remote debugging min",
+    "tools": [
+      {
+        "name": "How to Base64",
+        "slug": "how-to-base64",
+        "description": "Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth. <p>Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth.",
+        "summary": "Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth. <p>Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth.",
+        "link": "https://dev.to/sujalkhatri/how-to-base64-encode-and-decode-text-and-why-emoji-breaks-most-tools-3n7m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T05:23:43.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "productivity",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "productivity"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "One line on Pro: BulkTextKit Pro ($19 one-time, no subscription) adds bulk mode — encode or decode up to 50 texts at once — plus saved presets and CSV export.",
+          "The part that breaks is the step before it.</p> <h3> The UTF-8 trap that mangles your text </h3> <p>Most quick base64 tools feed your text straight into the browser's built-in <code>btoa()</code>.",
+          "UTF-8 is the only sane default.</li> <li> <strong>Line breaks inside the output.</strong> Some encoders wrap output at 76 characters (the old MIME habit)."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "OpenBot",
+        "slug": "openbot",
+        "description": "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting. The cost is whatever model providers you connect.</p> <ol> <li>Download the installer for your OS from GitHub Releases (macOS, Windows, Linux).</li> <li>Install it and open the app.</li> <li>Pick a provider.",
+        "summary": "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting. The cost is whatever model providers you connect.</p> <ol> <li>Download the installer for your OS from GitHub Releases (macOS, Windows, Linux).</li> <li>Install it and open the app.</li> <li>Pick a provider.",
+        "link": "https://dev.to/ziadtaha/openbot-one-free-app-to-run-codex-claude-and-gemini-agents-together-k0d",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:58:34.000Z",
+        "keywords": [
+          "ai",
+          "opensource",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "opensource",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "opensource-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for opensource workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting.",
+          "Links: https://openbot.run/ and https://github.com/nightly-labs/openbot <p>Most people I talk to use one AI coding tool at a time.",
+          "Free for personal use means teams should check the terms.</p> <p>If you try it, start with one agent and one small repo."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How I Built",
+        "slug": "how-i-built",
+        "description": "A single message file — an .eml, an Outlook .msg or a winmail.dat attachment — opens the same way in the <a href=\"https://www.toolsofweb.com/tools/file/email-file-viewer\" rel=\"noopener noreferrer\">Email File Viewer</a>. RFC 4155, published by the IETF in September 2005, defines the application/mbox media type: each message begins with a separator line starting with \"From \" that names the sender and the date and time it was received.",
+        "summary": "A single message file — an .eml, an Outlook .msg or a winmail.dat attachment — opens the same way in the <a href=\"https://www.toolsofweb.com/tools/file/email-file-viewer\" rel=\"noopener noreferrer\">Email File Viewer</a>. RFC 4155, published by the IETF in September 2005, defines the application/mbox media type: each message begins with a separator line starting with \"From \" that names the sender and the date and time it was received.",
+        "link": "https://dev.to/usamafarooq/how-i-built-a-free-mbox-viewer-for-the-browser-1f1a",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:56:42.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "tutorial",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "tutorial"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Desktop viewers want an install and a licence first; upload-based ones ask you to hand years of private mail to a server you do not control, then cap the free tier and paywall the export.",
+          "How I Built a Free MBOX Viewer for the Browser An .mbox file is email messages stacked one after another in a single plain-text file — and a Gmail Takeout archive can hold 100,000 of them.",
+          "The viewer scans the file in chunks and builds a lightweight index, then only loads a message in full when you open it, so mailboxes with 100,000+ messages and files of several gigabytes stay usable."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "PHP Output Buffering and Corrupt Downloads",
+        "slug": "php-output-buffering-and-corrupt-downloads",
+        "description": "PHP Output Buffering and Corrupt Downloads: The One Line That Broke MP4s Until I Found It When I first built the download proxy for ramrom.io, everything worked on my screen and failed on everyone else's. The lesson is that the cleanup is a safety net, not a substitute for tidy files.</p> <p>I also added a check I should have had from the start: after every deploy, I download a real file through the proxy and open it.",
+        "summary": "PHP Output Buffering and Corrupt Downloads: The One Line That Broke MP4s Until I Found It When I first built the download proxy for ramrom.io, everything worked on my screen and failed on everyone else's. The lesson is that the cleanup is a safety net, not a substitute for tidy files.</p> <p>I also added a check I should have had from the start: after every deploy, I download a real file through the proxy and open it.",
+        "link": "https://dev.to/mobeenahmedgondal/php-output-buffering-and-corrupt-downloads-the-one-line-that-broke-mp4s-39k6",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:49:53.000Z",
+        "keywords": [
+          "php",
+          "webdev",
+          "tools",
+          "showdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "php",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for php",
+          "webdev-ready automation",
+          "Great for php"
+        ],
+        "cons": [
+          "Overkill for php experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for php experiments"
+        ],
+        "highlights": [
+          "One stray newline nearly cost me that trust, and the fix was a single line I now put in every file-streaming endpoint I write.",
+          "One stray newline nearly cost me that trust, and the fix was a single line I now put in every file-streaming endpoint I write.</p>",
+          "It took me an embarrassingly long afternoon to find the cause, and it was one line I had never thought about: PHP's output buffering."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-03T05:40:31.799Z",
+    "lastUpdated": "2026-12-03T05:40:31.799Z",
+    "visibleDate": "Dec 3, 2026",
+    "url": "pages/2026-12-03-054031799-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-03-054031799-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Base64",
+      "OpenBot"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include How to Base64, OpenBot. Gitpod brings zero-config",
+    "tools": [
+      {
+        "name": "How to Base64",
+        "slug": "how-to-base64",
+        "description": "Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth. <p>Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth.",
+        "summary": "Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth. <p>Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth.",
+        "link": "https://dev.to/sujalkhatri/how-to-base64-encode-and-decode-text-and-why-emoji-breaks-most-tools-3n7m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T05:23:43.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "productivity",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "productivity"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "One line on Pro: BulkTextKit Pro ($19 one-time, no subscription) adds bulk mode — encode or decode up to 50 texts at once — plus saved presets and CSV export.",
+          "The part that breaks is the step before it.</p> <h3> The UTF-8 trap that mangles your text </h3> <p>Most quick base64 tools feed your text straight into the browser's built-in <code>btoa()</code>.",
+          "UTF-8 is the only sane default.</li> <li> <strong>Line breaks inside the output.</strong> Some encoders wrap output at 76 characters (the old MIME habit)."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "OpenBot",
+        "slug": "openbot",
+        "description": "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting. The cost is whatever model providers you connect.</p> <ol> <li>Download the installer for your OS from GitHub Releases (macOS, Windows, Linux).</li> <li>Install it and open the app.</li> <li>Pick a provider.",
+        "summary": "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting. The cost is whatever model providers you connect.</p> <ol> <li>Download the installer for your OS from GitHub Releases (macOS, Windows, Linux).</li> <li>Install it and open the app.</li> <li>Pick a provider.",
+        "link": "https://dev.to/ziadtaha/openbot-one-free-app-to-run-codex-claude-and-gemini-agents-together-k0d",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:58:34.000Z",
+        "keywords": [
+          "ai",
+          "opensource",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "opensource",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "opensource-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for opensource workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting.",
+          "Links: https://openbot.run/ and https://github.com/nightly-labs/openbot <p>Most people I talk to use one AI coding tool at a time.",
+          "Free for personal use means teams should check the terms.</p> <p>If you try it, start with one agent and one small repo."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-03T05:40:31.799Z",
+    "lastUpdated": "2026-12-03T05:40:31.799Z",
+    "visibleDate": "Dec 3, 2026",
+    "url": "pages/2026-12-03-054031799-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-03-054031799-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Base64",
+      "OpenBot",
+      "How I Built"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include How to Base64, OpenBot, How I Built. New launches that are shipping with",
+    "tools": [
+      {
+        "name": "How to Base64",
+        "slug": "how-to-base64",
+        "description": "Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth. <p>Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth.",
+        "summary": "Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth. <p>Base64 shows up in places you would not expect: embedding a small image in an HTML file, passing a token in an API header, stuffing binary data into a JSON field, or encoding a username and password for basic auth.",
+        "link": "https://dev.to/sujalkhatri/how-to-base64-encode-and-decode-text-and-why-emoji-breaks-most-tools-3n7m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T05:23:43.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "productivity",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "productivity"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "One line on Pro: BulkTextKit Pro ($19 one-time, no subscription) adds bulk mode — encode or decode up to 50 texts at once — plus saved presets and CSV export.",
+          "The part that breaks is the step before it.</p> <h3> The UTF-8 trap that mangles your text </h3> <p>Most quick base64 tools feed your text straight into the browser's built-in <code>btoa()</code>.",
+          "UTF-8 is the only sane default.</li> <li> <strong>Line breaks inside the output.</strong> Some encoders wrap output at 76 characters (the old MIME habit)."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "OpenBot",
+        "slug": "openbot",
+        "description": "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting. The cost is whatever model providers you connect.</p> <ol> <li>Download the installer for your OS from GitHub Releases (macOS, Windows, Linux).</li> <li>Install it and open the app.</li> <li>Pick a provider.",
+        "summary": "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting. The cost is whatever model providers you connect.</p> <ol> <li>Download the installer for your OS from GitHub Releases (macOS, Windows, Linux).</li> <li>Install it and open the app.</li> <li>Pick a provider.",
+        "link": "https://dev.to/ziadtaha/openbot-one-free-app-to-run-codex-claude-and-gemini-agents-together-k0d",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:58:34.000Z",
+        "keywords": [
+          "ai",
+          "opensource",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "opensource",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "opensource-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for opensource workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "You chain agents and approval steps, for example: one agent summarizes last week's issues, one collects numbers, one writes the report, then it waits for your approval before posting.",
+          "Links: https://openbot.run/ and https://github.com/nightly-labs/openbot <p>Most people I talk to use one AI coding tool at a time.",
+          "Free for personal use means teams should check the terms.</p> <p>If you try it, start with one agent and one small repo."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How I Built",
+        "slug": "how-i-built",
+        "description": "A single message file — an .eml, an Outlook .msg or a winmail.dat attachment — opens the same way in the <a href=\"https://www.toolsofweb.com/tools/file/email-file-viewer\" rel=\"noopener noreferrer\">Email File Viewer</a>. RFC 4155, published by the IETF in September 2005, defines the application/mbox media type: each message begins with a separator line starting with \"From \" that names the sender and the date and time it was received.",
+        "summary": "A single message file — an .eml, an Outlook .msg or a winmail.dat attachment — opens the same way in the <a href=\"https://www.toolsofweb.com/tools/file/email-file-viewer\" rel=\"noopener noreferrer\">Email File Viewer</a>. RFC 4155, published by the IETF in September 2005, defines the application/mbox media type: each message begins with a separator line starting with \"From \" that names the sender and the date and time it was received.",
+        "link": "https://dev.to/usamafarooq/how-i-built-a-free-mbox-viewer-for-the-browser-1f1a",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-03T04:56:42.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "tutorial",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "tutorial"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Desktop viewers want an install and a licence first; upload-based ones ask you to hand years of private mail to a server you do not control, then cap the free tier and paywall the export.",
+          "How I Built a Free MBOX Viewer for the Browser An .mbox file is email messages stacked one after another in a single plain-text file — and a Gmail Takeout archive can hold 100,000 of them.",
+          "The viewer scans the file in chunks and builds a lightweight index, then only loads a message in full when you open it, so mailboxes with 100,000+ messages and files of several gigabytes stay usable."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-02T00:28:58.050Z",
     "lastUpdated": "2026-12-02T00:28:58.050Z",
     "visibleDate": "Dec 2, 2026",

@@ -7,6 +7,659 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-07T17:36:48.498Z",
+    "lastUpdated": "2026-12-07T17:36:48.498Z",
+    "visibleDate": "Dec 7, 2026",
+    "url": "pages/2026-12-07-173648498-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-07-173648498-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Converge (YC S23)",
+      "What it costs",
+      "GitHub needs collective"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Converge (YC S23), What it costs, GitHub needs collective. Productivity st",
+    "tools": [
+      {
+        "name": "Converge (YC S23)",
+        "slug": "converge-yc-s23",
+        "description": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
+        "summary": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
+        "link": "https://www.runconverge.com/careers/product-engineer",
+        "source": "Hacker News",
+        "isoDate": "2026-12-07T17:01:25.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "What it costs",
+        "slug": "what-it-costs",
+        "description": "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members. Healthchecks.io Business drops to $16 a month ($192 a year), UptimeRobot Solo's 50-monitor tier to $24, Better Stack to $97 by our math ($29 per responder and $17 per heartbeat pack), and Pingstack Pro to $120 a year.",
+        "summary": "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members. Healthchecks.io Business drops to $16 a month ($192 a year), UptimeRobot Solo's 50-monitor tier to $24, Better Stack to $97 by our math ($29 per responder and $17 per heartbeat pack), and Pingstack Pro to $120 a year.",
+        "link": "https://dev.to/pingstack/what-it-costs-to-monitor-50-cron-jobs-in-2026-52ol",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-07T17:00:14.000Z",
+        "keywords": [
+          "infrastructure",
+          "monitoring",
+          "saas",
+          "tools",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "infrastructure",
+          "monitoring",
+          "saas"
+        ],
+        "pros": [
+          "Great for infrastructure",
+          "monitoring-ready automation",
+          "Great for infrastructure"
+        ],
+        "cons": [
+          "Overkill for infrastructure experiments",
+          "Needs extra setup for monitoring workflows",
+          "Overkill for infrastructure experiments"
+        ],
+        "highlights": [
+          "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members.",
+          "Its cron support goes deep, including start signals that catch jobs that hang.</p> <p>Pick it if cron is all you need, if you want to self-host, or if you're an open-source project or a nonprofit.",
+          "The free Hacker plan has 5 monitors and one user, with email and Slack alerts only.</p> <p>Pick it if a small number of jobs carry a lot of weight and you want the most detail on each one."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "GitHub needs collective",
+        "slug": "github-needs-collective",
+        "description": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 18 # Comments: 2",
+        "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 18 # Comments: 2",
+        "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+        "source": "Hacker News",
+        "isoDate": "2026-12-07T16:54:26.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": "https://github.com?ref=XXXX"
+      },
+      {
+        "name": "A provider 429 vs my own rate limit",
+        "slug": "a-provider-429-vs-my-own-rate-limit",
+        "description": "A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message. A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message.",
+        "summary": "A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message. A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message.",
+        "link": "https://dev.to/mobeenahmedgondal/a-provider-429-vs-my-own-rate-limit-reading-the-headers-before-blaming-the-code-mk8",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-07T16:49:32.000Z",
+        "keywords": [
+          "php",
+          "webdev",
+          "api",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "php",
+          "webdev",
+          "api"
+        ],
+        "pros": [
+          "Great for php",
+          "webdev-ready automation",
+          "Great for php"
+        ],
+        "cons": [
+          "Overkill for php experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for php experiments"
+        ],
+        "highlights": [
+          "A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message.",
+          "A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message.",
+          "I once spent an afternoon loosening my own rate limit, convinced it was too strict, while the real problem was that I had used up my free-tier quota for the day."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Small acts of",
+        "slug": "small-acts-of",
+        "description": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 11 # Comments: 0",
+        "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 11 # Comments: 0",
+        "link": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+        "source": "Hacker News",
+        "isoDate": "2026-12-07T16:44:34.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-07T17:36:48.498Z",
+    "lastUpdated": "2026-12-07T17:36:48.498Z",
+    "visibleDate": "Dec 7, 2026",
+    "url": "pages/2026-12-07-173648498-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-07-173648498-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Converge (YC S23)",
+      "What it costs",
+      "GitHub needs collective"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Converge (YC S23), What it costs, GitHub needs collective. Reliabl",
+    "tools": [
+      {
+        "name": "Converge (YC S23)",
+        "slug": "converge-yc-s23",
+        "description": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
+        "summary": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
+        "link": "https://www.runconverge.com/careers/product-engineer",
+        "source": "Hacker News",
+        "isoDate": "2026-12-07T17:01:25.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "What it costs",
+        "slug": "what-it-costs",
+        "description": "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members. Healthchecks.io Business drops to $16 a month ($192 a year), UptimeRobot Solo's 50-monitor tier to $24, Better Stack to $97 by our math ($29 per responder and $17 per heartbeat pack), and Pingstack Pro to $120 a year.",
+        "summary": "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members. Healthchecks.io Business drops to $16 a month ($192 a year), UptimeRobot Solo's 50-monitor tier to $24, Better Stack to $97 by our math ($29 per responder and $17 per heartbeat pack), and Pingstack Pro to $120 a year.",
+        "link": "https://dev.to/pingstack/what-it-costs-to-monitor-50-cron-jobs-in-2026-52ol",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-07T17:00:14.000Z",
+        "keywords": [
+          "infrastructure",
+          "monitoring",
+          "saas",
+          "tools",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "infrastructure",
+          "monitoring",
+          "saas"
+        ],
+        "pros": [
+          "Great for infrastructure",
+          "monitoring-ready automation",
+          "Great for infrastructure"
+        ],
+        "cons": [
+          "Overkill for infrastructure experiments",
+          "Needs extra setup for monitoring workflows",
+          "Overkill for infrastructure experiments"
+        ],
+        "highlights": [
+          "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members.",
+          "Its cron support goes deep, including start signals that catch jobs that hang.</p> <p>Pick it if cron is all you need, if you want to self-host, or if you're an open-source project or a nonprofit.",
+          "The free Hacker plan has 5 monitors and one user, with email and Slack alerts only.</p> <p>Pick it if a small number of jobs carry a lot of weight and you want the most detail on each one."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "GitHub needs collective",
+        "slug": "github-needs-collective",
+        "description": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 18 # Comments: 2",
+        "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 18 # Comments: 2",
+        "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+        "source": "Hacker News",
+        "isoDate": "2026-12-07T16:54:26.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": "https://github.com?ref=XXXX"
+      },
+      {
+        "name": "A provider 429 vs my own rate limit",
+        "slug": "a-provider-429-vs-my-own-rate-limit",
+        "description": "A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message. A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message.",
+        "summary": "A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message. A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message.",
+        "link": "https://dev.to/mobeenahmedgondal/a-provider-429-vs-my-own-rate-limit-reading-the-headers-before-blaming-the-code-mk8",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-07T16:49:32.000Z",
+        "keywords": [
+          "php",
+          "webdev",
+          "api",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "php",
+          "webdev",
+          "api"
+        ],
+        "pros": [
+          "Great for php",
+          "webdev-ready automation",
+          "Great for php"
+        ],
+        "cons": [
+          "Overkill for php experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for php experiments"
+        ],
+        "highlights": [
+          "A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message.",
+          "A provider response carries their fingerprint: their server header, their own rate-limit headers like X-RateLimit-Remaining, sometimes a request id I can quote back to them in a support message.",
+          "I once spent an afternoon loosening my own rate limit, convinced it was too strict, while the real problem was that I had used up my free-tier quota for the day."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-07T17:36:48.498Z",
+    "lastUpdated": "2026-12-07T17:36:48.498Z",
+    "visibleDate": "Dec 7, 2026",
+    "url": "pages/2026-12-07-173648498-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-07-173648498-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Converge (YC S23)",
+      "What it costs"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Converge (YC S23), What it costs. Gitpod brings z",
+    "tools": [
+      {
+        "name": "Converge (YC S23)",
+        "slug": "converge-yc-s23",
+        "description": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
+        "summary": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
+        "link": "https://www.runconverge.com/careers/product-engineer",
+        "source": "Hacker News",
+        "isoDate": "2026-12-07T17:01:25.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "What it costs",
+        "slug": "what-it-costs",
+        "description": "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members. Healthchecks.io Business drops to $16 a month ($192 a year), UptimeRobot Solo's 50-monitor tier to $24, Better Stack to $97 by our math ($29 per responder and $17 per heartbeat pack), and Pingstack Pro to $120 a year.",
+        "summary": "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members. Healthchecks.io Business drops to $16 a month ($192 a year), UptimeRobot Solo's 50-monitor tier to $24, Better Stack to $97 by our math ($29 per responder and $17 per heartbeat pack), and Pingstack Pro to $120 a year.",
+        "link": "https://dev.to/pingstack/what-it-costs-to-monitor-50-cron-jobs-in-2026-52ol",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-07T17:00:14.000Z",
+        "keywords": [
+          "infrastructure",
+          "monitoring",
+          "saas",
+          "tools",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "infrastructure",
+          "monitoring",
+          "saas"
+        ],
+        "pros": [
+          "Great for infrastructure",
+          "monitoring-ready automation",
+          "Great for infrastructure"
+        ],
+        "cons": [
+          "Overkill for infrastructure experiments",
+          "Needs extra setup for monitoring workflows",
+          "Overkill for infrastructure experiments"
+        ],
+        "highlights": [
+          "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members.",
+          "Its cron support goes deep, including start signals that catch jobs that hang.</p> <p>Pick it if cron is all you need, if you want to self-host, or if you're an open-source project or a nonprofit.",
+          "The free Hacker plan has 5 monitors and one user, with email and Slack alerts only.</p> <p>Pick it if a small number of jobs carry a lot of weight and you want the most detail on each one."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-07T17:36:48.498Z",
+    "lastUpdated": "2026-12-07T17:36:48.498Z",
+    "visibleDate": "Dec 7, 2026",
+    "url": "pages/2026-12-07-173648498-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-07-173648498-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Converge (YC S23)",
+      "What it costs",
+      "GitHub needs collective"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Converge (YC S23), What it costs, GitHub needs collective. New launches ",
+    "tools": [
+      {
+        "name": "Converge (YC S23)",
+        "slug": "converge-yc-s23",
+        "description": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
+        "summary": "Article URL: https://www.runconverge.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=50797518 Points: 0 # Comments: 0",
+        "link": "https://www.runconverge.com/careers/product-engineer",
+        "source": "Hacker News",
+        "isoDate": "2026-12-07T17:01:25.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "What it costs",
+        "slug": "what-it-costs",
+        "description": "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members. Healthchecks.io Business drops to $16 a month ($192 a year), UptimeRobot Solo's 50-monitor tier to $24, Better Stack to $97 by our math ($29 per responder and $17 per heartbeat pack), and Pingstack Pro to $120 a year.",
+        "summary": "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members. Healthchecks.io Business drops to $16 a month ($192 a year), UptimeRobot Solo's 50-monitor tier to $24, Better Stack to $97 by our math ($29 per responder and $17 per heartbeat pack), and Pingstack Pro to $120 a year.",
+        "link": "https://dev.to/pingstack/what-it-costs-to-monitor-50-cron-jobs-in-2026-52ol",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-07T17:00:14.000Z",
+        "keywords": [
+          "infrastructure",
+          "monitoring",
+          "saas",
+          "tools",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "infrastructure",
+          "monitoring",
+          "saas"
+        ],
+        "pros": [
+          "Great for infrastructure",
+          "monitoring-ready automation",
+          "Great for infrastructure"
+        ],
+        "cons": [
+          "Overkill for infrastructure experiments",
+          "Needs extra setup for monitoring workflows",
+          "Overkill for infrastructure experiments"
+        ],
+        "highlights": [
+          "Say you reach 100 jobs and three people need to log in: Dead Man's Snitch stays at $19, since Private Eye covers 100 snitches and unlimited team members.",
+          "Its cron support goes deep, including start signals that catch jobs that hang.</p> <p>Pick it if cron is all you need, if you want to self-host, or if you're an open-source project or a nonprofit.",
+          "The free Hacker plan has 5 monitors and one user, with email and Slack alerts only.</p> <p>Pick it if a small number of jobs carry a lot of weight and you want the most detail on each one."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "GitHub needs collective",
+        "slug": "github-needs-collective",
+        "description": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 18 # Comments: 2",
+        "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 18 # Comments: 2",
+        "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+        "source": "Hacker News",
+        "isoDate": "2026-12-07T16:54:26.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": "https://github.com?ref=XXXX"
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-06T14:44:01.176Z",
     "lastUpdated": "2026-12-06T14:44:01.176Z",
     "visibleDate": "Dec 6, 2026",

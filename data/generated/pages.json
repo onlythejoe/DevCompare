@@ -7,6 +7,687 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-12T21:05:36.177Z",
+    "lastUpdated": "2026-12-12T21:05:36.177Z",
+    "visibleDate": "Dec 12, 2026",
+    "url": "pages/2026-12-12-210536177-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-12-210536177-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      },
+      {
+        "slug": "design-prototyping",
+        "name": "Design & Prototyping"
+      }
+    ],
+    "toolHighlights": [
+      "I Ran a",
+      "Is your son",
+      "I built a"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include I Ran a, Is your son, I built a. Productivity stacks that keep developer t",
+    "tools": [
+      {
+        "name": "I Ran a",
+        "slug": "i-ran-a",
+        "description": "Tools fail on real inputs, and the failure is usually in the import step, not the headline feature.</p> <p><strong>Week two: does it survive your second attempt?</strong> Almost everything works once. You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+        "summary": "Tools fail on real inputs, and the failure is usually in the import step, not the headline feature.</p> <p><strong>Week two: does it survive your second attempt?</strong> Almost everything works once. You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+        "link": "https://dev.to/bestpickjournal/i-ran-a-two-week-shadow-test-before-cancelling-five-ai-tools-here-is-the-protocol-hl6",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T20:39:34.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "saas",
+          "tools",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "saas"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Both had impressive demos and both broke on my actual files: one refused a PDF with scanned pages, the other silently dropped table formatting on import.",
+          "You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+          "Both had impressive demos and both broke on my actual files: one refused a PDF with scanned pages, the other silently dropped table formatting on import."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Is your son",
+        "slug": "is-your-son",
+        "description": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 10 # Comments: 2",
+        "summary": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 10 # Comments: 2",
+        "link": "https://dennis.text-incubation.com/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-12T20:15:32.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "I built a",
+        "slug": "i-built-a",
+        "description": "If your daily workflow involves bouncing between design tools, reference images, snippets, and browser tabs, Windows clipboard history only gets you halfway there. If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.",
+        "summary": "If your daily workflow involves bouncing between design tools, reference images, snippets, and browser tabs, Windows clipboard history only gets you halfway there. If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.",
+        "link": "https://dev.to/stickypaste/i-built-a-floating-reference-dock-quick-paste-board-for-windows-because-i-got-tired-of-alt-tabbing-47l2",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T20:10:28.000Z",
+        "keywords": [
+          "buildinpublic",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "buildinpublic",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for buildinpublic",
+          "productivity-ready automation",
+          "Great for buildinpublic"
+        ],
+        "cons": [
+          "Overkill for buildinpublic experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for buildinpublic experiments"
+        ],
+        "highlights": [
+          "If your daily workflow involves bouncing between design tools, reference images, snippets, and browser tabs, Windows clipboard history only gets you halfway there.",
+          "If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.",
+          "If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.</p>"
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "12 Free Open-Source",
+        "slug": "12-free-open-source",
+        "description": "Adobe Media Encoder / Paid converters HandBrake Open-Source (GPL) Fast, batch-capable video transcoder that shrinks multi-gigabyte screen recordings into web-ready MP4/WebM/AV1 files. Bluetooth / Messaging apps compressing photos PairDrop Open-Source (GPL) Zero-install browser-based local file sharing via WebRTC—open one URL on two devices on the same Wi-Fi and drop files instantly.",
+        "summary": "Adobe Media Encoder / Paid converters HandBrake Open-Source (GPL) Fast, batch-capable video transcoder that shrinks multi-gigabyte screen recordings into web-ready MP4/WebM/AV1 files. Bluetooth / Messaging apps compressing photos PairDrop Open-Source (GPL) Zero-install browser-based local file sharing via WebRTC—open one URL on two devices on the same Wi-Fi and drop files instantly.",
+        "link": "https://dev.to/aa8601213213/12-free-open-source-tools-that-replaced-my-paid-subscriptions-in-2026-3de3",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T19:54:43.000Z",
+        "keywords": [
+          "opensource",
+          "productivity",
+          "webdev",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "opensource",
+          "productivity",
+          "webdev"
+        ],
+        "pros": [
+          "Great for opensource",
+          "productivity-ready automation",
+          "Great for opensource"
+        ],
+        "cons": [
+          "Overkill for opensource experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for opensource experiments"
+        ],
+        "highlights": [
+          "Adobe Media Encoder / Paid converters HandBrake Open-Source (GPL) Fast, batch-capable video transcoder that shrinks multi-gigabyte screen recordings into web-ready MP4/WebM/AV1 files.",
+          "Paid media players / Codec packs VLC Open-Source (GPL) Plays virtually any audio or video format (including broken streams, MKV, FLAC, and network streams) with zero telemetry.",
+          "TreeSize Pro / Slow disk analyzers WizTree Free for Personal Use Reads the NTFS Master File Table (MFT) directly to map a 1 TB drive in ~2 seconds with a visual treemap."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "A tradesman, a workshop, and Meta's Muse agent",
+        "slug": "a-tradesman-a-workshop-and-meta-s-muse-agent",
+        "description": "Muse built the structure, filed 25 equipment manuals for an old tablet I use as a workshop display, and indexes every receipt so I can find proof of purchase in seconds instead of digging through email. Never pay anyone for a code, and only ever enter it inside the official Muse app or site.</p> <p><em>Repeated disclosure: OFE3O4 is my code; an eligible redemption gives you 1 billion tokens and gives me the same.",
+        "summary": "Muse built the structure, filed 25 equipment manuals for an old tablet I use as a workshop display, and indexes every receipt so I can find proof of purchase in seconds instead of digging through email. Never pay anyone for a code, and only ever enter it inside the official Muse app or site.</p> <p><em>Repeated disclosure: OFE3O4 is my code; an eligible redemption gives you 1 billion tokens and gives me the same.",
+        "link": "https://dev.to/workshopnotes/a-tradesman-a-workshop-and-metas-muse-agent-what-it-actually-does-for-me-391j",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T19:30:49.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "discuss",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "This week it set up print-on-demand shops for my photography, published twelve designs, and ran quality assurance on a digital maintenance toolkit I'm selling — formula checks, print setup, the lot.",
+          "What I do have is a workshop full of tools, an e-bike I maintain myself, a daughter I'm teaching to fish, and a head full of project details I used to keep in notebooks and screenshots.",
+          "I make it verify prices, specs and compatibility against live sources, and it has to distinguish confirmed facts from assumptions in everything it writes down.</li> <li>It is not magic."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-12T21:05:36.177Z",
+    "lastUpdated": "2026-12-12T21:05:36.177Z",
+    "visibleDate": "Dec 12, 2026",
+    "url": "pages/2026-12-12-210536177-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-12-210536177-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      },
+      {
+        "slug": "design-prototyping",
+        "name": "Design & Prototyping"
+      }
+    ],
+    "toolHighlights": [
+      "I Ran a",
+      "Is your son",
+      "I built a"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include I Ran a, Is your son, I built a. Reliable remote debugging minimiz",
+    "tools": [
+      {
+        "name": "I Ran a",
+        "slug": "i-ran-a",
+        "description": "Tools fail on real inputs, and the failure is usually in the import step, not the headline feature.</p> <p><strong>Week two: does it survive your second attempt?</strong> Almost everything works once. You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+        "summary": "Tools fail on real inputs, and the failure is usually in the import step, not the headline feature.</p> <p><strong>Week two: does it survive your second attempt?</strong> Almost everything works once. You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+        "link": "https://dev.to/bestpickjournal/i-ran-a-two-week-shadow-test-before-cancelling-five-ai-tools-here-is-the-protocol-hl6",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T20:39:34.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "saas",
+          "tools",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "saas"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Both had impressive demos and both broke on my actual files: one refused a PDF with scanned pages, the other silently dropped table formatting on import.",
+          "You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+          "Both had impressive demos and both broke on my actual files: one refused a PDF with scanned pages, the other silently dropped table formatting on import."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Is your son",
+        "slug": "is-your-son",
+        "description": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 10 # Comments: 2",
+        "summary": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 10 # Comments: 2",
+        "link": "https://dennis.text-incubation.com/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-12T20:15:32.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "I built a",
+        "slug": "i-built-a",
+        "description": "If your daily workflow involves bouncing between design tools, reference images, snippets, and browser tabs, Windows clipboard history only gets you halfway there. If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.",
+        "summary": "If your daily workflow involves bouncing between design tools, reference images, snippets, and browser tabs, Windows clipboard history only gets you halfway there. If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.",
+        "link": "https://dev.to/stickypaste/i-built-a-floating-reference-dock-quick-paste-board-for-windows-because-i-got-tired-of-alt-tabbing-47l2",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T20:10:28.000Z",
+        "keywords": [
+          "buildinpublic",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "buildinpublic",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for buildinpublic",
+          "productivity-ready automation",
+          "Great for buildinpublic"
+        ],
+        "cons": [
+          "Overkill for buildinpublic experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for buildinpublic experiments"
+        ],
+        "highlights": [
+          "If your daily workflow involves bouncing between design tools, reference images, snippets, and browser tabs, Windows clipboard history only gets you halfway there.",
+          "If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.",
+          "If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.</p>"
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "12 Free Open-Source",
+        "slug": "12-free-open-source",
+        "description": "Adobe Media Encoder / Paid converters HandBrake Open-Source (GPL) Fast, batch-capable video transcoder that shrinks multi-gigabyte screen recordings into web-ready MP4/WebM/AV1 files. Bluetooth / Messaging apps compressing photos PairDrop Open-Source (GPL) Zero-install browser-based local file sharing via WebRTC—open one URL on two devices on the same Wi-Fi and drop files instantly.",
+        "summary": "Adobe Media Encoder / Paid converters HandBrake Open-Source (GPL) Fast, batch-capable video transcoder that shrinks multi-gigabyte screen recordings into web-ready MP4/WebM/AV1 files. Bluetooth / Messaging apps compressing photos PairDrop Open-Source (GPL) Zero-install browser-based local file sharing via WebRTC—open one URL on two devices on the same Wi-Fi and drop files instantly.",
+        "link": "https://dev.to/aa8601213213/12-free-open-source-tools-that-replaced-my-paid-subscriptions-in-2026-3de3",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T19:54:43.000Z",
+        "keywords": [
+          "opensource",
+          "productivity",
+          "webdev",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "opensource",
+          "productivity",
+          "webdev"
+        ],
+        "pros": [
+          "Great for opensource",
+          "productivity-ready automation",
+          "Great for opensource"
+        ],
+        "cons": [
+          "Overkill for opensource experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for opensource experiments"
+        ],
+        "highlights": [
+          "Adobe Media Encoder / Paid converters HandBrake Open-Source (GPL) Fast, batch-capable video transcoder that shrinks multi-gigabyte screen recordings into web-ready MP4/WebM/AV1 files.",
+          "Paid media players / Codec packs VLC Open-Source (GPL) Plays virtually any audio or video format (including broken streams, MKV, FLAC, and network streams) with zero telemetry.",
+          "TreeSize Pro / Slow disk analyzers WizTree Free for Personal Use Reads the NTFS Master File Table (MFT) directly to map a 1 TB drive in ~2 seconds with a visual treemap."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-12T21:05:36.177Z",
+    "lastUpdated": "2026-12-12T21:05:36.177Z",
+    "visibleDate": "Dec 12, 2026",
+    "url": "pages/2026-12-12-210536177-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-12-210536177-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I Ran a",
+      "Is your son"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include I Ran a, Is your son. Gitpod brings zero-config w",
+    "tools": [
+      {
+        "name": "I Ran a",
+        "slug": "i-ran-a",
+        "description": "Tools fail on real inputs, and the failure is usually in the import step, not the headline feature.</p> <p><strong>Week two: does it survive your second attempt?</strong> Almost everything works once. You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+        "summary": "Tools fail on real inputs, and the failure is usually in the import step, not the headline feature.</p> <p><strong>Week two: does it survive your second attempt?</strong> Almost everything works once. You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+        "link": "https://dev.to/bestpickjournal/i-ran-a-two-week-shadow-test-before-cancelling-five-ai-tools-here-is-the-protocol-hl6",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T20:39:34.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "saas",
+          "tools",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "saas"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Both had impressive demos and both broke on my actual files: one refused a PDF with scanned pages, the other silently dropped table formatting on import.",
+          "You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+          "Both had impressive demos and both broke on my actual files: one refused a PDF with scanned pages, the other silently dropped table formatting on import."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Is your son",
+        "slug": "is-your-son",
+        "description": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 10 # Comments: 2",
+        "summary": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 10 # Comments: 2",
+        "link": "https://dennis.text-incubation.com/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-12T20:15:32.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-12T21:05:36.177Z",
+    "lastUpdated": "2026-12-12T21:05:36.177Z",
+    "visibleDate": "Dec 12, 2026",
+    "url": "pages/2026-12-12-210536177-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-12-210536177-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      },
+      {
+        "slug": "design-prototyping",
+        "name": "Design & Prototyping"
+      }
+    ],
+    "toolHighlights": [
+      "I Ran a",
+      "Is your son",
+      "I built a"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include I Ran a, Is your son, I built a. New launches that are shipping with aut",
+    "tools": [
+      {
+        "name": "I Ran a",
+        "slug": "i-ran-a",
+        "description": "Tools fail on real inputs, and the failure is usually in the import step, not the headline feature.</p> <p><strong>Week two: does it survive your second attempt?</strong> Almost everything works once. You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+        "summary": "Tools fail on real inputs, and the failure is usually in the import step, not the headline feature.</p> <p><strong>Week two: does it survive your second attempt?</strong> Almost everything works once. You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+        "link": "https://dev.to/bestpickjournal/i-ran-a-two-week-shadow-test-before-cancelling-five-ai-tools-here-is-the-protocol-hl6",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T20:39:34.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "saas",
+          "tools",
+          "dev",
+          "software"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "saas"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Both had impressive demos and both broke on my actual files: one refused a PDF with scanned pages, the other silently dropped table formatting on import.",
+          "You are either impressed by the onboarding or annoyed by a limit, and neither tells you whether the tool will still be useful in week six.</p> <p>So I stopped deciding on the trial deadline.",
+          "Both had impressive demos and both broke on my actual files: one refused a PDF with scanned pages, the other silently dropped table formatting on import."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Is your son",
+        "slug": "is-your-son",
+        "description": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 10 # Comments: 2",
+        "summary": "Article URL: https://dennis.text-incubation.com/ Comments URL: https://news.ycombinator.com/item?id=50869132 Points: 10 # Comments: 2",
+        "link": "https://dennis.text-incubation.com/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-12T20:15:32.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "I built a",
+        "slug": "i-built-a",
+        "description": "If your daily workflow involves bouncing between design tools, reference images, snippets, and browser tabs, Windows clipboard history only gets you halfway there. If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.",
+        "summary": "If your daily workflow involves bouncing between design tools, reference images, snippets, and browser tabs, Windows clipboard history only gets you halfway there. If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.",
+        "link": "https://dev.to/stickypaste/i-built-a-floating-reference-dock-quick-paste-board-for-windows-because-i-got-tired-of-alt-tabbing-47l2",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-12T20:10:28.000Z",
+        "keywords": [
+          "buildinpublic",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "buildinpublic",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for buildinpublic",
+          "productivity-ready automation",
+          "Great for buildinpublic"
+        ],
+        "cons": [
+          "Overkill for buildinpublic experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for buildinpublic experiments"
+        ],
+        "highlights": [
+          "If your daily workflow involves bouncing between design tools, reference images, snippets, and browser tabs, Windows clipboard history only gets you halfway there.",
+          "If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.",
+          "If you spend a lot of time on Windows switching between references and active windows, I'd love any feedback on what feels missing or what shortcut workflows you'd want added next.</p>"
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-11T22:28:29.073Z",
     "lastUpdated": "2026-12-11T22:28:29.073Z",
     "visibleDate": "Dec 11, 2026",

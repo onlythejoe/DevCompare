@@ -7,6 +7,671 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-13T20:25:55.773Z",
+    "lastUpdated": "2026-12-13T20:25:55.773Z",
+    "visibleDate": "Dec 13, 2026",
+    "url": "pages/2026-12-13-202555773-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-13-202555773-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Как скачать видео",
+      "Linux for M4",
+      "Image Duplicate Finder"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Как скачать видео, Linux for M4, Image Duplicate Finder. Productivity stac",
+    "tools": [
+      {
+        "name": "Как скачать видео",
+        "slug": "",
+        "description": "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot. Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами.",
+        "summary": "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot. Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами.",
+        "link": "https://dev.to/ainsider_ru/kak-skachat-vidieo-i-klipy-iz-vk-na-aifon-i-pk-biez-vodianogho-znaka-v-2027-ghodu-1j8h",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-13T20:16:12.000Z",
+        "keywords": [
+          "ai",
+          "telegram",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "telegram",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "telegram-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for telegram workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot.",
+          "В 2027 году лучшим решением стали Telegram-боты.",
+          "Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Linux for M4",
+        "slug": "linux-for-m4",
+        "description": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 7 # Comments: 1",
+        "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 7 # Comments: 1",
+        "link": "https://gravitylinux.org/blog/m4-release/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-13T19:39:58.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Image Duplicate Finder",
+        "slug": "image-duplicate-finder",
+        "description": "Catching potential data integrity issues, mismatched labels, or accidental figure repetition before publication is important for maintaining accuracy in academic literature. Once extracted, it computes perceptual hashes for each image to instantly detect duplicated or reused figures contained within the same document.",
+        "summary": "Catching potential data integrity issues, mismatched labels, or accidental figure repetition before publication is important for maintaining accuracy in academic literature. Once extracted, it computes perceptual hashes for each image to instantly detect duplicated or reused figures contained within the same document.",
+        "link": "https://dev.to/itsevilduck/image-duplicate-finder-for-research-papers-28ln",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-13T19:23:03.000Z",
+        "keywords": [
+          "pdf",
+          "research",
+          "python",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "pdf",
+          "research",
+          "python"
+        ],
+        "pros": [
+          "Great for pdf",
+          "research-ready automation",
+          "Great for pdf"
+        ],
+        "cons": [
+          "Overkill for pdf experiments",
+          "Needs extra setup for research workflows",
+          "Overkill for pdf experiments"
+        ],
+        "highlights": [
+          "Catching potential data integrity issues, mismatched labels, or accidental figure repetition before publication is important for maintaining accuracy in academic literature.",
+          "Once extracted, it computes perceptual hashes for each image to instantly detect duplicated or reused figures contained within the same document.",
+          "To help with this process, I built the Image Duplicate Finder for Research Papers.</p> <p>The tool is designed for researchers, authors, and reviewers."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Clipboard Managers for Mac in 2026",
+        "slug": "clipboard-managers-for-mac-in-2026",
+        "description": "The free plan keeps 3 months of history; <a href=\"https://www.raycast.com/pricing\" rel=\"noopener noreferrer\">Raycast Pro</a> ($10 per month or $96 per year) makes it unlimited and adds Cloud Sync and AI.</p> <h2> 4. If you already use Raycast as a launcher, its Clipboard History handles text, images, colors and links, lets you pin entries, and ignores passwords from password managers by default.",
+        "summary": "The free plan keeps 3 months of history; <a href=\"https://www.raycast.com/pricing\" rel=\"noopener noreferrer\">Raycast Pro</a> ($10 per month or $96 per year) makes it unlimited and adds Cloud Sync and AI.</p> <h2> 4. If you already use Raycast as a launcher, its Clipboard History handles text, images, colors and links, lets you pin entries, and ignores passwords from password managers by default.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/clipboard-managers-for-mac-in-2026-8-compared-for-developers-from-free-maccy-and-spotlight-to-4dll",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-13T19:15:03.000Z",
+        "keywords": [
+          "macos",
+          "productivity",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for macos",
+          "productivity-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "If you already use Raycast as a launcher, its Clipboard History handles text, images, colors and links, lets you pin entries, and ignores passwords from password managers by default.",
+          "Maccy </h2> <p><a href=\"https://maccy.app/\" rel=\"noopener noreferrer\">Maccy</a> does one job: keep your copy history and let you search it fast with the keyboard, using native macOS UI.",
+          "Pastebot 3 is the power-user pick: custom and rule-based Smart Pastebins, stackable filters you apply before pasting, and Stacks for pasting several clips in sequence."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "AI is writing",
+        "slug": "ai-is-writing",
+        "description": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 83 # Comments: 83",
+        "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 83 # Comments: 83",
+        "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "source": "Hacker News",
+        "isoDate": "2026-12-13T19:06:06.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-13T20:25:55.773Z",
+    "lastUpdated": "2026-12-13T20:25:55.773Z",
+    "visibleDate": "Dec 13, 2026",
+    "url": "pages/2026-12-13-202555773-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-13-202555773-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Как скачать видео",
+      "Linux for M4",
+      "Image Duplicate Finder"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Как скачать видео, Linux for M4, Image Duplicate Finder. Reliable ",
+    "tools": [
+      {
+        "name": "Как скачать видео",
+        "slug": "",
+        "description": "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot. Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами.",
+        "summary": "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot. Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами.",
+        "link": "https://dev.to/ainsider_ru/kak-skachat-vidieo-i-klipy-iz-vk-na-aifon-i-pk-biez-vodianogho-znaka-v-2027-ghodu-1j8h",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-13T20:16:12.000Z",
+        "keywords": [
+          "ai",
+          "telegram",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "telegram",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "telegram-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for telegram workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot.",
+          "В 2027 году лучшим решением стали Telegram-боты.",
+          "Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Linux for M4",
+        "slug": "linux-for-m4",
+        "description": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 7 # Comments: 1",
+        "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 7 # Comments: 1",
+        "link": "https://gravitylinux.org/blog/m4-release/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-13T19:39:58.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Image Duplicate Finder",
+        "slug": "image-duplicate-finder",
+        "description": "Catching potential data integrity issues, mismatched labels, or accidental figure repetition before publication is important for maintaining accuracy in academic literature. Once extracted, it computes perceptual hashes for each image to instantly detect duplicated or reused figures contained within the same document.",
+        "summary": "Catching potential data integrity issues, mismatched labels, or accidental figure repetition before publication is important for maintaining accuracy in academic literature. Once extracted, it computes perceptual hashes for each image to instantly detect duplicated or reused figures contained within the same document.",
+        "link": "https://dev.to/itsevilduck/image-duplicate-finder-for-research-papers-28ln",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-13T19:23:03.000Z",
+        "keywords": [
+          "pdf",
+          "research",
+          "python",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "pdf",
+          "research",
+          "python"
+        ],
+        "pros": [
+          "Great for pdf",
+          "research-ready automation",
+          "Great for pdf"
+        ],
+        "cons": [
+          "Overkill for pdf experiments",
+          "Needs extra setup for research workflows",
+          "Overkill for pdf experiments"
+        ],
+        "highlights": [
+          "Catching potential data integrity issues, mismatched labels, or accidental figure repetition before publication is important for maintaining accuracy in academic literature.",
+          "Once extracted, it computes perceptual hashes for each image to instantly detect duplicated or reused figures contained within the same document.",
+          "To help with this process, I built the Image Duplicate Finder for Research Papers.</p> <p>The tool is designed for researchers, authors, and reviewers."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Clipboard Managers for Mac in 2026",
+        "slug": "clipboard-managers-for-mac-in-2026",
+        "description": "The free plan keeps 3 months of history; <a href=\"https://www.raycast.com/pricing\" rel=\"noopener noreferrer\">Raycast Pro</a> ($10 per month or $96 per year) makes it unlimited and adds Cloud Sync and AI.</p> <h2> 4. If you already use Raycast as a launcher, its Clipboard History handles text, images, colors and links, lets you pin entries, and ignores passwords from password managers by default.",
+        "summary": "The free plan keeps 3 months of history; <a href=\"https://www.raycast.com/pricing\" rel=\"noopener noreferrer\">Raycast Pro</a> ($10 per month or $96 per year) makes it unlimited and adds Cloud Sync and AI.</p> <h2> 4. If you already use Raycast as a launcher, its Clipboard History handles text, images, colors and links, lets you pin entries, and ignores passwords from password managers by default.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/clipboard-managers-for-mac-in-2026-8-compared-for-developers-from-free-maccy-and-spotlight-to-4dll",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-13T19:15:03.000Z",
+        "keywords": [
+          "macos",
+          "productivity",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for macos",
+          "productivity-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "If you already use Raycast as a launcher, its Clipboard History handles text, images, colors and links, lets you pin entries, and ignores passwords from password managers by default.",
+          "Maccy </h2> <p><a href=\"https://maccy.app/\" rel=\"noopener noreferrer\">Maccy</a> does one job: keep your copy history and let you search it fast with the keyboard, using native macOS UI.",
+          "Pastebot 3 is the power-user pick: custom and rule-based Smart Pastebins, stackable filters you apply before pasting, and Stacks for pasting several clips in sequence."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-13T20:25:55.773Z",
+    "lastUpdated": "2026-12-13T20:25:55.773Z",
+    "visibleDate": "Dec 13, 2026",
+    "url": "pages/2026-12-13-202555773-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-13-202555773-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Как скачать видео",
+      "Linux for M4"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Как скачать видео, Linux for M4. Gitpod brings ze",
+    "tools": [
+      {
+        "name": "Как скачать видео",
+        "slug": "",
+        "description": "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot. Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами.",
+        "summary": "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot. Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами.",
+        "link": "https://dev.to/ainsider_ru/kak-skachat-vidieo-i-klipy-iz-vk-na-aifon-i-pk-biez-vodianogho-znaka-v-2027-ghodu-1j8h",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-13T20:16:12.000Z",
+        "keywords": [
+          "ai",
+          "telegram",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "telegram",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "telegram-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for telegram workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot.",
+          "В 2027 году лучшим решением стали Telegram-боты.",
+          "Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Linux for M4",
+        "slug": "linux-for-m4",
+        "description": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 7 # Comments: 1",
+        "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 7 # Comments: 1",
+        "link": "https://gravitylinux.org/blog/m4-release/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-13T19:39:58.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-13T20:25:55.773Z",
+    "lastUpdated": "2026-12-13T20:25:55.773Z",
+    "visibleDate": "Dec 13, 2026",
+    "url": "pages/2026-12-13-202555773-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-13-202555773-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Как скачать видео",
+      "Linux for M4",
+      "Image Duplicate Finder"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Как скачать видео, Linux for M4, Image Duplicate Finder. New launches th",
+    "tools": [
+      {
+        "name": "Как скачать видео",
+        "slug": "",
+        "description": "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot. Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами.",
+        "summary": "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot. Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами.",
+        "link": "https://dev.to/ainsider_ru/kak-skachat-vidieo-i-klipy-iz-vk-na-aifon-i-pk-biez-vodianogho-znaka-v-2027-ghodu-1j8h",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-13T20:16:12.000Z",
+        "keywords": [
+          "ai",
+          "telegram",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "telegram",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "telegram-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for telegram workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Шаг 2: Откройте проверенный Telegram-бот @neiroseti_free_baza_ai_bot.",
+          "В 2027 году лучшим решением стали Telegram-боты.",
+          "Использование бота для загрузки медиафайлов обладает рядом неоспоримых плюсов: Формат MP4 (H.264): Идеальная совместимость со всеми плеерами, телевизорами и смартфонами."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Linux for M4",
+        "slug": "linux-for-m4",
+        "description": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 7 # Comments: 1",
+        "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 7 # Comments: 1",
+        "link": "https://gravitylinux.org/blog/m4-release/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-13T19:39:58.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Image Duplicate Finder",
+        "slug": "image-duplicate-finder",
+        "description": "Catching potential data integrity issues, mismatched labels, or accidental figure repetition before publication is important for maintaining accuracy in academic literature. Once extracted, it computes perceptual hashes for each image to instantly detect duplicated or reused figures contained within the same document.",
+        "summary": "Catching potential data integrity issues, mismatched labels, or accidental figure repetition before publication is important for maintaining accuracy in academic literature. Once extracted, it computes perceptual hashes for each image to instantly detect duplicated or reused figures contained within the same document.",
+        "link": "https://dev.to/itsevilduck/image-duplicate-finder-for-research-papers-28ln",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-13T19:23:03.000Z",
+        "keywords": [
+          "pdf",
+          "research",
+          "python",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "pdf",
+          "research",
+          "python"
+        ],
+        "pros": [
+          "Great for pdf",
+          "research-ready automation",
+          "Great for pdf"
+        ],
+        "cons": [
+          "Overkill for pdf experiments",
+          "Needs extra setup for research workflows",
+          "Overkill for pdf experiments"
+        ],
+        "highlights": [
+          "Catching potential data integrity issues, mismatched labels, or accidental figure repetition before publication is important for maintaining accuracy in academic literature.",
+          "Once extracted, it computes perceptual hashes for each image to instantly detect duplicated or reused figures contained within the same document.",
+          "To help with this process, I built the Image Duplicate Finder for Research Papers.</p> <p>The tool is designed for researchers, authors, and reviewers."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-12T21:05:36.177Z",
     "lastUpdated": "2026-12-12T21:05:36.177Z",
     "visibleDate": "Dec 12, 2026",

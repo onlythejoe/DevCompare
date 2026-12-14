@@ -7,6 +7,691 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-14T23:34:11.992Z",
+    "lastUpdated": "2026-12-14T23:34:11.992Z",
+    "visibleDate": "Dec 14, 2026",
+    "url": "pages/2026-12-14-233411992-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-14-233411992-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Your Bug Report Got Closed as \"Can't Reproduce\"",
+      "The USB Cable",
+      "How to budget"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Your Bug Report Got Closed as \"Can't Reproduce\", The USB Cable, How to bud",
+    "tools": [
+      {
+        "name": "Your Bug Report Got Closed as \"Can't Reproduce\"",
+        "slug": "your-bug-report-got-closed-as-can-t-reproduce",
+        "description": "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links. With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+        "summary": "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links. With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/your-bug-report-got-closed-as-cant-reproduce-9-mac-tools-id-use-to-write-one-a-maintainer-can-m9m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T23:15:49.000Z",
+        "keywords": [
+          "opensource",
+          "macos",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "opensource",
+          "macos",
+          "productivity"
+        ],
+        "pros": [
+          "Great for opensource",
+          "macos-ready automation",
+          "Great for opensource"
+        ],
+        "cons": [
+          "Overkill for opensource experiments",
+          "Needs extra setup for macos workflows",
+          "Overkill for opensource experiments"
+        ],
+        "highlights": [
+          "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links.",
+          "With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+          "<a href=\"https://asciinema.org/\" rel=\"noopener noreferrer\">asciinema</a> records terminal sessions as text with the timing preserved, so the maintainer can pause and copy the exact command."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The USB Cable",
+        "slug": "the-usb-cable",
+        "description": "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display. The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+        "summary": "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display. The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+        "link": "https://dev.to/atec-systems/the-usb-cable-drawer-mystery-5hd1",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T22:50:06.000Z",
+        "keywords": [
+          "hardware",
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity"
+        ],
+        "useCases": [
+          "hardware",
+          "tools",
+          "dev"
+        ],
+        "pros": [
+          "Great for hardware",
+          "tools-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display.",
+          "The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+          "Your phone happily charges through it, but your computer cannot establish a data connection.</p> <p>Back to the&nbsp;drawer.</p> <p>The second cable works."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to budget",
+        "slug": "how-to-budget",
+        "description": "Two resources from our EVA API team: the t2do cost calculator lets you factor in attempts per usable clip; the Lonemade video model comparison helps you compare supported inputs, output specs, and billing. Budget for every attempt you’ll pay for, including completed clips you end up discarding.</p> <p>Start with a pilot: generate 10 clips at the resolution, aspect ratio, and input settings you’ll actually use.",
+        "summary": "Two resources from our EVA API team: the t2do cost calculator lets you factor in attempts per usable clip; the Lonemade video model comparison helps you compare supported inputs, output specs, and billing. Budget for every attempt you’ll pay for, including completed clips you end up discarding.</p> <p>Start with a pilot: generate 10 clips at the resolution, aspect ratio, and input settings you’ll actually use.",
+        "link": "https://dev.to/aiden_0611/how-to-budget-for-100-usable-ai-video-clips-2ppk",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T22:48:37.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Check whether the API bills by second, token, or request, whether reference video adds cost, and whether failed requests are billed differently from completed clips you discard.",
+          "Check whether the API bills by second, token, or request, whether reference video adds cost, and whether failed requests are billed differently from completed clips you discard.",
+          "If you need 100 usable five-second clips, don’t budget for 500 seconds of generation."
+        ],
+        "pricing": "Paid plans starting at $0",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The Windows IIS",
+        "slug": "the-windows-iis",
+        "description": "Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted. Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted.",
+        "summary": "Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted. Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted.",
+        "link": "https://dev.to/siftsignal/the-windows-iis-attacks-make-patch-completion-a-weak-measure-of-recovery-5bdc",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T22:00:41.000Z",
+        "keywords": [
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity",
+          "ars"
+        ],
+        "useCases": [
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "pros": [
+          "Great for tools",
+          "dev-ready automation",
+          "Great for tools"
+        ],
+        "cons": [
+          "Overkill for tools experiments",
+          "Needs extra setup for dev workflows",
+          "Overkill for tools experiments"
+        ],
+        "highlights": [
+          "Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted.",
+          "Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted.",
+          "Treating this as another urgent patching story misses the harder problem: an update does not establish whether an attacker already gained persistent access."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "OpenAI Launches Skydive",
+        "slug": "openai-launches-skydive",
+        "description": "That gives users an alternative to carrying out each interaction themselves, although the available material does not establish how reliably it handles particular real-world workflows. The supplied OpenAI announcement text does not provide that figure.</p> <h3> Conclusion </h3> <p>Skydive puts voice and text at the center of a new ChatGPT computer-use experience on Mac.",
+        "summary": "That gives users an alternative to carrying out each interaction themselves, although the available material does not establish how reliably it handles particular real-world workflows. The supplied OpenAI announcement text does not provide that figure.</p> <h3> Conclusion </h3> <p>Skydive puts voice and text at the center of a new ChatGPT computer-use experience on Mac.",
+        "link": "https://dev.to/alifar/openai-launches-skydive-in-chatgpt-for-voice-and-text-computer-use-on-mac-4h1g",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T21:30:30.000Z",
+        "keywords": [
+          "ai",
+          "automation",
+          "tools",
+          "openai",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "automation",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "automation-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for automation workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "That gives users an alternative to carrying out each interaction themselves, although the available material does not establish how reliably it handles particular real-world workflows.",
+          "The supplied OpenAI announcement text does not provide that figure.</p> <h3> Conclusion </h3> <p>Skydive puts voice and text at the center of a new ChatGPT computer-use experience on Mac.",
+          "The supplied announcement text is cut off during the regional exclusions, however, so it does not establish the complete list of places where Skydive is unavailable."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-14T23:34:11.992Z",
+    "lastUpdated": "2026-12-14T23:34:11.992Z",
+    "visibleDate": "Dec 14, 2026",
+    "url": "pages/2026-12-14-233411992-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-14-233411992-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Your Bug Report Got Closed as \"Can't Reproduce\"",
+      "The USB Cable",
+      "How to budget"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Your Bug Report Got Closed as \"Can't Reproduce\", The USB Cable, Ho",
+    "tools": [
+      {
+        "name": "Your Bug Report Got Closed as \"Can't Reproduce\"",
+        "slug": "your-bug-report-got-closed-as-can-t-reproduce",
+        "description": "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links. With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+        "summary": "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links. With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/your-bug-report-got-closed-as-cant-reproduce-9-mac-tools-id-use-to-write-one-a-maintainer-can-m9m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T23:15:49.000Z",
+        "keywords": [
+          "opensource",
+          "macos",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "opensource",
+          "macos",
+          "productivity"
+        ],
+        "pros": [
+          "Great for opensource",
+          "macos-ready automation",
+          "Great for opensource"
+        ],
+        "cons": [
+          "Overkill for opensource experiments",
+          "Needs extra setup for macos workflows",
+          "Overkill for opensource experiments"
+        ],
+        "highlights": [
+          "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links.",
+          "With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+          "<a href=\"https://asciinema.org/\" rel=\"noopener noreferrer\">asciinema</a> records terminal sessions as text with the timing preserved, so the maintainer can pause and copy the exact command."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The USB Cable",
+        "slug": "the-usb-cable",
+        "description": "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display. The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+        "summary": "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display. The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+        "link": "https://dev.to/atec-systems/the-usb-cable-drawer-mystery-5hd1",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T22:50:06.000Z",
+        "keywords": [
+          "hardware",
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity"
+        ],
+        "useCases": [
+          "hardware",
+          "tools",
+          "dev"
+        ],
+        "pros": [
+          "Great for hardware",
+          "tools-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display.",
+          "The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+          "Your phone happily charges through it, but your computer cannot establish a data connection.</p> <p>Back to the&nbsp;drawer.</p> <p>The second cable works."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to budget",
+        "slug": "how-to-budget",
+        "description": "Two resources from our EVA API team: the t2do cost calculator lets you factor in attempts per usable clip; the Lonemade video model comparison helps you compare supported inputs, output specs, and billing. Budget for every attempt you’ll pay for, including completed clips you end up discarding.</p> <p>Start with a pilot: generate 10 clips at the resolution, aspect ratio, and input settings you’ll actually use.",
+        "summary": "Two resources from our EVA API team: the t2do cost calculator lets you factor in attempts per usable clip; the Lonemade video model comparison helps you compare supported inputs, output specs, and billing. Budget for every attempt you’ll pay for, including completed clips you end up discarding.</p> <p>Start with a pilot: generate 10 clips at the resolution, aspect ratio, and input settings you’ll actually use.",
+        "link": "https://dev.to/aiden_0611/how-to-budget-for-100-usable-ai-video-clips-2ppk",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T22:48:37.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Check whether the API bills by second, token, or request, whether reference video adds cost, and whether failed requests are billed differently from completed clips you discard.",
+          "Check whether the API bills by second, token, or request, whether reference video adds cost, and whether failed requests are billed differently from completed clips you discard.",
+          "If you need 100 usable five-second clips, don’t budget for 500 seconds of generation."
+        ],
+        "pricing": "Paid plans starting at $0",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The Windows IIS",
+        "slug": "the-windows-iis",
+        "description": "Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted. Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted.",
+        "summary": "Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted. Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted.",
+        "link": "https://dev.to/siftsignal/the-windows-iis-attacks-make-patch-completion-a-weak-measure-of-recovery-5bdc",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T22:00:41.000Z",
+        "keywords": [
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity",
+          "ars"
+        ],
+        "useCases": [
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "pros": [
+          "Great for tools",
+          "dev-ready automation",
+          "Great for tools"
+        ],
+        "cons": [
+          "Overkill for tools experiments",
+          "Needs extra setup for dev workflows",
+          "Overkill for tools experiments"
+        ],
+        "highlights": [
+          "Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted.",
+          "Ars Technica reports fresh attacks against NemesISS, an IIS vulnerability rated 9.8 out of 10, following an earlier Huntress assessment that more than 3,000 servers had been impacted.",
+          "Treating this as another urgent patching story misses the harder problem: an update does not establish whether an attacker already gained persistent access."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-14T23:34:11.992Z",
+    "lastUpdated": "2026-12-14T23:34:11.992Z",
+    "visibleDate": "Dec 14, 2026",
+    "url": "pages/2026-12-14-233411992-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-14-233411992-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Your Bug Report Got Closed as \"Can't Reproduce\"",
+      "The USB Cable"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Your Bug Report Got Closed as \"Can't Reproduce\", ",
+    "tools": [
+      {
+        "name": "Your Bug Report Got Closed as \"Can't Reproduce\"",
+        "slug": "your-bug-report-got-closed-as-can-t-reproduce",
+        "description": "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links. With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+        "summary": "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links. With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/your-bug-report-got-closed-as-cant-reproduce-9-mac-tools-id-use-to-write-one-a-maintainer-can-m9m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T23:15:49.000Z",
+        "keywords": [
+          "opensource",
+          "macos",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "opensource",
+          "macos",
+          "productivity"
+        ],
+        "pros": [
+          "Great for opensource",
+          "macos-ready automation",
+          "Great for opensource"
+        ],
+        "cons": [
+          "Overkill for opensource experiments",
+          "Needs extra setup for macos workflows",
+          "Overkill for opensource experiments"
+        ],
+        "highlights": [
+          "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links.",
+          "With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+          "<a href=\"https://asciinema.org/\" rel=\"noopener noreferrer\">asciinema</a> records terminal sessions as text with the timing preserved, so the maintainer can pause and copy the exact command."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The USB Cable",
+        "slug": "the-usb-cable",
+        "description": "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display. The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+        "summary": "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display. The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+        "link": "https://dev.to/atec-systems/the-usb-cable-drawer-mystery-5hd1",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T22:50:06.000Z",
+        "keywords": [
+          "hardware",
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity"
+        ],
+        "useCases": [
+          "hardware",
+          "tools",
+          "dev"
+        ],
+        "pros": [
+          "Great for hardware",
+          "tools-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display.",
+          "The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+          "Your phone happily charges through it, but your computer cannot establish a data connection.</p> <p>Back to the&nbsp;drawer.</p> <p>The second cable works."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-14T23:34:11.992Z",
+    "lastUpdated": "2026-12-14T23:34:11.992Z",
+    "visibleDate": "Dec 14, 2026",
+    "url": "pages/2026-12-14-233411992-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-14-233411992-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Your Bug Report Got Closed as \"Can't Reproduce\"",
+      "The USB Cable",
+      "How to budget"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Your Bug Report Got Closed as \"Can't Reproduce\", The USB Cable, How to b",
+    "tools": [
+      {
+        "name": "Your Bug Report Got Closed as \"Can't Reproduce\"",
+        "slug": "your-bug-report-got-closed-as-can-t-reproduce",
+        "description": "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links. With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+        "summary": "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links. With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/your-bug-report-got-closed-as-cant-reproduce-9-mac-tools-id-use-to-write-one-a-maintainer-can-m9m",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T23:15:49.000Z",
+        "keywords": [
+          "opensource",
+          "macos",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "opensource",
+          "macos",
+          "productivity"
+        ],
+        "pros": [
+          "Great for opensource",
+          "macos-ready automation",
+          "Great for opensource"
+        ],
+        "cons": [
+          "Overkill for opensource experiments",
+          "Needs extra setup for macos workflows",
+          "Overkill for opensource experiments"
+        ],
+        "highlights": [
+          "Apple's Console guide A 15-second recording beats three paragraphs of \"then I click the thing.\" CleanShot X does screenshots, screen recording and annotation, plus one-click cloud links.",
+          "With <a href=\"https://www.raycast.com/core-features/snippets\" rel=\"noopener noreferrer\">Raycast Snippets</a> you give it a keyword and it expands in any app, with dynamic placeholders like the date.",
+          "<a href=\"https://asciinema.org/\" rel=\"noopener noreferrer\">asciinema</a> records terminal sessions as text with the timing preserved, so the maintainer can pause and copy the exact command."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The USB Cable",
+        "slug": "the-usb-cable",
+        "description": "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display. The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+        "summary": "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display. The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+        "link": "https://dev.to/atec-systems/the-usb-cable-drawer-mystery-5hd1",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T22:50:06.000Z",
+        "keywords": [
+          "hardware",
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity"
+        ],
+        "useCases": [
+          "hardware",
+          "tools",
+          "dev"
+        ],
+        "pros": [
+          "Great for hardware",
+          "tools-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "We tested the application on four different Macs, including Intel and Apple Silicon systems, with USB storage devices, hubs, and a Thunderbolt-connected Studio Display.",
+          "The idea was straightforward: show what is physically connected to the Mac and reveal as much useful information about those connections and cables as macOS makes available.",
+          "Your phone happily charges through it, but your computer cannot establish a data connection.</p> <p>Back to the&nbsp;drawer.</p> <p>The second cable works."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to budget",
+        "slug": "how-to-budget",
+        "description": "Two resources from our EVA API team: the t2do cost calculator lets you factor in attempts per usable clip; the Lonemade video model comparison helps you compare supported inputs, output specs, and billing. Budget for every attempt you’ll pay for, including completed clips you end up discarding.</p> <p>Start with a pilot: generate 10 clips at the resolution, aspect ratio, and input settings you’ll actually use.",
+        "summary": "Two resources from our EVA API team: the t2do cost calculator lets you factor in attempts per usable clip; the Lonemade video model comparison helps you compare supported inputs, output specs, and billing. Budget for every attempt you’ll pay for, including completed clips you end up discarding.</p> <p>Start with a pilot: generate 10 clips at the resolution, aspect ratio, and input settings you’ll actually use.",
+        "link": "https://dev.to/aiden_0611/how-to-budget-for-100-usable-ai-video-clips-2ppk",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-14T22:48:37.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Check whether the API bills by second, token, or request, whether reference video adds cost, and whether failed requests are billed differently from completed clips you discard.",
+          "Check whether the API bills by second, token, or request, whether reference video adds cost, and whether failed requests are billed differently from completed clips you discard.",
+          "If you need 100 usable five-second clips, don’t budget for 500 seconds of generation."
+        ],
+        "pricing": "Paid plans starting at $0",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-13T20:25:55.773Z",
     "lastUpdated": "2026-12-13T20:25:55.773Z",
     "visibleDate": "Dec 13, 2026",

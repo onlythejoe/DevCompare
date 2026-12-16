@@ -7,6 +7,679 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-16T01:37:32.280Z",
+    "lastUpdated": "2026-12-16T01:37:32.280Z",
+    "visibleDate": "Dec 16, 2026",
+    "url": "pages/2026-12-16-013732280-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-16-013732280-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "The legal disclaimer",
+      "New MacBook for .NET Developers in 2026",
+      "7 Free Calculator"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include The legal disclaimer, New MacBook for .NET Developers in 2026, 7 Free Calc",
+    "tools": [
+      {
+        "name": "The legal disclaimer",
+        "slug": "the-legal-disclaimer",
+        "description": "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams. The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+        "summary": "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams. The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/the-legal-disclaimer-you-retype-every-week-is-a-nested-snippet-not-a-paragraph-31la",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:30:43.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "writing",
+          "privacy",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "writing"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams.",
+          "The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+          "When several people send those notes, a reviewed block can live in an organization shared group: someone edits the cloud copy on the website, machines expand after sync."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "New MacBook for .NET Developers in 2026",
+        "slug": "new-macbook-for-net-developers-in-2026",
+        "description": "Download .NET brew install --cask dotnet-sdk dotnet --list-sdks A full .NET IDE on macOS, with ASP.NET Core, EF Core, Blazor and Aspire support, plus a debugger and test runner that work without any AI turned on. Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+        "summary": "Download .NET brew install --cask dotnet-sdk dotnet --list-sdks A full .NET IDE on macOS, with ASP.NET Core, EF Core, Blazor and Aspire support, plus a debugger and test runner that work without any AI turned on. Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/new-macbook-for-net-developers-in-2026-10-apps-id-install-before-running-dotnet-new-rider-4mlb",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:20:18.000Z",
+        "keywords": [
+          "macos",
+          "programming",
+          "ai",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "programming",
+          "ai"
+        ],
+        "pros": [
+          "Great for macos",
+          "programming-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+          "A new MacBook and a .NET job used to mean \"so, which Windows VM are we buying?\" In 2026 the whole loop, from dotnet new to containers to an AI agent in the terminal, runs natively on Apple Silicon.",
+          "In it, run Claude Code (usually a Claude subscription or Anthropic Console account) or Codex CLI (sign in with ChatGPT), both of which edit files and run commands like dotnet test in your repo."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "7 Free Calculator",
+        "slug": "7-free-calculator",
+        "description": "SIP Calculator — see small monthly savings grow </h2> <p>Investing a fixed amount every month grows faster than most people expect, because returns earn returns. Enter a birth date and this calculator gives the exact age in years, months and days — the number you need for applications, eligibility checks and birthday countdowns alike.",
+        "summary": "SIP Calculator — see small monthly savings grow </h2> <p>Investing a fixed amount every month grows faster than most people expect, because returns earn returns. Enter a birth date and this calculator gives the exact age in years, months and days — the number you need for applications, eligibility checks and birthday countdowns alike.",
+        "link": "https://dev.to/abdal35/7-free-calculator-tools-that-give-the-answer-in-seconds-5h1n",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:18:59.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "tools",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "SIP Calculator — see small monthly savings grow </h2> <p>Investing a fixed amount every month grows faster than most people expect, because returns earn returns.",
+          "Enter a birth date and this calculator gives the exact age in years, months and days — the number you need for applications, eligibility checks and birthday countdowns alike.",
+          "Enter a monthly amount, expected yearly return and number of years, and this calculator projects the final value step by step, so you can see what starting early is actually worth."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Can AI Models",
+        "slug": "can-ai-models",
+        "description": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 9 # Comments: 0",
+        "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 9 # Comments: 0",
+        "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-16T01:02:34.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Protect Open Models.",
+        "slug": "protect-open-models",
+        "description": "Article URL: https://openintelligence.foundation/protect-open-models/ Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 148 # Comments: 20",
+        "summary": "Article URL: https://openintelligence.foundation/protect-open-models/ Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 148 # Comments: 20",
+        "link": "https://openintelligence.foundation/protect-open-models/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-16T00:36:57.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-16T01:37:32.280Z",
+    "lastUpdated": "2026-12-16T01:37:32.280Z",
+    "visibleDate": "Dec 16, 2026",
+    "url": "pages/2026-12-16-013732280-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-16-013732280-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "The legal disclaimer",
+      "New MacBook for .NET Developers in 2026",
+      "7 Free Calculator"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include The legal disclaimer, New MacBook for .NET Developers in 2026, 7 F",
+    "tools": [
+      {
+        "name": "The legal disclaimer",
+        "slug": "the-legal-disclaimer",
+        "description": "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams. The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+        "summary": "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams. The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/the-legal-disclaimer-you-retype-every-week-is-a-nested-snippet-not-a-paragraph-31la",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:30:43.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "writing",
+          "privacy",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "writing"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams.",
+          "The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+          "When several people send those notes, a reviewed block can live in an organization shared group: someone edits the cloud copy on the website, machines expand after sync."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "New MacBook for .NET Developers in 2026",
+        "slug": "new-macbook-for-net-developers-in-2026",
+        "description": "Download .NET brew install --cask dotnet-sdk dotnet --list-sdks A full .NET IDE on macOS, with ASP.NET Core, EF Core, Blazor and Aspire support, plus a debugger and test runner that work without any AI turned on. Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+        "summary": "Download .NET brew install --cask dotnet-sdk dotnet --list-sdks A full .NET IDE on macOS, with ASP.NET Core, EF Core, Blazor and Aspire support, plus a debugger and test runner that work without any AI turned on. Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/new-macbook-for-net-developers-in-2026-10-apps-id-install-before-running-dotnet-new-rider-4mlb",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:20:18.000Z",
+        "keywords": [
+          "macos",
+          "programming",
+          "ai",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "programming",
+          "ai"
+        ],
+        "pros": [
+          "Great for macos",
+          "programming-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+          "A new MacBook and a .NET job used to mean \"so, which Windows VM are we buying?\" In 2026 the whole loop, from dotnet new to containers to an AI agent in the terminal, runs natively on Apple Silicon.",
+          "In it, run Claude Code (usually a Claude subscription or Anthropic Console account) or Codex CLI (sign in with ChatGPT), both of which edit files and run commands like dotnet test in your repo."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "7 Free Calculator",
+        "slug": "7-free-calculator",
+        "description": "SIP Calculator — see small monthly savings grow </h2> <p>Investing a fixed amount every month grows faster than most people expect, because returns earn returns. Enter a birth date and this calculator gives the exact age in years, months and days — the number you need for applications, eligibility checks and birthday countdowns alike.",
+        "summary": "SIP Calculator — see small monthly savings grow </h2> <p>Investing a fixed amount every month grows faster than most people expect, because returns earn returns. Enter a birth date and this calculator gives the exact age in years, months and days — the number you need for applications, eligibility checks and birthday countdowns alike.",
+        "link": "https://dev.to/abdal35/7-free-calculator-tools-that-give-the-answer-in-seconds-5h1n",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:18:59.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "tools",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "SIP Calculator — see small monthly savings grow </h2> <p>Investing a fixed amount every month grows faster than most people expect, because returns earn returns.",
+          "Enter a birth date and this calculator gives the exact age in years, months and days — the number you need for applications, eligibility checks and birthday countdowns alike.",
+          "Enter a monthly amount, expected yearly return and number of years, and this calculator projects the final value step by step, so you can see what starting early is actually worth."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Can AI Models",
+        "slug": "can-ai-models",
+        "description": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 9 # Comments: 0",
+        "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 9 # Comments: 0",
+        "link": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-16T01:02:34.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-16T01:37:32.280Z",
+    "lastUpdated": "2026-12-16T01:37:32.280Z",
+    "visibleDate": "Dec 16, 2026",
+    "url": "pages/2026-12-16-013732280-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-16-013732280-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "The legal disclaimer",
+      "New MacBook for .NET Developers in 2026"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include The legal disclaimer, New MacBook for .NET Develo",
+    "tools": [
+      {
+        "name": "The legal disclaimer",
+        "slug": "the-legal-disclaimer",
+        "description": "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams. The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+        "summary": "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams. The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/the-legal-disclaimer-you-retype-every-week-is-a-nested-snippet-not-a-paragraph-31la",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:30:43.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "writing",
+          "privacy",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "writing"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams.",
+          "The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+          "When several people send those notes, a reviewed block can live in an organization shared group: someone edits the cloud copy on the website, machines expand after sync."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "New MacBook for .NET Developers in 2026",
+        "slug": "new-macbook-for-net-developers-in-2026",
+        "description": "Download .NET brew install --cask dotnet-sdk dotnet --list-sdks A full .NET IDE on macOS, with ASP.NET Core, EF Core, Blazor and Aspire support, plus a debugger and test runner that work without any AI turned on. Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+        "summary": "Download .NET brew install --cask dotnet-sdk dotnet --list-sdks A full .NET IDE on macOS, with ASP.NET Core, EF Core, Blazor and Aspire support, plus a debugger and test runner that work without any AI turned on. Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/new-macbook-for-net-developers-in-2026-10-apps-id-install-before-running-dotnet-new-rider-4mlb",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:20:18.000Z",
+        "keywords": [
+          "macos",
+          "programming",
+          "ai",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "programming",
+          "ai"
+        ],
+        "pros": [
+          "Great for macos",
+          "programming-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+          "A new MacBook and a .NET job used to mean \"so, which Windows VM are we buying?\" In 2026 the whole loop, from dotnet new to containers to an AI agent in the terminal, runs natively on Apple Silicon.",
+          "In it, run Claude Code (usually a Claude subscription or Anthropic Console account) or Codex CLI (sign in with ChatGPT), both of which edit files and run commands like dotnet test in your repo."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-16T01:37:32.280Z",
+    "lastUpdated": "2026-12-16T01:37:32.280Z",
+    "visibleDate": "Dec 16, 2026",
+    "url": "pages/2026-12-16-013732280-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-16-013732280-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "The legal disclaimer",
+      "New MacBook for .NET Developers in 2026",
+      "7 Free Calculator"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include The legal disclaimer, New MacBook for .NET Developers in 2026, 7 Free Ca",
+    "tools": [
+      {
+        "name": "The legal disclaimer",
+        "slug": "the-legal-disclaimer",
+        "description": "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams. The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+        "summary": "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams. The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/the-legal-disclaimer-you-retype-every-week-is-a-nested-snippet-not-a-paragraph-31la",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:30:43.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "writing",
+          "privacy",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "writing"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Now find the one the lawyer edited last quarter — and check whether the other four were updated too.</p> <p>That is the real legal-boilerplate problem for small teams.",
+          "The full statement lives on the privacy policy page, not in a blog paragraph.</p> <h2> Where the block may fire </h2> <p>If mail and documents both need the disclaimer, leave the legal group global.",
+          "When several people send those notes, a reviewed block can live in an organization shared group: someone edits the cloud copy on the website, machines expand after sync."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "New MacBook for .NET Developers in 2026",
+        "slug": "new-macbook-for-net-developers-in-2026",
+        "description": "Download .NET brew install --cask dotnet-sdk dotnet --list-sdks A full .NET IDE on macOS, with ASP.NET Core, EF Core, Blazor and Aspire support, plus a debugger and test runner that work without any AI turned on. Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+        "summary": "Download .NET brew install --cask dotnet-sdk dotnet --list-sdks A full .NET IDE on macOS, with ASP.NET Core, EF Core, Blazor and Aspire support, plus a debugger and test runner that work without any AI turned on. Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+        "link": "https://dev.to/jeff_feldman_7ab3898/new-macbook-for-net-developers-in-2026-10-apps-id-install-before-running-dotnet-new-rider-4mlb",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:20:18.000Z",
+        "keywords": [
+          "macos",
+          "programming",
+          "ai",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "macos",
+          "programming",
+          "ai"
+        ],
+        "pros": [
+          "Great for macos",
+          "programming-ready automation",
+          "Great for macos"
+        ],
+        "cons": [
+          "Overkill for macos experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for macos experiments"
+        ],
+        "highlights": [
+          "Rider If you'd rather stay in VS Code, C# Dev Kit adds a solution view, Roslyn-powered navigation and refactoring, and a Test Explorer that finds xUnit, NUnit, MSTest and bUnit tests.",
+          "A new MacBook and a .NET job used to mean \"so, which Windows VM are we buying?\" In 2026 the whole loop, from dotnet new to containers to an AI agent in the terminal, runs natively on Apple Silicon.",
+          "In it, run Claude Code (usually a Claude subscription or Anthropic Console account) or Codex CLI (sign in with ChatGPT), both of which edit files and run commands like dotnet test in your repo."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "7 Free Calculator",
+        "slug": "7-free-calculator",
+        "description": "SIP Calculator — see small monthly savings grow </h2> <p>Investing a fixed amount every month grows faster than most people expect, because returns earn returns. Enter a birth date and this calculator gives the exact age in years, months and days — the number you need for applications, eligibility checks and birthday countdowns alike.",
+        "summary": "SIP Calculator — see small monthly savings grow </h2> <p>Investing a fixed amount every month grows faster than most people expect, because returns earn returns. Enter a birth date and this calculator gives the exact age in years, months and days — the number you need for applications, eligibility checks and birthday countdowns alike.",
+        "link": "https://dev.to/abdal35/7-free-calculator-tools-that-give-the-answer-in-seconds-5h1n",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T01:18:59.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "tools",
+          "beginners",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "SIP Calculator — see small monthly savings grow </h2> <p>Investing a fixed amount every month grows faster than most people expect, because returns earn returns.",
+          "Enter a birth date and this calculator gives the exact age in years, months and days — the number you need for applications, eligibility checks and birthday countdowns alike.",
+          "Enter a monthly amount, expected yearly return and number of years, and this calculator projects the final value step by step, so you can see what starting early is actually worth."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-14T23:34:11.992Z",
     "lastUpdated": "2026-12-14T23:34:11.992Z",
     "visibleDate": "Dec 14, 2026",

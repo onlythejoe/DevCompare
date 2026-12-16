@@ -7,6 +7,667 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-16T16:20:47.610Z",
+    "lastUpdated": "2026-12-16T16:20:47.610Z",
+    "visibleDate": "Dec 16, 2026",
+    "url": "pages/2026-12-16-162047610-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-16-162047610-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Color Converter HEX to CMYK",
+      "Gemini Titanium",
+      "How to download YouTube videos in HD and 4K"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Color Converter HEX to CMYK, Gemini Titanium, How to download YouTube vide",
+    "tools": [
+      {
+        "name": "Color Converter HEX to CMYK",
+        "slug": "color-converter-hex-to-cmyk",
+        "description": "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently. Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+        "summary": "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently. Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+        "link": "https://dev.to/toolkitfree/color-converter-hex-to-cmyk-get-print-ready-values-fast-142f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T16:10:03.000Z",
+        "keywords": [
+          "webdev",
+          "programming",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "programming",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "programming-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently.",
+          "Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+          "In this guide you will learn how to convert any HEX code to CMYK, the simple formula behind it, worked examples, and how to avoid surprises at the print shop."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Gemini Titanium",
+        "slug": "gemini-titanium",
+        "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 8 # Comments: 0",
+        "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 8 # Comments: 0",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-16T16:03:28.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to download YouTube videos in HD and 4K",
+        "slug": "how-to-download-youtube-videos-in-hd-and-4k",
+        "description": "If you only need the sound from a video, use <a href=\"https://vidgrabhd.com/youtube-to-mp3\" rel=\"noopener noreferrer\">https://vidgrabhd.com/youtube-to-mp3</a> instead of saving a whole video to throw the picture away. The video you want is not always streamable A regular YouTube video — a tutorial you keep coming back to, a lecture, a long review, a recipe walkthrough — is easy to watch while you have a good connection.",
+        "summary": "If you only need the sound from a video, use <a href=\"https://vidgrabhd.com/youtube-to-mp3\" rel=\"noopener noreferrer\">https://vidgrabhd.com/youtube-to-mp3</a> instead of saving a whole video to throw the picture away. The video you want is not always streamable A regular YouTube video — a tutorial you keep coming back to, a lecture, a long review, a recipe walkthrough — is easy to watch while you have a good connection.",
+        "link": "https://dev.to/manpreet_singh_fe2393ed60/how-to-download-youtube-videos-in-hd-and-4k-save-a-regular-video-for-offline-watching-2m62",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T15:55:09.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "showdev",
+          "tutorial",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "showdev"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "It is much less easy on a flight, on a train, in a place with patchy signal, or on a connection where streaming the same long video twice costs real data.",
+          "Pick the quality (HD or 4K) and the MP4 file follows from that choice.</p> <p>Two nearby jobs are different tools, stated honestly rather than forced through this page.",
+          "The honest limits </h2> <p>A few things this cannot do, stated plainly:</p> <ul> <li> <strong>Private, age-restricted, or removed videos cannot be fetched.</strong> The tool reads public videos."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Google to pay",
+        "slug": "google-to-pay",
+        "description": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 8 # Comments: 0",
+        "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 8 # Comments: 0",
+        "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-16T15:54:59.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Building a Browser-Based",
+        "slug": "building-a-browser-based",
+        "description": "Most web-based AI tools share a frustrating routine: you find a neat utility, click try, and immediately hit a paywall, an email capture form, or a mandatory account setup. When tools handle data entirely on the client side, a few things change for the better: Privacy: Your text snippets, drafts, or raw code inputs stay in your browser session.",
+        "summary": "Most web-based AI tools share a frustrating routine: you find a neat utility, click try, and immediately hit a paywall, an email capture form, or a mandatory account setup. When tools handle data entirely on the client side, a few things change for the better: Privacy: Your text snippets, drafts, or raw code inputs stay in your browser session.",
+        "link": "https://dev.to/axevora_0414a92c2b8f10a94/building-a-browser-based-ai-remix-suite-with-zero-registration-and-local-processing-34d7",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T15:51:47.000Z",
+        "keywords": [
+          "ai",
+          "webdev",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "webdev",
+          "productivity"
+        ],
+        "pros": [
+          "Great for ai",
+          "webdev-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Most web-based AI tools share a frustrating routine: you find a neat utility, click try, and immediately hit a paywall, an email capture form, or a mandatory account setup.",
+          "When tools handle data entirely on the client side, a few things change for the better: Privacy: Your text snippets, drafts, or raw code inputs stay in your browser session.",
+          "<p>Most web-based AI tools share a frustrating routine: you find a neat utility, click try, and immediately hit a paywall, an email capture form, or a mandatory account setup."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-16T16:20:47.610Z",
+    "lastUpdated": "2026-12-16T16:20:47.610Z",
+    "visibleDate": "Dec 16, 2026",
+    "url": "pages/2026-12-16-162047610-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-16-162047610-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Color Converter HEX to CMYK",
+      "Gemini Titanium",
+      "How to download YouTube videos in HD and 4K"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Color Converter HEX to CMYK, Gemini Titanium, How to download YouT",
+    "tools": [
+      {
+        "name": "Color Converter HEX to CMYK",
+        "slug": "color-converter-hex-to-cmyk",
+        "description": "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently. Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+        "summary": "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently. Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+        "link": "https://dev.to/toolkitfree/color-converter-hex-to-cmyk-get-print-ready-values-fast-142f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T16:10:03.000Z",
+        "keywords": [
+          "webdev",
+          "programming",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "programming",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "programming-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently.",
+          "Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+          "In this guide you will learn how to convert any HEX code to CMYK, the simple formula behind it, worked examples, and how to avoid surprises at the print shop."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Gemini Titanium",
+        "slug": "gemini-titanium",
+        "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 8 # Comments: 0",
+        "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 8 # Comments: 0",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-16T16:03:28.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to download YouTube videos in HD and 4K",
+        "slug": "how-to-download-youtube-videos-in-hd-and-4k",
+        "description": "If you only need the sound from a video, use <a href=\"https://vidgrabhd.com/youtube-to-mp3\" rel=\"noopener noreferrer\">https://vidgrabhd.com/youtube-to-mp3</a> instead of saving a whole video to throw the picture away. The video you want is not always streamable A regular YouTube video — a tutorial you keep coming back to, a lecture, a long review, a recipe walkthrough — is easy to watch while you have a good connection.",
+        "summary": "If you only need the sound from a video, use <a href=\"https://vidgrabhd.com/youtube-to-mp3\" rel=\"noopener noreferrer\">https://vidgrabhd.com/youtube-to-mp3</a> instead of saving a whole video to throw the picture away. The video you want is not always streamable A regular YouTube video — a tutorial you keep coming back to, a lecture, a long review, a recipe walkthrough — is easy to watch while you have a good connection.",
+        "link": "https://dev.to/manpreet_singh_fe2393ed60/how-to-download-youtube-videos-in-hd-and-4k-save-a-regular-video-for-offline-watching-2m62",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T15:55:09.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "showdev",
+          "tutorial",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "showdev"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "It is much less easy on a flight, on a train, in a place with patchy signal, or on a connection where streaming the same long video twice costs real data.",
+          "Pick the quality (HD or 4K) and the MP4 file follows from that choice.</p> <p>Two nearby jobs are different tools, stated honestly rather than forced through this page.",
+          "The honest limits </h2> <p>A few things this cannot do, stated plainly:</p> <ul> <li> <strong>Private, age-restricted, or removed videos cannot be fetched.</strong> The tool reads public videos."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Google to pay",
+        "slug": "google-to-pay",
+        "description": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 8 # Comments: 0",
+        "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 8 # Comments: 0",
+        "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-16T15:54:59.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-16T16:20:47.610Z",
+    "lastUpdated": "2026-12-16T16:20:47.610Z",
+    "visibleDate": "Dec 16, 2026",
+    "url": "pages/2026-12-16-162047610-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-16-162047610-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Color Converter HEX to CMYK",
+      "Gemini Titanium"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Color Converter HEX to CMYK, Gemini Titanium. Git",
+    "tools": [
+      {
+        "name": "Color Converter HEX to CMYK",
+        "slug": "color-converter-hex-to-cmyk",
+        "description": "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently. Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+        "summary": "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently. Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+        "link": "https://dev.to/toolkitfree/color-converter-hex-to-cmyk-get-print-ready-values-fast-142f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T16:10:03.000Z",
+        "keywords": [
+          "webdev",
+          "programming",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "programming",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "programming-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently.",
+          "Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+          "In this guide you will learn how to convert any HEX code to CMYK, the simple formula behind it, worked examples, and how to avoid surprises at the print shop."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Gemini Titanium",
+        "slug": "gemini-titanium",
+        "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 8 # Comments: 0",
+        "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 8 # Comments: 0",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-16T16:03:28.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-16T16:20:47.610Z",
+    "lastUpdated": "2026-12-16T16:20:47.610Z",
+    "visibleDate": "Dec 16, 2026",
+    "url": "pages/2026-12-16-162047610-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-16-162047610-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Color Converter HEX to CMYK",
+      "Gemini Titanium",
+      "How to download YouTube videos in HD and 4K"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Color Converter HEX to CMYK, Gemini Titanium, How to download YouTube vi",
+    "tools": [
+      {
+        "name": "Color Converter HEX to CMYK",
+        "slug": "color-converter-hex-to-cmyk",
+        "description": "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently. Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+        "summary": "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently. Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+        "link": "https://dev.to/toolkitfree/color-converter-hex-to-cmyk-get-print-ready-values-fast-142f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T16:10:03.000Z",
+        "keywords": [
+          "webdev",
+          "programming",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "programming",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "programming-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Paper type matters too: glossy paper keeps colours richer, while plain or uncoated paper absorbs ink and softens them.</p> <p>Different printers and inks also behave differently.",
+          "Quick answer: Open the ToolKitFree Color Converter, type or paste your HEX code (for example #FF5A1F) and read the CMYK value shown, here about C 0, M 65, Y 88, K 0.",
+          "In this guide you will learn how to convert any HEX code to CMYK, the simple formula behind it, worked examples, and how to avoid surprises at the print shop."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Gemini Titanium",
+        "slug": "gemini-titanium",
+        "description": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 8 # Comments: 0",
+        "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 8 # Comments: 0",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "source": "Hacker News",
+        "isoDate": "2026-12-16T16:03:28.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to download YouTube videos in HD and 4K",
+        "slug": "how-to-download-youtube-videos-in-hd-and-4k",
+        "description": "If you only need the sound from a video, use <a href=\"https://vidgrabhd.com/youtube-to-mp3\" rel=\"noopener noreferrer\">https://vidgrabhd.com/youtube-to-mp3</a> instead of saving a whole video to throw the picture away. The video you want is not always streamable A regular YouTube video — a tutorial you keep coming back to, a lecture, a long review, a recipe walkthrough — is easy to watch while you have a good connection.",
+        "summary": "If you only need the sound from a video, use <a href=\"https://vidgrabhd.com/youtube-to-mp3\" rel=\"noopener noreferrer\">https://vidgrabhd.com/youtube-to-mp3</a> instead of saving a whole video to throw the picture away. The video you want is not always streamable A regular YouTube video — a tutorial you keep coming back to, a lecture, a long review, a recipe walkthrough — is easy to watch while you have a good connection.",
+        "link": "https://dev.to/manpreet_singh_fe2393ed60/how-to-download-youtube-videos-in-hd-and-4k-save-a-regular-video-for-offline-watching-2m62",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-16T15:55:09.000Z",
+        "keywords": [
+          "webdev",
+          "tools",
+          "showdev",
+          "tutorial",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "tools",
+          "showdev"
+        ],
+        "pros": [
+          "Great for webdev",
+          "tools-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "It is much less easy on a flight, on a train, in a place with patchy signal, or on a connection where streaming the same long video twice costs real data.",
+          "Pick the quality (HD or 4K) and the MP4 file follows from that choice.</p> <p>Two nearby jobs are different tools, stated honestly rather than forced through this page.",
+          "The honest limits </h2> <p>A few things this cannot do, stated plainly:</p> <ul> <li> <strong>Private, age-restricted, or removed videos cannot be fetched.</strong> The tool reads public videos."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-16T01:37:32.280Z",
     "lastUpdated": "2026-12-16T01:37:32.280Z",
     "visibleDate": "Dec 16, 2026",

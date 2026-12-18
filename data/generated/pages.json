@@ -7,6 +7,691 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-18T11:39:23.340Z",
+    "lastUpdated": "2026-12-18T11:39:23.340Z",
+    "visibleDate": "Dec 18, 2026",
+    "url": "pages/2026-12-18-113923340-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-18-113923340-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Eight transcriptions a day and zero uploads",
+      "Como uso o",
+      "Error codes, lock files and CRLF"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Eight transcriptions a day and zero uploads, Como uso o, Error codes, lock",
+    "tools": [
+      {
+        "name": "Eight transcriptions a day and zero uploads",
+        "slug": "eight-transcriptions-a-day-and-zero-uploads",
+        "description": "Whisper supports 99 languages, and the FAQ names the common ones — Chinese (Simplified and Traditional), English, Japanese, Korean, French, German, Spanish, Portuguese, Russian, Arabic, Hindi and more. It improves accuracy, especially on short clips where a mis-detected language derails the whole pass.</p> <h2> Length: no hard cap, a sane ceiling </h2> <p>Theoretical maximum audio length is unlimited.",
+        "summary": "Whisper supports 99 languages, and the FAQ names the common ones — Chinese (Simplified and Traditional), English, Japanese, Korean, French, German, Spanish, Portuguese, Russian, Arabic, Hindi and more. It improves accuracy, especially on short clips where a mis-detected language derails the whole pass.</p> <h2> Length: no hard cap, a sane ceiling </h2> <p>Theoretical maximum audio length is unlimited.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/eight-transcriptions-a-day-and-zero-uploads-what-subwrights-faq-actually-answers-add",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:30:43.000Z",
+        "keywords": [
+          "video",
+          "productivity",
+          "tools",
+          "ai",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "video",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for video",
+          "productivity-ready automation",
+          "Great for video"
+        ],
+        "cons": [
+          "Overkill for video experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for video experiments"
+        ],
+        "highlights": [
+          "Most transcription tools bury the honest answers in a pricing table: how many files per day, which languages really work, where the audio goes, and what happens when the summary reads wrong.",
+          "<p>Most transcription tools bury the honest answers in a pricing table: how many files per day, which languages really work, where the audio goes, and what happens when the summary reads wrong.",
+          "In practice the FAQ recommends a single file under <strong>4 hours</strong> for memory reasons, and splitting very long files when you are running batch jobs."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Como uso o",
+        "slug": "como-uso-o",
+        "description": "O restante deste artigo é a minha experiência real de uso: o que é o Muse, por que ele virou parte da minha rotina, para quais tarefas ele realmente ajuda e como aproveitar bem as primeiras 48 horas depois de entrar. Na minha experiência, sim — principalmente se a sua rotina envolve pesquisa, comparação de opções, escrita, compras, viagens ou qualquer tarefa que hoje consome várias abas e muito tempo de coleta manual.",
+        "summary": "O restante deste artigo é a minha experiência real de uso: o que é o Muse, por que ele virou parte da minha rotina, para quais tarefas ele realmente ajuda e como aproveitar bem as primeiras 48 horas depois de entrar. Na minha experiência, sim — principalmente se a sua rotina envolve pesquisa, comparação de opções, escrita, compras, viagens ou qualquer tarefa que hoje consome várias abas e muito tempo de coleta manual.",
+        "link": "https://dev.to/chaozhang007/como-uso-o-muse-da-meta-no-dia-a-dia-com-codigo-de-convite-do-muse-que-funciona-gal",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:21:32.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "agents",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Organização pessoal </h3> <p>Com a sua permissão, o Muse pode ajudar com e-mail, calendário e lembretes: resumir o que chegou, preparar respostas, encontrar horários livres e montar roteiros.",
+          "Depois que eles acabarem, o código deixa de funcionar para novas pessoas, então, se você pretende testar o Muse, vale a pena resgatá-lo enquanto ainda há vagas.",
+          "Você continua no controle — ele pede confirmação antes de compromissos importantes, como compras e envios —, mas o trabalho pesado de navegar, comparar e organizar deixa de ser seu."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Error codes, lock files and CRLF",
+        "slug": "error-codes-lock-files-and-crlf",
+        "description": "Gitwright maps Git failures onto stable error codes and shows the same code in the Git output panel, so the fix starts from a name rather than a guess. A signing failure is reported as git_signing, with a more specific code when the cause is known: missing key, key outside the repository, invalid key, unsupported format.",
+        "summary": "Gitwright maps Git failures onto stable error codes and shows the same code in the Git output panel, so the fix starts from a name rather than a guess. A signing failure is reported as git_signing, with a more specific code when the cause is known: missing key, key outside the repository, invalid key, unsupported format.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/error-codes-lock-files-and-crlf-fixing-the-git-failures-a-desktop-client-can-name-3o2l",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:00:35.000Z",
+        "keywords": [
+          "git",
+          "productivity",
+          "tools",
+          "opensource",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "git",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for git",
+          "productivity-ready automation",
+          "Great for git"
+        ],
+        "cons": [
+          "Overkill for git experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for git experiments"
+        ],
+        "highlights": [
+          "Gitwright maps Git failures onto stable error codes and shows the same code in the Git output panel, so the fix starts from a name rather than a guess.",
+          "Usual causes: a Git process still running in a terminal, a hook, an IDE — or one that was killed and left .git/index.lock behind.",
+          "A signing failure is reported as git_signing, with a more specific code when the cause is known: missing key, key outside the repository, invalid key, unsupported format."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Handwriting to Text on iPad",
+        "slug": "handwriting-to-text-on-ipad",
+        "description": "Exported Pencil notes are usually neat, which helps accuracy.</p> <h2> Option 4: Scanning apps </h2> <p>Scanning apps on iPad can capture paper pages as clean PDFs, straightening the page and improving contrast. Because it reads the whole page with an AI vision model, it keeps layout: hand-drawn tables come back as real tables, lists and checkboxes stay lists, and formulas stay formulas.",
+        "summary": "Exported Pencil notes are usually neat, which helps accuracy.</p> <h2> Option 4: Scanning apps </h2> <p>Scanning apps on iPad can capture paper pages as clean PDFs, straightening the page and improving contrast. Because it reads the whole page with an AI vision model, it keeps layout: hand-drawn tables come back as real tables, lists and checkboxes stay lists, and formulas stay formulas.",
+        "link": "https://dev.to/handwriting2text/handwriting-to-text-on-ipad-your-options-for-paper-notes-and-apple-pencil-notes-18d6",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T10:42:33.000Z",
+        "keywords": [
+          "productivity",
+          "ipad",
+          "ocr",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "ipad",
+          "ocr"
+        ],
+        "pros": [
+          "Great for productivity",
+          "ipad-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for ipad workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Because it reads the whole page with an AI vision model, it keeps layout: hand-drawn tables come back as real tables, lists and checkboxes stay lists, and formulas stay formulas.",
+          "If you are looking for a handwriting to text app for iPad, the right choice depends on where your handwriting lives: on paper, or written with an Apple Pencil inside a notes app.",
+          "A premium plan and an API are being built.</p> <h2> Privacy on a shared iPad </h2> <p>If you use a shared or school iPad, avoid leaving notes in apps or photo libraries that others can see."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Measuring Small Bores with an Inside Micrometer 5-30 mm",
+        "slug": "measuring-small-bores-with-an-inside-micrometer-5-30-mm",
+        "description": "Damp finger marks left overnight can encourage rust.</li> <li>Put a single drop of light, non-gumming instrument oil on a clean cloth and wipe the steel measuring faces and exposed spindle lightly. If the sleeve cannot be read clearly inside a recessed housing, tighten the lock nut gently while the jaws are seated square, withdraw the tool straight out, and read it under good bench light.",
+        "summary": "Damp finger marks left overnight can encourage rust.</li> <li>Put a single drop of light, non-gumming instrument oil on a clean cloth and wipe the steel measuring faces and exposed spindle lightly. If the sleeve cannot be read clearly inside a recessed housing, tighten the lock nut gently while the jaws are seated square, withdraw the tool straight out, and read it under good bench light.",
+        "link": "https://dev.to/garosa/measuring-small-bores-with-an-inside-micrometer-5-30-mm-a-practical-guide-1213",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T10:35:18.000Z",
+        "keywords": [
+          "hardware",
+          "engineering",
+          "tools",
+          "diy",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "hardware",
+          "engineering",
+          "tools"
+        ],
+        "pros": [
+          "Great for hardware",
+          "engineering-ready automation",
+          "Great for hardware"
+        ],
+        "cons": [
+          "Overkill for hardware experiments",
+          "Needs extra setup for engineering workflows",
+          "Overkill for hardware experiments"
+        ],
+        "highlights": [
+          "Damp finger marks left overnight can encourage rust.</li> <li>Put a single drop of light, non-gumming instrument oil on a clean cloth and wipe the steel measuring faces and exposed spindle lightly.",
+          "If the sleeve cannot be read clearly inside a recessed housing, tighten the lock nut gently while the jaws are seated square, withdraw the tool straight out, and read it under good bench light.",
+          "Pull a clean, lint-free tissue through the bore and wipe both measuring faces before opening the jaws.</p> <h3> Let everything reach the same temperature </h3> <p>Steel expands as it warms."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-18T11:39:23.340Z",
+    "lastUpdated": "2026-12-18T11:39:23.340Z",
+    "visibleDate": "Dec 18, 2026",
+    "url": "pages/2026-12-18-113923340-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-18-113923340-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Eight transcriptions a day and zero uploads",
+      "Como uso o",
+      "Error codes, lock files and CRLF"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Eight transcriptions a day and zero uploads, Como uso o, Error cod",
+    "tools": [
+      {
+        "name": "Eight transcriptions a day and zero uploads",
+        "slug": "eight-transcriptions-a-day-and-zero-uploads",
+        "description": "Whisper supports 99 languages, and the FAQ names the common ones — Chinese (Simplified and Traditional), English, Japanese, Korean, French, German, Spanish, Portuguese, Russian, Arabic, Hindi and more. It improves accuracy, especially on short clips where a mis-detected language derails the whole pass.</p> <h2> Length: no hard cap, a sane ceiling </h2> <p>Theoretical maximum audio length is unlimited.",
+        "summary": "Whisper supports 99 languages, and the FAQ names the common ones — Chinese (Simplified and Traditional), English, Japanese, Korean, French, German, Spanish, Portuguese, Russian, Arabic, Hindi and more. It improves accuracy, especially on short clips where a mis-detected language derails the whole pass.</p> <h2> Length: no hard cap, a sane ceiling </h2> <p>Theoretical maximum audio length is unlimited.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/eight-transcriptions-a-day-and-zero-uploads-what-subwrights-faq-actually-answers-add",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:30:43.000Z",
+        "keywords": [
+          "video",
+          "productivity",
+          "tools",
+          "ai",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "video",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for video",
+          "productivity-ready automation",
+          "Great for video"
+        ],
+        "cons": [
+          "Overkill for video experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for video experiments"
+        ],
+        "highlights": [
+          "Most transcription tools bury the honest answers in a pricing table: how many files per day, which languages really work, where the audio goes, and what happens when the summary reads wrong.",
+          "<p>Most transcription tools bury the honest answers in a pricing table: how many files per day, which languages really work, where the audio goes, and what happens when the summary reads wrong.",
+          "In practice the FAQ recommends a single file under <strong>4 hours</strong> for memory reasons, and splitting very long files when you are running batch jobs."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Como uso o",
+        "slug": "como-uso-o",
+        "description": "O restante deste artigo é a minha experiência real de uso: o que é o Muse, por que ele virou parte da minha rotina, para quais tarefas ele realmente ajuda e como aproveitar bem as primeiras 48 horas depois de entrar. Na minha experiência, sim — principalmente se a sua rotina envolve pesquisa, comparação de opções, escrita, compras, viagens ou qualquer tarefa que hoje consome várias abas e muito tempo de coleta manual.",
+        "summary": "O restante deste artigo é a minha experiência real de uso: o que é o Muse, por que ele virou parte da minha rotina, para quais tarefas ele realmente ajuda e como aproveitar bem as primeiras 48 horas depois de entrar. Na minha experiência, sim — principalmente se a sua rotina envolve pesquisa, comparação de opções, escrita, compras, viagens ou qualquer tarefa que hoje consome várias abas e muito tempo de coleta manual.",
+        "link": "https://dev.to/chaozhang007/como-uso-o-muse-da-meta-no-dia-a-dia-com-codigo-de-convite-do-muse-que-funciona-gal",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:21:32.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "agents",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Organização pessoal </h3> <p>Com a sua permissão, o Muse pode ajudar com e-mail, calendário e lembretes: resumir o que chegou, preparar respostas, encontrar horários livres e montar roteiros.",
+          "Depois que eles acabarem, o código deixa de funcionar para novas pessoas, então, se você pretende testar o Muse, vale a pena resgatá-lo enquanto ainda há vagas.",
+          "Você continua no controle — ele pede confirmação antes de compromissos importantes, como compras e envios —, mas o trabalho pesado de navegar, comparar e organizar deixa de ser seu."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Error codes, lock files and CRLF",
+        "slug": "error-codes-lock-files-and-crlf",
+        "description": "Gitwright maps Git failures onto stable error codes and shows the same code in the Git output panel, so the fix starts from a name rather than a guess. A signing failure is reported as git_signing, with a more specific code when the cause is known: missing key, key outside the repository, invalid key, unsupported format.",
+        "summary": "Gitwright maps Git failures onto stable error codes and shows the same code in the Git output panel, so the fix starts from a name rather than a guess. A signing failure is reported as git_signing, with a more specific code when the cause is known: missing key, key outside the repository, invalid key, unsupported format.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/error-codes-lock-files-and-crlf-fixing-the-git-failures-a-desktop-client-can-name-3o2l",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:00:35.000Z",
+        "keywords": [
+          "git",
+          "productivity",
+          "tools",
+          "opensource",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "git",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for git",
+          "productivity-ready automation",
+          "Great for git"
+        ],
+        "cons": [
+          "Overkill for git experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for git experiments"
+        ],
+        "highlights": [
+          "Gitwright maps Git failures onto stable error codes and shows the same code in the Git output panel, so the fix starts from a name rather than a guess.",
+          "Usual causes: a Git process still running in a terminal, a hook, an IDE — or one that was killed and left .git/index.lock behind.",
+          "A signing failure is reported as git_signing, with a more specific code when the cause is known: missing key, key outside the repository, invalid key, unsupported format."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Handwriting to Text on iPad",
+        "slug": "handwriting-to-text-on-ipad",
+        "description": "Exported Pencil notes are usually neat, which helps accuracy.</p> <h2> Option 4: Scanning apps </h2> <p>Scanning apps on iPad can capture paper pages as clean PDFs, straightening the page and improving contrast. Because it reads the whole page with an AI vision model, it keeps layout: hand-drawn tables come back as real tables, lists and checkboxes stay lists, and formulas stay formulas.",
+        "summary": "Exported Pencil notes are usually neat, which helps accuracy.</p> <h2> Option 4: Scanning apps </h2> <p>Scanning apps on iPad can capture paper pages as clean PDFs, straightening the page and improving contrast. Because it reads the whole page with an AI vision model, it keeps layout: hand-drawn tables come back as real tables, lists and checkboxes stay lists, and formulas stay formulas.",
+        "link": "https://dev.to/handwriting2text/handwriting-to-text-on-ipad-your-options-for-paper-notes-and-apple-pencil-notes-18d6",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T10:42:33.000Z",
+        "keywords": [
+          "productivity",
+          "ipad",
+          "ocr",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "ipad",
+          "ocr"
+        ],
+        "pros": [
+          "Great for productivity",
+          "ipad-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for ipad workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Because it reads the whole page with an AI vision model, it keeps layout: hand-drawn tables come back as real tables, lists and checkboxes stay lists, and formulas stay formulas.",
+          "If you are looking for a handwriting to text app for iPad, the right choice depends on where your handwriting lives: on paper, or written with an Apple Pencil inside a notes app.",
+          "A premium plan and an API are being built.</p> <h2> Privacy on a shared iPad </h2> <p>If you use a shared or school iPad, avoid leaving notes in apps or photo libraries that others can see."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-18T11:39:23.340Z",
+    "lastUpdated": "2026-12-18T11:39:23.340Z",
+    "visibleDate": "Dec 18, 2026",
+    "url": "pages/2026-12-18-113923340-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-18-113923340-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Eight transcriptions a day and zero uploads",
+      "Como uso o"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Eight transcriptions a day and zero uploads, Como",
+    "tools": [
+      {
+        "name": "Eight transcriptions a day and zero uploads",
+        "slug": "eight-transcriptions-a-day-and-zero-uploads",
+        "description": "Whisper supports 99 languages, and the FAQ names the common ones — Chinese (Simplified and Traditional), English, Japanese, Korean, French, German, Spanish, Portuguese, Russian, Arabic, Hindi and more. It improves accuracy, especially on short clips where a mis-detected language derails the whole pass.</p> <h2> Length: no hard cap, a sane ceiling </h2> <p>Theoretical maximum audio length is unlimited.",
+        "summary": "Whisper supports 99 languages, and the FAQ names the common ones — Chinese (Simplified and Traditional), English, Japanese, Korean, French, German, Spanish, Portuguese, Russian, Arabic, Hindi and more. It improves accuracy, especially on short clips where a mis-detected language derails the whole pass.</p> <h2> Length: no hard cap, a sane ceiling </h2> <p>Theoretical maximum audio length is unlimited.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/eight-transcriptions-a-day-and-zero-uploads-what-subwrights-faq-actually-answers-add",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:30:43.000Z",
+        "keywords": [
+          "video",
+          "productivity",
+          "tools",
+          "ai",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "video",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for video",
+          "productivity-ready automation",
+          "Great for video"
+        ],
+        "cons": [
+          "Overkill for video experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for video experiments"
+        ],
+        "highlights": [
+          "Most transcription tools bury the honest answers in a pricing table: how many files per day, which languages really work, where the audio goes, and what happens when the summary reads wrong.",
+          "<p>Most transcription tools bury the honest answers in a pricing table: how many files per day, which languages really work, where the audio goes, and what happens when the summary reads wrong.",
+          "In practice the FAQ recommends a single file under <strong>4 hours</strong> for memory reasons, and splitting very long files when you are running batch jobs."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Como uso o",
+        "slug": "como-uso-o",
+        "description": "O restante deste artigo é a minha experiência real de uso: o que é o Muse, por que ele virou parte da minha rotina, para quais tarefas ele realmente ajuda e como aproveitar bem as primeiras 48 horas depois de entrar. Na minha experiência, sim — principalmente se a sua rotina envolve pesquisa, comparação de opções, escrita, compras, viagens ou qualquer tarefa que hoje consome várias abas e muito tempo de coleta manual.",
+        "summary": "O restante deste artigo é a minha experiência real de uso: o que é o Muse, por que ele virou parte da minha rotina, para quais tarefas ele realmente ajuda e como aproveitar bem as primeiras 48 horas depois de entrar. Na minha experiência, sim — principalmente se a sua rotina envolve pesquisa, comparação de opções, escrita, compras, viagens ou qualquer tarefa que hoje consome várias abas e muito tempo de coleta manual.",
+        "link": "https://dev.to/chaozhang007/como-uso-o-muse-da-meta-no-dia-a-dia-com-codigo-de-convite-do-muse-que-funciona-gal",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:21:32.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "agents",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Organização pessoal </h3> <p>Com a sua permissão, o Muse pode ajudar com e-mail, calendário e lembretes: resumir o que chegou, preparar respostas, encontrar horários livres e montar roteiros.",
+          "Depois que eles acabarem, o código deixa de funcionar para novas pessoas, então, se você pretende testar o Muse, vale a pena resgatá-lo enquanto ainda há vagas.",
+          "Você continua no controle — ele pede confirmação antes de compromissos importantes, como compras e envios —, mas o trabalho pesado de navegar, comparar e organizar deixa de ser seu."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-18T11:39:23.340Z",
+    "lastUpdated": "2026-12-18T11:39:23.340Z",
+    "visibleDate": "Dec 18, 2026",
+    "url": "pages/2026-12-18-113923340-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-18-113923340-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Eight transcriptions a day and zero uploads",
+      "Como uso o",
+      "Error codes, lock files and CRLF"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Eight transcriptions a day and zero uploads, Como uso o, Error codes, lo",
+    "tools": [
+      {
+        "name": "Eight transcriptions a day and zero uploads",
+        "slug": "eight-transcriptions-a-day-and-zero-uploads",
+        "description": "Whisper supports 99 languages, and the FAQ names the common ones — Chinese (Simplified and Traditional), English, Japanese, Korean, French, German, Spanish, Portuguese, Russian, Arabic, Hindi and more. It improves accuracy, especially on short clips where a mis-detected language derails the whole pass.</p> <h2> Length: no hard cap, a sane ceiling </h2> <p>Theoretical maximum audio length is unlimited.",
+        "summary": "Whisper supports 99 languages, and the FAQ names the common ones — Chinese (Simplified and Traditional), English, Japanese, Korean, French, German, Spanish, Portuguese, Russian, Arabic, Hindi and more. It improves accuracy, especially on short clips where a mis-detected language derails the whole pass.</p> <h2> Length: no hard cap, a sane ceiling </h2> <p>Theoretical maximum audio length is unlimited.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/eight-transcriptions-a-day-and-zero-uploads-what-subwrights-faq-actually-answers-add",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:30:43.000Z",
+        "keywords": [
+          "video",
+          "productivity",
+          "tools",
+          "ai",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "video",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for video",
+          "productivity-ready automation",
+          "Great for video"
+        ],
+        "cons": [
+          "Overkill for video experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for video experiments"
+        ],
+        "highlights": [
+          "Most transcription tools bury the honest answers in a pricing table: how many files per day, which languages really work, where the audio goes, and what happens when the summary reads wrong.",
+          "<p>Most transcription tools bury the honest answers in a pricing table: how many files per day, which languages really work, where the audio goes, and what happens when the summary reads wrong.",
+          "In practice the FAQ recommends a single file under <strong>4 hours</strong> for memory reasons, and splitting very long files when you are running batch jobs."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Como uso o",
+        "slug": "como-uso-o",
+        "description": "O restante deste artigo é a minha experiência real de uso: o que é o Muse, por que ele virou parte da minha rotina, para quais tarefas ele realmente ajuda e como aproveitar bem as primeiras 48 horas depois de entrar. Na minha experiência, sim — principalmente se a sua rotina envolve pesquisa, comparação de opções, escrita, compras, viagens ou qualquer tarefa que hoje consome várias abas e muito tempo de coleta manual.",
+        "summary": "O restante deste artigo é a minha experiência real de uso: o que é o Muse, por que ele virou parte da minha rotina, para quais tarefas ele realmente ajuda e como aproveitar bem as primeiras 48 horas depois de entrar. Na minha experiência, sim — principalmente se a sua rotina envolve pesquisa, comparação de opções, escrita, compras, viagens ou qualquer tarefa que hoje consome várias abas e muito tempo de coleta manual.",
+        "link": "https://dev.to/chaozhang007/como-uso-o-muse-da-meta-no-dia-a-dia-com-codigo-de-convite-do-muse-que-funciona-gal",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:21:32.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "agents",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Organização pessoal </h3> <p>Com a sua permissão, o Muse pode ajudar com e-mail, calendário e lembretes: resumir o que chegou, preparar respostas, encontrar horários livres e montar roteiros.",
+          "Depois que eles acabarem, o código deixa de funcionar para novas pessoas, então, se você pretende testar o Muse, vale a pena resgatá-lo enquanto ainda há vagas.",
+          "Você continua no controle — ele pede confirmação antes de compromissos importantes, como compras e envios —, mas o trabalho pesado de navegar, comparar e organizar deixa de ser seu."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Error codes, lock files and CRLF",
+        "slug": "error-codes-lock-files-and-crlf",
+        "description": "Gitwright maps Git failures onto stable error codes and shows the same code in the Git output panel, so the fix starts from a name rather than a guess. A signing failure is reported as git_signing, with a more specific code when the cause is known: missing key, key outside the repository, invalid key, unsupported format.",
+        "summary": "Gitwright maps Git failures onto stable error codes and shows the same code in the Git output panel, so the fix starts from a name rather than a guess. A signing failure is reported as git_signing, with a more specific code when the cause is known: missing key, key outside the repository, invalid key, unsupported format.",
+        "link": "https://dev.to/daolong_xu_c58fbaa01ea4ea/error-codes-lock-files-and-crlf-fixing-the-git-failures-a-desktop-client-can-name-3o2l",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-18T11:00:35.000Z",
+        "keywords": [
+          "git",
+          "productivity",
+          "tools",
+          "opensource",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "git",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for git",
+          "productivity-ready automation",
+          "Great for git"
+        ],
+        "cons": [
+          "Overkill for git experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for git experiments"
+        ],
+        "highlights": [
+          "Gitwright maps Git failures onto stable error codes and shows the same code in the Git output panel, so the fix starts from a name rather than a guess.",
+          "Usual causes: a Git process still running in a terminal, a hook, an IDE — or one that was killed and left .git/index.lock behind.",
+          "A signing failure is reported as git_signing, with a more specific code when the cause is known: missing key, key outside the repository, invalid key, unsupported format."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-17T11:57:13.343Z",
     "lastUpdated": "2026-12-17T11:57:13.343Z",
     "visibleDate": "Dec 17, 2026",

@@ -7,6 +7,707 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-21T13:36:29.112Z",
+    "lastUpdated": "2026-12-21T13:36:29.112Z",
+    "visibleDate": "Dec 21, 2026",
+    "url": "pages/2026-12-21-133629112-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-21-133629112-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "ci-cd",
+        "name": "CI/CD"
+      },
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I built a free invoice generator that prints a clean A4 PDF",
+      "12 Days of AI Tools, Day 9: Best AI for Podcast Editing",
+      "Self-Hosted Wiki Tools for Small Teams"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include I built a free invoice generator that prints a clean A4 PDF, 12 Days of AI",
+    "tools": [
+      {
+        "name": "I built a free invoice generator that prints a clean A4 PDF",
+        "slug": "i-built-a-free-invoice-generator-that-prints-a-clean-a4-pdf",
+        "description": "If you also want to know what Gumroad, Etsy, Fiverr, Ko-fi, Payhip and Notion Marketplace keep from a sale, the sibling tool does that math: https://ordira-tools.pages.dev/ — and yes, the two tools link to each other. I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+        "summary": "If you also want to know what Gumroad, Etsy, Fiverr, Ko-fi, Payhip and Notion Marketplace keep from a sale, the sibling tool does that math: https://ordira-tools.pages.dev/ — and yes, the two tools link to each other. I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+        "link": "https://dev.to/ordira_studio/i-built-a-free-invoice-generator-that-prints-a-clean-a4-pdf-heres-how-the-numbers-work-p80",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:24:43.000Z",
+        "keywords": [
+          "freelancing",
+          "productivity",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "freelancing",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for freelancing",
+          "productivity-ready automation",
+          "Great for freelancing"
+        ],
+        "cons": [
+          "Overkill for freelancing experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for freelancing experiments"
+        ],
+        "highlights": [
+          "I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+          "So I built a small, free invoice and quote builder that runs entirely in the browser: Ordira Invoice & Quote Builder (https://ordira-tools.pages.dev/invoice/).",
+          "Clients notice cents.</li> <li> <strong>Currency decides the rounding.</strong> USD and EUR round to the cent; KRW rounds to the whole won."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "12 Days of AI Tools, Day 9: Best AI for Podcast Editing",
+        "slug": "12-days-of-ai-tools-day-9-best-ai-for-podcast-editing",
+        "description": "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths. Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+        "summary": "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths. Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+        "link": "https://dev.to/rankedbytask/12-days-of-ai-tools-day-9-best-ai-for-podcast-editing-descript-1-dec-2026-g70",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:19:18.000Z",
+        "keywords": [
+          "ai",
+          "podcast",
+          "audio",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "podcast",
+          "audio"
+        ],
+        "pros": [
+          "Great for ai",
+          "podcast-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for podcast workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths.",
+          "Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+          "Day 9 of our 12 Days of AI Tools countdown (December 13–24, 2026) covers Podcast editing: editing a podcast by the transcript is the podcast list."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Self-Hosted Wiki Tools for Small Teams",
+        "slug": "self-hosted-wiki-tools-for-small-teams",
+        "description": "If the answer is a document someone wrote carefully, you need structure and search, so start with a database-backed or flat-file wiki.</p> <p>Then run a two-week test with real content, not a demo. Decide based on how your team captures decisions today, test with real content for two weeks, and treat tested backups as part of the setup rather than an afterthought.",
+        "summary": "If the answer is a document someone wrote carefully, you need structure and search, so start with a database-backed or flat-file wiki.</p> <p>Then run a two-week test with real content, not a demo. Decide based on how your team captures decisions today, test with real content for two weeks, and treat tested backups as part of the setup rather than an afterthought.",
+        "link": "https://dev.to/guang_diyuzhi_74b0fec2c09/self-hosted-wiki-tools-for-small-teams-2026-shortlist-3o95",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:11:15.000Z",
+        "keywords": [
+          "programming",
+          "webdev",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "programming",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "webdev-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "If the answer is a document someone wrote carefully, you need structure and search, so start with a database-backed or flat-file wiki.</p> <p>Then run a two-week test with real content, not a demo.",
+          "Best Self-Hosted Wiki Tools for Small Teams in 2026 Most small teams do not need a wiki so much as a place where decisions stop getting lost in chat.",
+          "Decide based on how your team captures decisions today, test with real content for two weeks, and treat tested backups as part of the setup rather than an afterthought."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why my State",
+        "slug": "why-my-state",
+        "description": "+ellps=GRS80 +towgs84=-0.9956,1.9013,0.5215,0.025915,0.009426,0.011599,-0.00062 The seven values in +towgs84 define a Helmert transformation with three translations, three rotations, and a scale factor. For the rotations, the two sign changes cancel out, so I kept the published signs.</li> </ul> <h2> Checking the coordinates against ArcGIS </h2> <p>The Pasadena point is at longitude −118.1437° and latitude 34.1478°.",
+        "summary": "+ellps=GRS80 +towgs84=-0.9956,1.9013,0.5215,0.025915,0.009426,0.011599,-0.00062 The seven values in +towgs84 define a Helmert transformation with three translations, three rotations, and a scale factor. For the rotations, the two sign changes cancel out, so I kept the published signs.</li> </ul> <h2> Checking the coordinates against ArcGIS </h2> <p>The Pasadena point is at longitude −118.1437° and latitude 34.1478°.",
+        "link": "https://dev.to/giocondo/why-my-state-plane-coordinates-were-4-feet-off-in-proj4js-b8f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:06:57.000Z",
+        "keywords": [
+          "javascript",
+          "softwaredevelopment",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "javascript",
+          "softwaredevelopment",
+          "tools"
+        ],
+        "pros": [
+          "Great for javascript",
+          "softwaredevelopment-ready automation",
+          "Great for javascript"
+        ],
+        "cons": [
+          "Overkill for javascript experiments",
+          "Needs extra setup for softwaredevelopment workflows",
+          "Overkill for javascript experiments"
+        ],
+        "highlights": [
+          "Find out what coordinates you actually have before applying a shift.</li> <li> <strong>The transformation is static.</strong> EPSG:6866 includes rates of change relative to a 1997 reference epoch.",
+          "You select an area on a map, and the browser downloads an elevation grid, generates contours, and projects them into the local State Plane zone for DXF export.",
+          "It matters when you overlay the contours on parcel lines in CAD.</p> <h2> What <code>+datum=NAD83</code> tells proj4js </h2> <p>My web map gives me longitude and latitude in WGS84."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Self-Host Postgres or",
+        "slug": "self-host-postgres-or",
+        "description": "Choose based on who you want to own backups, upgrades, and the midnight page: if that is you and you enjoy it, self-host; if you would rather spend the time on product, pay a platform and keep your schema portable. Choose based on who you want to own backups, upgrades, and the midnight page: if that is you and you enjoy it, self-host; if you would rather spend the time on product, pay a platform and keep your schema portable.",
+        "summary": "Choose based on who you want to own backups, upgrades, and the midnight page: if that is you and you enjoy it, self-host; if you would rather spend the time on product, pay a platform and keep your schema portable. Choose based on who you want to own backups, upgrades, and the midnight page: if that is you and you enjoy it, self-host; if you would rather spend the time on product, pay a platform and keep your schema portable.",
+        "link": "https://dev.to/guang_diyuzhi_74b0fec2c09/self-host-postgres-or-use-supabase-at-1m-rows-2026-cost-test-48p8",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:00:34.000Z",
+        "keywords": [
+          "programming",
+          "webdev",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "programming",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "webdev-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "If you already run a self-hosted platform for your apps, adding a Postgres container is a natural extension; if you want to spend your time on product, a managed database is the better trade.",
+          "Self-hosting Postgres and using a managed platform like Supabase both work at that scale, and the choice turns on how much operational work you want to own rather than which engine is faster.",
+          "What you take on is everything a managed service hides: configuring backups and verifying restores, planning upgrades, monitoring disk and memory, and being the person who responds when it goes down."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-21T13:36:29.112Z",
+    "lastUpdated": "2026-12-21T13:36:29.112Z",
+    "visibleDate": "Dec 21, 2026",
+    "url": "pages/2026-12-21-133629112-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-21-133629112-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "ci-cd",
+        "name": "CI/CD"
+      },
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I built a free invoice generator that prints a clean A4 PDF",
+      "12 Days of AI Tools, Day 9: Best AI for Podcast Editing",
+      "Self-Hosted Wiki Tools for Small Teams"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include I built a free invoice generator that prints a clean A4 PDF, 12 Da",
+    "tools": [
+      {
+        "name": "I built a free invoice generator that prints a clean A4 PDF",
+        "slug": "i-built-a-free-invoice-generator-that-prints-a-clean-a4-pdf",
+        "description": "If you also want to know what Gumroad, Etsy, Fiverr, Ko-fi, Payhip and Notion Marketplace keep from a sale, the sibling tool does that math: https://ordira-tools.pages.dev/ — and yes, the two tools link to each other. I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+        "summary": "If you also want to know what Gumroad, Etsy, Fiverr, Ko-fi, Payhip and Notion Marketplace keep from a sale, the sibling tool does that math: https://ordira-tools.pages.dev/ — and yes, the two tools link to each other. I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+        "link": "https://dev.to/ordira_studio/i-built-a-free-invoice-generator-that-prints-a-clean-a4-pdf-heres-how-the-numbers-work-p80",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:24:43.000Z",
+        "keywords": [
+          "freelancing",
+          "productivity",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "freelancing",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for freelancing",
+          "productivity-ready automation",
+          "Great for freelancing"
+        ],
+        "cons": [
+          "Overkill for freelancing experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for freelancing experiments"
+        ],
+        "highlights": [
+          "I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+          "So I built a small, free invoice and quote builder that runs entirely in the browser: Ordira Invoice & Quote Builder (https://ordira-tools.pages.dev/invoice/).",
+          "Clients notice cents.</li> <li> <strong>Currency decides the rounding.</strong> USD and EUR round to the cent; KRW rounds to the whole won."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "12 Days of AI Tools, Day 9: Best AI for Podcast Editing",
+        "slug": "12-days-of-ai-tools-day-9-best-ai-for-podcast-editing",
+        "description": "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths. Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+        "summary": "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths. Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+        "link": "https://dev.to/rankedbytask/12-days-of-ai-tools-day-9-best-ai-for-podcast-editing-descript-1-dec-2026-g70",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:19:18.000Z",
+        "keywords": [
+          "ai",
+          "podcast",
+          "audio",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "podcast",
+          "audio"
+        ],
+        "pros": [
+          "Great for ai",
+          "podcast-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for podcast workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths.",
+          "Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+          "Day 9 of our 12 Days of AI Tools countdown (December 13–24, 2026) covers Podcast editing: editing a podcast by the transcript is the podcast list."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Self-Hosted Wiki Tools for Small Teams",
+        "slug": "self-hosted-wiki-tools-for-small-teams",
+        "description": "If the answer is a document someone wrote carefully, you need structure and search, so start with a database-backed or flat-file wiki.</p> <p>Then run a two-week test with real content, not a demo. Decide based on how your team captures decisions today, test with real content for two weeks, and treat tested backups as part of the setup rather than an afterthought.",
+        "summary": "If the answer is a document someone wrote carefully, you need structure and search, so start with a database-backed or flat-file wiki.</p> <p>Then run a two-week test with real content, not a demo. Decide based on how your team captures decisions today, test with real content for two weeks, and treat tested backups as part of the setup rather than an afterthought.",
+        "link": "https://dev.to/guang_diyuzhi_74b0fec2c09/self-hosted-wiki-tools-for-small-teams-2026-shortlist-3o95",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:11:15.000Z",
+        "keywords": [
+          "programming",
+          "webdev",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "programming",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "webdev-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "If the answer is a document someone wrote carefully, you need structure and search, so start with a database-backed or flat-file wiki.</p> <p>Then run a two-week test with real content, not a demo.",
+          "Best Self-Hosted Wiki Tools for Small Teams in 2026 Most small teams do not need a wiki so much as a place where decisions stop getting lost in chat.",
+          "Decide based on how your team captures decisions today, test with real content for two weeks, and treat tested backups as part of the setup rather than an afterthought."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Why my State",
+        "slug": "why-my-state",
+        "description": "+ellps=GRS80 +towgs84=-0.9956,1.9013,0.5215,0.025915,0.009426,0.011599,-0.00062 The seven values in +towgs84 define a Helmert transformation with three translations, three rotations, and a scale factor. For the rotations, the two sign changes cancel out, so I kept the published signs.</li> </ul> <h2> Checking the coordinates against ArcGIS </h2> <p>The Pasadena point is at longitude −118.1437° and latitude 34.1478°.",
+        "summary": "+ellps=GRS80 +towgs84=-0.9956,1.9013,0.5215,0.025915,0.009426,0.011599,-0.00062 The seven values in +towgs84 define a Helmert transformation with three translations, three rotations, and a scale factor. For the rotations, the two sign changes cancel out, so I kept the published signs.</li> </ul> <h2> Checking the coordinates against ArcGIS </h2> <p>The Pasadena point is at longitude −118.1437° and latitude 34.1478°.",
+        "link": "https://dev.to/giocondo/why-my-state-plane-coordinates-were-4-feet-off-in-proj4js-b8f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:06:57.000Z",
+        "keywords": [
+          "javascript",
+          "softwaredevelopment",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "javascript",
+          "softwaredevelopment",
+          "tools"
+        ],
+        "pros": [
+          "Great for javascript",
+          "softwaredevelopment-ready automation",
+          "Great for javascript"
+        ],
+        "cons": [
+          "Overkill for javascript experiments",
+          "Needs extra setup for softwaredevelopment workflows",
+          "Overkill for javascript experiments"
+        ],
+        "highlights": [
+          "Find out what coordinates you actually have before applying a shift.</li> <li> <strong>The transformation is static.</strong> EPSG:6866 includes rates of change relative to a 1997 reference epoch.",
+          "You select an area on a map, and the browser downloads an elevation grid, generates contours, and projects them into the local State Plane zone for DXF export.",
+          "It matters when you overlay the contours on parcel lines in CAD.</p> <h2> What <code>+datum=NAD83</code> tells proj4js </h2> <p>My web map gives me longitude and latitude in WGS84."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-21T13:36:29.112Z",
+    "lastUpdated": "2026-12-21T13:36:29.112Z",
+    "visibleDate": "Dec 21, 2026",
+    "url": "pages/2026-12-21-133629112-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-21-133629112-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "ci-cd",
+        "name": "CI/CD"
+      },
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I built a free invoice generator that prints a clean A4 PDF",
+      "12 Days of AI Tools, Day 9: Best AI for Podcast Editing"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include I built a free invoice generator that prints a cl",
+    "tools": [
+      {
+        "name": "I built a free invoice generator that prints a clean A4 PDF",
+        "slug": "i-built-a-free-invoice-generator-that-prints-a-clean-a4-pdf",
+        "description": "If you also want to know what Gumroad, Etsy, Fiverr, Ko-fi, Payhip and Notion Marketplace keep from a sale, the sibling tool does that math: https://ordira-tools.pages.dev/ — and yes, the two tools link to each other. I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+        "summary": "If you also want to know what Gumroad, Etsy, Fiverr, Ko-fi, Payhip and Notion Marketplace keep from a sale, the sibling tool does that math: https://ordira-tools.pages.dev/ — and yes, the two tools link to each other. I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+        "link": "https://dev.to/ordira_studio/i-built-a-free-invoice-generator-that-prints-a-clean-a4-pdf-heres-how-the-numbers-work-p80",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:24:43.000Z",
+        "keywords": [
+          "freelancing",
+          "productivity",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "freelancing",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for freelancing",
+          "productivity-ready automation",
+          "Great for freelancing"
+        ],
+        "cons": [
+          "Overkill for freelancing experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for freelancing experiments"
+        ],
+        "highlights": [
+          "I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+          "So I built a small, free invoice and quote builder that runs entirely in the browser: Ordira Invoice & Quote Builder (https://ordira-tools.pages.dev/invoice/).",
+          "Clients notice cents.</li> <li> <strong>Currency decides the rounding.</strong> USD and EUR round to the cent; KRW rounds to the whole won."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "12 Days of AI Tools, Day 9: Best AI for Podcast Editing",
+        "slug": "12-days-of-ai-tools-day-9-best-ai-for-podcast-editing",
+        "description": "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths. Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+        "summary": "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths. Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+        "link": "https://dev.to/rankedbytask/12-days-of-ai-tools-day-9-best-ai-for-podcast-editing-descript-1-dec-2026-g70",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:19:18.000Z",
+        "keywords": [
+          "ai",
+          "podcast",
+          "audio",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "podcast",
+          "audio"
+        ],
+        "pros": [
+          "Great for ai",
+          "podcast-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for podcast workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths.",
+          "Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+          "Day 9 of our 12 Days of AI Tools countdown (December 13–24, 2026) covers Podcast editing: editing a podcast by the transcript is the podcast list."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-21T13:36:29.112Z",
+    "lastUpdated": "2026-12-21T13:36:29.112Z",
+    "visibleDate": "Dec 21, 2026",
+    "url": "pages/2026-12-21-133629112-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-21-133629112-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "ci-cd",
+        "name": "CI/CD"
+      },
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I built a free invoice generator that prints a clean A4 PDF",
+      "12 Days of AI Tools, Day 9: Best AI for Podcast Editing",
+      "Self-Hosted Wiki Tools for Small Teams"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include I built a free invoice generator that prints a clean A4 PDF, 12 Days of ",
+    "tools": [
+      {
+        "name": "I built a free invoice generator that prints a clean A4 PDF",
+        "slug": "i-built-a-free-invoice-generator-that-prints-a-clean-a4-pdf",
+        "description": "If you also want to know what Gumroad, Etsy, Fiverr, Ko-fi, Payhip and Notion Marketplace keep from a sale, the sibling tool does that math: https://ordira-tools.pages.dev/ — and yes, the two tools link to each other. I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+        "summary": "If you also want to know what Gumroad, Etsy, Fiverr, Ko-fi, Payhip and Notion Marketplace keep from a sale, the sibling tool does that math: https://ordira-tools.pages.dev/ — and yes, the two tools link to each other. I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+        "link": "https://dev.to/ordira_studio/i-built-a-free-invoice-generator-that-prints-a-clean-a4-pdf-heres-how-the-numbers-work-p80",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:24:43.000Z",
+        "keywords": [
+          "freelancing",
+          "productivity",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "freelancing",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for freelancing",
+          "productivity-ready automation",
+          "Great for freelancing"
+        ],
+        "cons": [
+          "Overkill for freelancing experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for freelancing experiments"
+        ],
+        "highlights": [
+          "I do all the math in integer minor units (cents or won) so floating point never sneaks in.</li> <li> <strong>Discount comes before tax.</strong> Tax is calculated on the subtotal after the discount.",
+          "So I built a small, free invoice and quote builder that runs entirely in the browser: Ordira Invoice & Quote Builder (https://ordira-tools.pages.dev/invoice/).",
+          "Clients notice cents.</li> <li> <strong>Currency decides the rounding.</strong> USD and EUR round to the cent; KRW rounds to the whole won."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "12 Days of AI Tools, Day 9: Best AI for Podcast Editing",
+        "slug": "12-days-of-ai-tools-day-9-best-ai-for-podcast-editing",
+        "description": "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths. Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+        "summary": "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths. Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+        "link": "https://dev.to/rankedbytask/12-days-of-ai-tools-day-9-best-ai-for-podcast-editing-descript-1-dec-2026-g70",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:19:18.000Z",
+        "keywords": [
+          "ai",
+          "podcast",
+          "audio",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "podcast",
+          "audio"
+        ],
+        "pros": [
+          "Great for ai",
+          "podcast-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for podcast workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "4 Cleanvoice Open it for the mess inside a take: filler words, long pauses, background noise, mouth sounds, and breaths.",
+          "Every pick in this series comes straight from the existing rankings on Ranked By Task — nothing here is a new ranking.",
+          "Day 9 of our 12 Days of AI Tools countdown (December 13–24, 2026) covers Podcast editing: editing a podcast by the transcript is the podcast list."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Self-Hosted Wiki Tools for Small Teams",
+        "slug": "self-hosted-wiki-tools-for-small-teams",
+        "description": "If the answer is a document someone wrote carefully, you need structure and search, so start with a database-backed or flat-file wiki.</p> <p>Then run a two-week test with real content, not a demo. Decide based on how your team captures decisions today, test with real content for two weeks, and treat tested backups as part of the setup rather than an afterthought.",
+        "summary": "If the answer is a document someone wrote carefully, you need structure and search, so start with a database-backed or flat-file wiki.</p> <p>Then run a two-week test with real content, not a demo. Decide based on how your team captures decisions today, test with real content for two weeks, and treat tested backups as part of the setup rather than an afterthought.",
+        "link": "https://dev.to/guang_diyuzhi_74b0fec2c09/self-hosted-wiki-tools-for-small-teams-2026-shortlist-3o95",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-21T13:11:15.000Z",
+        "keywords": [
+          "programming",
+          "webdev",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "programming",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "webdev-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "If the answer is a document someone wrote carefully, you need structure and search, so start with a database-backed or flat-file wiki.</p> <p>Then run a two-week test with real content, not a demo.",
+          "Best Self-Hosted Wiki Tools for Small Teams in 2026 Most small teams do not need a wiki so much as a place where decisions stop getting lost in chat.",
+          "Decide based on how your team captures decisions today, test with real content for two weeks, and treat tested backups as part of the setup rather than an afterthought."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-20T11:14:50.163Z",
     "lastUpdated": "2026-12-20T11:14:50.163Z",
     "visibleDate": "Dec 20, 2026",

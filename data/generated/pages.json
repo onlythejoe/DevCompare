@@ -7,6 +7,683 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-22T12:59:57.558Z",
+    "lastUpdated": "2026-12-22T12:59:57.558Z",
+    "visibleDate": "Dec 22, 2026",
+    "url": "pages/2026-12-22-125957558-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-22-125957558-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I built a 100-point Local SEO audit that also maps your 7x7 Google Maps rank grid",
+      "The Small Developer",
+      "The eight-second limit"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include I built a 100-point Local SEO audit that also maps your 7x7 Google Maps ra",
+    "tools": [
+      {
+        "name": "I built a 100-point Local SEO audit that also maps your 7x7 Google Maps rank grid",
+        "slug": "i-built-a-100-point-local-seo-audit-that-also-maps-your-7x7-google-maps-rank-grid",
+        "description": "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema. <p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+        "summary": "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema. <p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+        "link": "https://dev.to/ellootools/i-built-a-100-point-local-seo-audit-that-also-maps-your-7x7-google-maps-rank-grid-here-is-how-the-550f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T12:43:25.000Z",
+        "keywords": [
+          "showdev",
+          "seo",
+          "marketing",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "showdev",
+          "seo",
+          "marketing"
+        ],
+        "pros": [
+          "Great for showdev",
+          "seo-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for seo workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+          "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema.",
+          "<p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The Small Developer",
+        "slug": "the-small-developer",
+        "description": "Photo by Mohammad Rahmani on Unsplash Every developer has a set of tiny utilities they reach for without thinking: format this JSON, decode this token, what does this cron expression mean, are these two files the same. Most of us use whatever comes up first in search.</p> <p>Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+        "summary": "Photo by Mohammad Rahmani on Unsplash Every developer has a set of tiny utilities they reach for without thinking: format this JSON, decode this token, what does this cron expression mean, are these two files the same. Most of us use whatever comes up first in search.</p> <p>Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+        "link": "https://dev.to/chalidade/the-small-developer-tools-i-open-every-week-and-why-they-run-offline-5e66",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T12:15:00.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "privacy",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Encode / Decode handles Base64 (UTF-8 and URL-safe), URL encoding, HTML entities and JWT decoding: header and payload, laid out readably.",
+          "Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+          "Hash Generator does MD5 and SHA-1/256/384/512 for text or files, including multi-gigabyte files, hashed in 4 MB slices inside a worker."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The eight-second limit",
+        "slug": "the-eight-second-limit",
+        "description": "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts. If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+        "summary": "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts. If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+        "link": "https://dev.to/sarasamy_ai/the-eight-second-limit-notes-from-building-an-ai-video-pipeline-3gck",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T11:58:49.000Z",
+        "keywords": [
+          "ai",
+          "marketing",
+          "tools",
+          "video",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "marketing",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "marketing-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for marketing workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+          "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+          "When the rejection is a number, nobody spends twenty minutes deciding whether a take is fine.</p> <h2> What a retake log actually looks like </h2> <p>One beat took six takes."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "A Language Model",
+        "slug": "a-language-model",
+        "description": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 11 # Comments: 2",
+        "summary": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 11 # Comments: 2",
+        "link": "https://www.vals.ai/research/hand-built-language-model",
+        "source": "Hacker News",
+        "isoDate": "2026-12-22T11:50:33.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Convert",
+        "slug": "how-to-convert",
+        "description": "Failures show up as broken lines mid-sentence or tables that collapse into tabbed text.</li> <li> <strong>Scanned PDFs</strong> need OCR (optical character recognition) first. Because the processing happens locally in the browser, this approach also suits documents you would rather not upload to a random website, such as contracts, CVs, and financial statements.",
+        "summary": "Failures show up as broken lines mid-sentence or tables that collapse into tabbed text.</li> <li> <strong>Scanned PDFs</strong> need OCR (optical character recognition) first. Because the processing happens locally in the browser, this approach also suits documents you would rather not upload to a random website, such as contracts, CVs, and financial statements.",
+        "link": "https://dev.to/guideora/how-to-convert-pdf-to-word-online-without-losing-formatting-4fpg",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T11:46:33.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "pdf"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "dev"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Failures show up as broken lines mid-sentence or tables that collapse into tabbed text.</li> <li> <strong>Scanned PDFs</strong> need OCR (optical character recognition) first.",
+          "Because the processing happens locally in the browser, this approach also suits documents you would rather not upload to a random website, such as contracts, CVs, and financial statements.",
+          "This restores the navigation pane and makes a table of contents possible.</li> <li> <strong>Watch headers and footers.</strong> Page numbers sometimes land in the body text."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-22T12:59:57.558Z",
+    "lastUpdated": "2026-12-22T12:59:57.558Z",
+    "visibleDate": "Dec 22, 2026",
+    "url": "pages/2026-12-22-125957558-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-22-125957558-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I built a 100-point Local SEO audit that also maps your 7x7 Google Maps rank grid",
+      "The Small Developer",
+      "The eight-second limit"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include I built a 100-point Local SEO audit that also maps your 7x7 Google",
+    "tools": [
+      {
+        "name": "I built a 100-point Local SEO audit that also maps your 7x7 Google Maps rank grid",
+        "slug": "i-built-a-100-point-local-seo-audit-that-also-maps-your-7x7-google-maps-rank-grid",
+        "description": "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema. <p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+        "summary": "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema. <p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+        "link": "https://dev.to/ellootools/i-built-a-100-point-local-seo-audit-that-also-maps-your-7x7-google-maps-rank-grid-here-is-how-the-550f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T12:43:25.000Z",
+        "keywords": [
+          "showdev",
+          "seo",
+          "marketing",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "showdev",
+          "seo",
+          "marketing"
+        ],
+        "pros": [
+          "Great for showdev",
+          "seo-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for seo workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+          "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema.",
+          "<p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The Small Developer",
+        "slug": "the-small-developer",
+        "description": "Photo by Mohammad Rahmani on Unsplash Every developer has a set of tiny utilities they reach for without thinking: format this JSON, decode this token, what does this cron expression mean, are these two files the same. Most of us use whatever comes up first in search.</p> <p>Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+        "summary": "Photo by Mohammad Rahmani on Unsplash Every developer has a set of tiny utilities they reach for without thinking: format this JSON, decode this token, what does this cron expression mean, are these two files the same. Most of us use whatever comes up first in search.</p> <p>Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+        "link": "https://dev.to/chalidade/the-small-developer-tools-i-open-every-week-and-why-they-run-offline-5e66",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T12:15:00.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "privacy",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Encode / Decode handles Base64 (UTF-8 and URL-safe), URL encoding, HTML entities and JWT decoding: header and payload, laid out readably.",
+          "Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+          "Hash Generator does MD5 and SHA-1/256/384/512 for text or files, including multi-gigabyte files, hashed in 4 MB slices inside a worker."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The eight-second limit",
+        "slug": "the-eight-second-limit",
+        "description": "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts. If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+        "summary": "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts. If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+        "link": "https://dev.to/sarasamy_ai/the-eight-second-limit-notes-from-building-an-ai-video-pipeline-3gck",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T11:58:49.000Z",
+        "keywords": [
+          "ai",
+          "marketing",
+          "tools",
+          "video",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "marketing",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "marketing-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for marketing workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+          "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+          "When the rejection is a number, nobody spends twenty minutes deciding whether a take is fine.</p> <h2> What a retake log actually looks like </h2> <p>One beat took six takes."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "A Language Model",
+        "slug": "a-language-model",
+        "description": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 11 # Comments: 2",
+        "summary": "Article URL: https://www.vals.ai/research/hand-built-language-model Comments URL: https://news.ycombinator.com/item?id=51005287 Points: 11 # Comments: 2",
+        "link": "https://www.vals.ai/research/hand-built-language-model",
+        "source": "Hacker News",
+        "isoDate": "2026-12-22T11:50:33.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-22T12:59:57.558Z",
+    "lastUpdated": "2026-12-22T12:59:57.558Z",
+    "visibleDate": "Dec 22, 2026",
+    "url": "pages/2026-12-22-125957558-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-22-125957558-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I built a 100-point Local SEO audit that also maps your 7x7 Google Maps rank grid",
+      "The Small Developer"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include I built a 100-point Local SEO audit that also map",
+    "tools": [
+      {
+        "name": "I built a 100-point Local SEO audit that also maps your 7x7 Google Maps rank grid",
+        "slug": "i-built-a-100-point-local-seo-audit-that-also-maps-your-7x7-google-maps-rank-grid",
+        "description": "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema. <p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+        "summary": "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema. <p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+        "link": "https://dev.to/ellootools/i-built-a-100-point-local-seo-audit-that-also-maps-your-7x7-google-maps-rank-grid-here-is-how-the-550f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T12:43:25.000Z",
+        "keywords": [
+          "showdev",
+          "seo",
+          "marketing",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "showdev",
+          "seo",
+          "marketing"
+        ],
+        "pros": [
+          "Great for showdev",
+          "seo-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for seo workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+          "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema.",
+          "<p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The Small Developer",
+        "slug": "the-small-developer",
+        "description": "Photo by Mohammad Rahmani on Unsplash Every developer has a set of tiny utilities they reach for without thinking: format this JSON, decode this token, what does this cron expression mean, are these two files the same. Most of us use whatever comes up first in search.</p> <p>Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+        "summary": "Photo by Mohammad Rahmani on Unsplash Every developer has a set of tiny utilities they reach for without thinking: format this JSON, decode this token, what does this cron expression mean, are these two files the same. Most of us use whatever comes up first in search.</p> <p>Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+        "link": "https://dev.to/chalidade/the-small-developer-tools-i-open-every-week-and-why-they-run-offline-5e66",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T12:15:00.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "privacy",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Encode / Decode handles Base64 (UTF-8 and URL-safe), URL encoding, HTML entities and JWT decoding: header and payload, laid out readably.",
+          "Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+          "Hash Generator does MD5 and SHA-1/256/384/512 for text or files, including multi-gigabyte files, hashed in 4 MB slices inside a worker."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-22T12:59:57.558Z",
+    "lastUpdated": "2026-12-22T12:59:57.558Z",
+    "visibleDate": "Dec 22, 2026",
+    "url": "pages/2026-12-22-125957558-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-22-125957558-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I built a 100-point Local SEO audit that also maps your 7x7 Google Maps rank grid",
+      "The Small Developer",
+      "The eight-second limit"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include I built a 100-point Local SEO audit that also maps your 7x7 Google Maps ",
+    "tools": [
+      {
+        "name": "I built a 100-point Local SEO audit that also maps your 7x7 Google Maps rank grid",
+        "slug": "i-built-a-100-point-local-seo-audit-that-also-maps-your-7x7-google-maps-rank-grid",
+        "description": "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema. <p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+        "summary": "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema. <p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+        "link": "https://dev.to/ellootools/i-built-a-100-point-local-seo-audit-that-also-maps-your-7x7-google-maps-rank-grid-here-is-how-the-550f",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T12:43:25.000Z",
+        "keywords": [
+          "showdev",
+          "seo",
+          "marketing",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "showdev",
+          "seo",
+          "marketing"
+        ],
+        "pros": [
+          "Great for showdev",
+          "seo-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for seo workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked.",
+          "If you run local audits for clients, I would love to know which signal you check first — NAP, reviews or the LocalBusiness schema.",
+          "<p>Local SEO is where small service businesses win or lose money — and it runs on signals most owners have never actually checked."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The Small Developer",
+        "slug": "the-small-developer",
+        "description": "Photo by Mohammad Rahmani on Unsplash Every developer has a set of tiny utilities they reach for without thinking: format this JSON, decode this token, what does this cron expression mean, are these two files the same. Most of us use whatever comes up first in search.</p> <p>Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+        "summary": "Photo by Mohammad Rahmani on Unsplash Every developer has a set of tiny utilities they reach for without thinking: format this JSON, decode this token, what does this cron expression mean, are these two files the same. Most of us use whatever comes up first in search.</p> <p>Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+        "link": "https://dev.to/chalidade/the-small-developer-tools-i-open-every-week-and-why-they-run-offline-5e66",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T12:15:00.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "privacy",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Encode / Decode handles Base64 (UTF-8 and URL-safe), URL encoding, HTML entities and JWT decoding: header and payload, laid out readably.",
+          "Now think about what goes into those sites: production API responses, JWTs from staging, customer CSV exports, config files with internal hostnames.",
+          "Hash Generator does MD5 and SHA-1/256/384/512 for text or files, including multi-gigabyte files, hashed in 4 MB slices inside a worker."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "The eight-second limit",
+        "slug": "the-eight-second-limit",
+        "description": "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts. If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+        "summary": "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts. If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+        "link": "https://dev.to/sarasamy_ai/the-eight-second-limit-notes-from-building-an-ai-video-pipeline-3gck",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-22T11:58:49.000Z",
+        "keywords": [
+          "ai",
+          "marketing",
+          "tools",
+          "video",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "marketing",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "marketing-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for marketing workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+          "If the tool speaks the whole script in one pass, every segment carries its own idea of how she sounds, and stitching them gives you a person whose pitch moves around between cuts.",
+          "When the rejection is a number, nobody spends twenty minutes deciding whether a take is fine.</p> <h2> What a retake log actually looks like </h2> <p>One beat took six takes."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-21T13:36:29.112Z",
     "lastUpdated": "2026-12-21T13:36:29.112Z",
     "visibleDate": "Dec 21, 2026",

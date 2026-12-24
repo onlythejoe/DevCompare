@@ -7,6 +7,691 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-24T12:50:25.332Z",
+    "lastUpdated": "2026-12-24T12:50:25.332Z",
+    "visibleDate": "Dec 24, 2026",
+    "url": "pages/2026-12-24-125025332-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-24-125025332-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Free tools I keep next to a WordPress site",
+      "Opening DWG, RAW",
+      "How to Easily"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Free tools I keep next to a WordPress site, Opening DWG, RAW, How to Easil",
+    "tools": [
+      {
+        "name": "Free tools I keep next to a WordPress site",
+        "slug": "free-tools-i-keep-next-to-a-wordpress-site",
+        "description": "Premium cPanel hosting at infySite is coming soon, but the free tier is where most small sites should prove themselves first.</p> <p>What small checks do you run before changing anything on a live site?</p> A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+        "summary": "Premium cPanel hosting at infySite is coming soon, but the free tier is where most small sites should prove themselves first.</p> <p>What small checks do you run before changing anything on a live site?</p> A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+        "link": "https://dev.to/yangkai/free-tools-i-keep-next-to-a-wordpress-site-theme-detector-ssl-and-dns-checks-eej",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:25:55.000Z",
+        "keywords": [
+          "wordpress",
+          "webdev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "wordpress",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for wordpress",
+          "webdev-ready automation",
+          "Great for wordpress"
+        ],
+        "cons": [
+          "Overkill for wordpress experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for wordpress experiments"
+        ],
+        "highlights": [
+          "A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+          "These three checks live alongside others I reach for less often, like broken link scans, meta tag and sitemap generators, and image compression.",
+          "A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Opening DWG, RAW",
+        "slug": "opening-dwg-raw",
+        "description": "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG. Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+        "summary": "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG. Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+        "link": "https://dev.to/chalidade/opening-dwg-raw-and-office-files-without-buying-the-software-that-made-them-4n42",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:15:00.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "tools",
+          "photography",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+          "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+          "Going the other way, PDF to DWG takes the vector lines, circles and text of a PDF and writes a DXF that AutoCAD opens and can save as .dwg, at a scale you choose."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Easily",
+        "slug": "how-to-easily",
+        "description": "A proper formatting workflow provides several key benefits: Error Detection: Spotting missing quotation marks, trailing commas, or unclosed brackets is vastly easier when data is indented correctly. Whether you are pulling information from an external API, configuring system settings, or reviewing outputs generated by AI coding assistants, you will frequently encounter blocks of raw text.",
+        "summary": "A proper formatting workflow provides several key benefits: Error Detection: Spotting missing quotation marks, trailing commas, or unclosed brackets is vastly easier when data is indented correctly. Whether you are pulling information from an external API, configuring system settings, or reviewing outputs generated by AI coding assistants, you will frequently encounter blocks of raw text.",
+        "link": "https://dev.to/tavraxtools/how-to-easily-format-validate-and-clean-up-json-data-54cj",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:09:01.000Z",
+        "keywords": [
+          "development",
+          "coding",
+          "json",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "development",
+          "coding",
+          "json"
+        ],
+        "pros": [
+          "Great for development",
+          "coding-ready automation",
+          "Great for development"
+        ],
+        "cons": [
+          "Overkill for development experiments",
+          "Needs extra setup for coding workflows",
+          "Overkill for development experiments"
+        ],
+        "highlights": [
+          "A proper formatting workflow provides several key benefits: Error Detection: Spotting missing quotation marks, trailing commas, or unclosed brackets is vastly easier when data is indented correctly.",
+          "Whether you are pulling information from an external API, configuring system settings, or reviewing outputs generated by AI coding assistants, you will frequently encounter blocks of raw text.",
+          "Instead of installing heavy desktop software or running local scripts just to inspect a simple payload, browser-based utilities offer an immediate solution."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "LLM Judges Under",
+        "slug": "llm-judges-under",
+        "description": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty — 2026-12-14 Two threads run through this week's items in opposite directions. — 2026-12-15 resolve_revision flag adopted by Transformers, vLLM, and Diffusers) meant loading an already-cached model stopped counting as a download, dropping measured counts by 40–50% with no real adoption drop.",
+        "summary": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty — 2026-12-14 Two threads run through this week's items in opposite directions. — 2026-12-15 resolve_revision flag adopted by Transformers, vLLM, and Diffusers) meant loading an already-cached model stopped counting as a download, dropping measured counts by 40–50% with no real adoption drop.",
+        "link": "https://dev.to/felipe0liveira/llm-judges-under-the-microscope-and-the-observability-stack-catching-up-3i49",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:05:53.000Z",
+        "keywords": [
+          "ai",
+          "llm",
+          "machinelearning",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "llm",
+          "machinelearning"
+        ],
+        "pros": [
+          "Great for ai",
+          "llm-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for llm workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "That's a confound teams need to control for: in multilingual products using LLM-as-judge, the prompt's language can act as a hidden tie-breaker that gets misread as a genuine quality signal.",
+          "The authors build a label-free instability predictor and use it to drive selective self-consistency, cutting wall-clock time by 27%.",
+          "The authors build a label-free instability predictor and use it to drive selective self-consistency, cutting wall-clock time by 27%."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Picking a seek",
+        "slug": "picking-a-seek",
+        "description": "<p> <iframe src=\"https://www.youtube.com/embed/TitqZbLwawI\" width=\"710\" height=\"399\"> </iframe> </p> <p>The small bottle near the bottom of the picture is a much easier landmark than the part between the gloves. ffprobe -v error -select_streams v:0 -show_entries stream=time_base,nb_frames,duration -of json pedal.mp4 I got 786 frames in 26.2 seconds with a time base of 1/15360.",
+        "summary": "<p> <iframe src=\"https://www.youtube.com/embed/TitqZbLwawI\" width=\"710\" height=\"399\"> </iframe> </p> <p>The small bottle near the bottom of the picture is a much easier landmark than the part between the gloves. ffprobe -v error -select_streams v:0 -show_entries stream=time_base,nb_frames,duration -of json pedal.mp4 I got 786 frames in 26.2 seconds with a time base of 1/15360.",
+        "link": "https://dev.to/cimmy_su_ed9aa55ba124ef39/picking-a-seek-point-for-a-tiny-fastener-in-a-vertical-workshop-clip-267i",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T11:51:55.000Z",
+        "keywords": [
+          "bash",
+          "programming",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "bash",
+          "programming",
+          "tools"
+        ],
+        "pros": [
+          "Great for bash",
+          "programming-ready automation",
+          "Great for bash"
+        ],
+        "cons": [
+          "Overkill for bash experiments",
+          "Needs extra setup for programming workflows",
+          "Overkill for bash experiments"
+        ],
+        "highlights": [
+          "ffprobe -v error -select_streams v:0 -show_entries stream=time_base,nb_frames,duration -of json pedal.mp4 I got 786 frames in 26.2 seconds with a time base of 1/15360.",
+          "The small bottle near the bottom of the picture is a much easier landmark than the part between the gloves.",
+          "I keep the marker in seconds for the embedded player because the stream served here can have a different clock."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-24T12:50:25.332Z",
+    "lastUpdated": "2026-12-24T12:50:25.332Z",
+    "visibleDate": "Dec 24, 2026",
+    "url": "pages/2026-12-24-125025332-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-24-125025332-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Free tools I keep next to a WordPress site",
+      "Opening DWG, RAW",
+      "How to Easily"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Free tools I keep next to a WordPress site, Opening DWG, RAW, How ",
+    "tools": [
+      {
+        "name": "Free tools I keep next to a WordPress site",
+        "slug": "free-tools-i-keep-next-to-a-wordpress-site",
+        "description": "Premium cPanel hosting at infySite is coming soon, but the free tier is where most small sites should prove themselves first.</p> <p>What small checks do you run before changing anything on a live site?</p> A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+        "summary": "Premium cPanel hosting at infySite is coming soon, but the free tier is where most small sites should prove themselves first.</p> <p>What small checks do you run before changing anything on a live site?</p> A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+        "link": "https://dev.to/yangkai/free-tools-i-keep-next-to-a-wordpress-site-theme-detector-ssl-and-dns-checks-eej",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:25:55.000Z",
+        "keywords": [
+          "wordpress",
+          "webdev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "wordpress",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for wordpress",
+          "webdev-ready automation",
+          "Great for wordpress"
+        ],
+        "cons": [
+          "Overkill for wordpress experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for wordpress experiments"
+        ],
+        "highlights": [
+          "A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+          "These three checks live alongside others I reach for less often, like broken link scans, meta tag and sitemap generators, and image compression.",
+          "A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Opening DWG, RAW",
+        "slug": "opening-dwg-raw",
+        "description": "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG. Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+        "summary": "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG. Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+        "link": "https://dev.to/chalidade/opening-dwg-raw-and-office-files-without-buying-the-software-that-made-them-4n42",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:15:00.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "tools",
+          "photography",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+          "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+          "Going the other way, PDF to DWG takes the vector lines, circles and text of a PDF and writes a DXF that AutoCAD opens and can save as .dwg, at a scale you choose."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Easily",
+        "slug": "how-to-easily",
+        "description": "A proper formatting workflow provides several key benefits: Error Detection: Spotting missing quotation marks, trailing commas, or unclosed brackets is vastly easier when data is indented correctly. Whether you are pulling information from an external API, configuring system settings, or reviewing outputs generated by AI coding assistants, you will frequently encounter blocks of raw text.",
+        "summary": "A proper formatting workflow provides several key benefits: Error Detection: Spotting missing quotation marks, trailing commas, or unclosed brackets is vastly easier when data is indented correctly. Whether you are pulling information from an external API, configuring system settings, or reviewing outputs generated by AI coding assistants, you will frequently encounter blocks of raw text.",
+        "link": "https://dev.to/tavraxtools/how-to-easily-format-validate-and-clean-up-json-data-54cj",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:09:01.000Z",
+        "keywords": [
+          "development",
+          "coding",
+          "json",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "development",
+          "coding",
+          "json"
+        ],
+        "pros": [
+          "Great for development",
+          "coding-ready automation",
+          "Great for development"
+        ],
+        "cons": [
+          "Overkill for development experiments",
+          "Needs extra setup for coding workflows",
+          "Overkill for development experiments"
+        ],
+        "highlights": [
+          "A proper formatting workflow provides several key benefits: Error Detection: Spotting missing quotation marks, trailing commas, or unclosed brackets is vastly easier when data is indented correctly.",
+          "Whether you are pulling information from an external API, configuring system settings, or reviewing outputs generated by AI coding assistants, you will frequently encounter blocks of raw text.",
+          "Instead of installing heavy desktop software or running local scripts just to inspect a simple payload, browser-based utilities offer an immediate solution."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "LLM Judges Under",
+        "slug": "llm-judges-under",
+        "description": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty — 2026-12-14 Two threads run through this week's items in opposite directions. — 2026-12-15 resolve_revision flag adopted by Transformers, vLLM, and Diffusers) meant loading an already-cached model stopped counting as a download, dropping measured counts by 40–50% with no real adoption drop.",
+        "summary": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid regulatory uncertainty — 2026-12-14 Two threads run through this week's items in opposite directions. — 2026-12-15 resolve_revision flag adopted by Transformers, vLLM, and Diffusers) meant loading an already-cached model stopped counting as a download, dropping measured counts by 40–50% with no real adoption drop.",
+        "link": "https://dev.to/felipe0liveira/llm-judges-under-the-microscope-and-the-observability-stack-catching-up-3i49",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:05:53.000Z",
+        "keywords": [
+          "ai",
+          "llm",
+          "machinelearning",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "llm",
+          "machinelearning"
+        ],
+        "pros": [
+          "Great for ai",
+          "llm-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for llm workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "That's a confound teams need to control for: in multilingual products using LLM-as-judge, the prompt's language can act as a hidden tie-breaker that gets misread as a genuine quality signal.",
+          "The authors build a label-free instability predictor and use it to drive selective self-consistency, cutting wall-clock time by 27%.",
+          "The authors build a label-free instability predictor and use it to drive selective self-consistency, cutting wall-clock time by 27%."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-24T12:50:25.332Z",
+    "lastUpdated": "2026-12-24T12:50:25.332Z",
+    "visibleDate": "Dec 24, 2026",
+    "url": "pages/2026-12-24-125025332-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-24-125025332-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Free tools I keep next to a WordPress site",
+      "Opening DWG, RAW"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Free tools I keep next to a WordPress site, Openi",
+    "tools": [
+      {
+        "name": "Free tools I keep next to a WordPress site",
+        "slug": "free-tools-i-keep-next-to-a-wordpress-site",
+        "description": "Premium cPanel hosting at infySite is coming soon, but the free tier is where most small sites should prove themselves first.</p> <p>What small checks do you run before changing anything on a live site?</p> A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+        "summary": "Premium cPanel hosting at infySite is coming soon, but the free tier is where most small sites should prove themselves first.</p> <p>What small checks do you run before changing anything on a live site?</p> A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+        "link": "https://dev.to/yangkai/free-tools-i-keep-next-to-a-wordpress-site-theme-detector-ssl-and-dns-checks-eej",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:25:55.000Z",
+        "keywords": [
+          "wordpress",
+          "webdev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "wordpress",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for wordpress",
+          "webdev-ready automation",
+          "Great for wordpress"
+        ],
+        "cons": [
+          "Overkill for wordpress experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for wordpress experiments"
+        ],
+        "highlights": [
+          "A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+          "These three checks live alongside others I reach for less often, like broken link scans, meta tag and sitemap generators, and image compression.",
+          "A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Opening DWG, RAW",
+        "slug": "opening-dwg-raw",
+        "description": "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG. Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+        "summary": "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG. Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+        "link": "https://dev.to/chalidade/opening-dwg-raw-and-office-files-without-buying-the-software-that-made-them-4n42",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:15:00.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "tools",
+          "photography",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+          "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+          "Going the other way, PDF to DWG takes the vector lines, circles and text of a PDF and writes a DXF that AutoCAD opens and can save as .dwg, at a scale you choose."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-24T12:50:25.332Z",
+    "lastUpdated": "2026-12-24T12:50:25.332Z",
+    "visibleDate": "Dec 24, 2026",
+    "url": "pages/2026-12-24-125025332-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-24-125025332-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Free tools I keep next to a WordPress site",
+      "Opening DWG, RAW",
+      "How to Easily"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Free tools I keep next to a WordPress site, Opening DWG, RAW, How to Eas",
+    "tools": [
+      {
+        "name": "Free tools I keep next to a WordPress site",
+        "slug": "free-tools-i-keep-next-to-a-wordpress-site",
+        "description": "Premium cPanel hosting at infySite is coming soon, but the free tier is where most small sites should prove themselves first.</p> <p>What small checks do you run before changing anything on a live site?</p> A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+        "summary": "Premium cPanel hosting at infySite is coming soon, but the free tier is where most small sites should prove themselves first.</p> <p>What small checks do you run before changing anything on a live site?</p> A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+        "link": "https://dev.to/yangkai/free-tools-i-keep-next-to-a-wordpress-site-theme-detector-ssl-and-dns-checks-eej",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:25:55.000Z",
+        "keywords": [
+          "wordpress",
+          "webdev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "wordpress",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for wordpress",
+          "webdev-ready automation",
+          "Great for wordpress"
+        ],
+        "cons": [
+          "Overkill for wordpress experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for wordpress experiments"
+        ],
+        "highlights": [
+          "A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain.",
+          "These three checks live alongside others I reach for less often, like broken link scans, meta tag and sitemap generators, and image compression.",
+          "A DNS lookup shows what the rest of the internet sees for A, CNAME, MX, and TXT records, including the www version, which can point somewhere completely different from the root domain."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Opening DWG, RAW",
+        "slug": "opening-dwg-raw",
+        "description": "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG. Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+        "summary": "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG. Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+        "link": "https://dev.to/chalidade/opening-dwg-raw-and-office-files-without-buying-the-software-that-made-them-4n42",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:15:00.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "tools",
+          "photography",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+          "Despite the name it handles Sony ARW plus Canon CR2/CR3, Nikon NEF, Fujifilm RAF, Olympus ORF, Panasonic RW2 and DNG.",
+          "Going the other way, PDF to DWG takes the vector lines, circles and text of a PDF and writes a DXF that AutoCAD opens and can save as .dwg, at a scale you choose."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Easily",
+        "slug": "how-to-easily",
+        "description": "A proper formatting workflow provides several key benefits: Error Detection: Spotting missing quotation marks, trailing commas, or unclosed brackets is vastly easier when data is indented correctly. Whether you are pulling information from an external API, configuring system settings, or reviewing outputs generated by AI coding assistants, you will frequently encounter blocks of raw text.",
+        "summary": "A proper formatting workflow provides several key benefits: Error Detection: Spotting missing quotation marks, trailing commas, or unclosed brackets is vastly easier when data is indented correctly. Whether you are pulling information from an external API, configuring system settings, or reviewing outputs generated by AI coding assistants, you will frequently encounter blocks of raw text.",
+        "link": "https://dev.to/tavraxtools/how-to-easily-format-validate-and-clean-up-json-data-54cj",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-24T12:09:01.000Z",
+        "keywords": [
+          "development",
+          "coding",
+          "json",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "development",
+          "coding",
+          "json"
+        ],
+        "pros": [
+          "Great for development",
+          "coding-ready automation",
+          "Great for development"
+        ],
+        "cons": [
+          "Overkill for development experiments",
+          "Needs extra setup for coding workflows",
+          "Overkill for development experiments"
+        ],
+        "highlights": [
+          "A proper formatting workflow provides several key benefits: Error Detection: Spotting missing quotation marks, trailing commas, or unclosed brackets is vastly easier when data is indented correctly.",
+          "Whether you are pulling information from an external API, configuring system settings, or reviewing outputs generated by AI coding assistants, you will frequently encounter blocks of raw text.",
+          "Instead of installing heavy desktop software or running local scripts just to inspect a simple payload, browser-based utilities offer an immediate solution."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-23T12:44:42.256Z",
     "lastUpdated": "2026-12-23T12:44:42.256Z",
     "visibleDate": "Dec 23, 2026",

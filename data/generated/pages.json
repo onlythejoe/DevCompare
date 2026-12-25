@@ -7,6 +7,691 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-25T12:41:24.830Z",
+    "lastUpdated": "2026-12-25T12:41:24.830Z",
+    "visibleDate": "Dec 25, 2026",
+    "url": "pages/2026-12-25-124124830-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-25-124124830-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "PackSeal 0.2.0",
+      "ShareX for Bug",
+      "Building 500 Browser"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include PackSeal 0.2.0, ShareX for Bug, Building 500 Browser. Productivity stacks ",
+    "tools": [
+      {
+        "name": "PackSeal 0.2.0",
+        "slug": "packseal-0-2-0",
+        "description": "Build presets — five built in (Standard release, Source release, Client handoff, Minimal ZIP, Design assets) plus up to 20 saved sets in settings.json, holding the four options and the output-name suffix. Repeated paths are dropped before checking (collect_sources keeps order and removes exact repeats); two different folders that would write the same ZIP name are reported as duplicate_output on the second one.",
+        "summary": "Build presets — five built in (Standard release, Source release, Client handoff, Minimal ZIP, Design assets) plus up to 20 saved sets in settings.json, holding the four options and the output-name suffix. Repeated paths are dropped before checking (collect_sources keeps order and removes exact repeats); two different folders that would write the same ZIP name are reported as duplicate_output on the second one.",
+        "link": "https://dev.to/linkguardtools/packseal-020-a-read-only-pre-flight-for-20-folders-a-batch-seal-5-20-build-presets-and-a-bom-2p1e",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:31:12.000Z",
+        "keywords": [
+          "python",
+          "productivity",
+          "privacy",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "python",
+          "productivity",
+          "privacy"
+        ],
+        "pros": [
+          "Great for python",
+          "productivity-ready automation",
+          "Great for python"
+        ],
+        "cons": [
+          "Overkill for python experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for python experiments"
+        ],
+        "highlights": [
+          "The whole run gets packseal-batch-report.html (inline CSS only, no scripts or external links) and packseal-batch-report.csv (UTF-8 BOM, CRLF, formula-safe cells) beside the ZIPs.",
+          "PackSeal 0.2.0 (a desktop app for Windows / macOS / Linux, Python 3.10+, standard library only, no account, no upload) adds: A batch of up to 20 folders with a read-only pre-flight (preflight.py).",
+          "The blocking count it reports is the sample's ordinary secret findings (excluded from the ZIP anyway); blocked becomes a problem only when include_extra forces a key file in without force."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "ShareX for Bug",
+        "slug": "sharex-for-bug",
+        "description": "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps. Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+        "summary": "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps. Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+        "link": "https://dev.to/st_hint_36b05086b9a7519b0/sharex-for-bug-reports-3b65",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:30:16.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "opensource",
+          "testing",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "opensource"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps.",
+          "Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+          "Crop out anything that is not part of the bug.</p> <h2> Copy the error text </h2> <p>ShareX can read text from an image with OCR."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Building 500 Browser",
+        "slug": "building-500-browser",
+        "description": "Building many small tools is mostly an exercise in restraint: one job per page, shared interface patterns, local processing where it makes sense, honest status labels, and boring validation done well. When the catalogue reached 500 planned tools — 460 working today and 40 clearly marked as coming soon — consistency mattered more than cleverness.</p> <h2> Patterns that kept the work manageable </h2> <h3> 1.",
+        "summary": "Building many small tools is mostly an exercise in restraint: one job per page, shared interface patterns, local processing where it makes sense, honest status labels, and boring validation done well. When the catalogue reached 500 planned tools — 460 working today and 40 clearly marked as coming soon — consistency mattered more than cleverness.</p> <h2> Patterns that kept the work manageable </h2> <h3> 1.",
+        "link": "https://dev.to/freetoolzones/building-500-browser-tools-without-turning-each-one-into-a-separate-app-46jf",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:26:26.000Z",
+        "keywords": [
+          "webdev",
+          "javascript",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "webdev",
+          "javascript",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "javascript-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for javascript workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "The trade-off is discipline: browser code must stay small, avoid blocking the main thread on large inputs, and degrade gracefully when an API is unavailable.",
+          "Names, categories, keywords, and status fields look like paperwork at tool number ten; by tool number four hundred they are the difference between a searchable library and a pile of pages.",
+          "The trade-off is discipline: browser code must stay small, avoid blocking the main thread on large inputs, and degrade gracefully when an API is unavailable.</p> <h3> 3."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Reverse-Engineer an Image",
+        "slug": "reverse-engineer-an-image",
+        "description": "You find a reference image with exactly the mood you want — the lighting, the composition, the color palette — but turning that visual impression into words an image model understands is surprisingly hard. ToolFK Image to Prompts works in the opposite direction: upload an image and it generates a detailed prompt describing it, ready to copy into Midjourney, Stable Diffusion, or DALL·E and refine from there.",
+        "summary": "You find a reference image with exactly the mood you want — the lighting, the composition, the color palette — but turning that visual impression into words an image model understands is surprisingly hard. ToolFK Image to Prompts works in the opposite direction: upload an image and it generates a detailed prompt describing it, ready to copy into Midjourney, Stable Diffusion, or DALL·E and refine from there.",
+        "link": "https://dev.to/otyk_hey/reverse-engineer-an-image-into-an-ai-prompt-with-toolfk-image-to-prompts-jk4",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:15:05.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "tutorial",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "The page also includes general prompt-generator tabs, which are useful when you want to expand a short idea rather than describe an existing picture.",
+          "Copy the result into your image model, then adjust the parts that matter: subject, style, lighting, camera angle, and composition.",
+          "A description generated from a real image usually captures the layers that make the picture work: Subject and setting — what is in the frame and where."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Clean Up Screenshots",
+        "slug": "clean-up-screenshots",
+        "description": "Screenshot Editor & Image Beautifier ToolFK home — free online tools The next time you attach a screenshot, crop first, annotate second, redact third — your reader will understand it faster. <p>A raw screenshot often contains too much: empty desktop space, unrelated tabs, account details, and no clear indication of where the reader should look.",
+        "summary": "Screenshot Editor & Image Beautifier ToolFK home — free online tools The next time you attach a screenshot, crop first, annotate second, redact third — your reader will understand it faster. <p>A raw screenshot often contains too much: empty desktop space, unrelated tabs, account details, and no clear indication of where the reader should look.",
+        "link": "https://dev.to/otyk_hey/clean-up-screenshots-for-bug-reports-with-toolfk-screenshot-editor-4gok",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:13:48.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "tutorial",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "Screenshot Editor & Image Beautifier ToolFK home — free online tools The next time you attach a screenshot, crop first, annotate second, redact third — your reader will understand it faster.",
+          "A raw screenshot often contains too much: empty desktop space, unrelated tabs, account details, and no clear indication of where the reader should look.",
+          "<p>A raw screenshot often contains too much: empty desktop space, unrelated tabs, account details, and no clear indication of where the reader should look."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-25T12:41:24.830Z",
+    "lastUpdated": "2026-12-25T12:41:24.830Z",
+    "visibleDate": "Dec 25, 2026",
+    "url": "pages/2026-12-25-124124830-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-25-124124830-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "PackSeal 0.2.0",
+      "ShareX for Bug",
+      "Building 500 Browser"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include PackSeal 0.2.0, ShareX for Bug, Building 500 Browser. Reliable rem",
+    "tools": [
+      {
+        "name": "PackSeal 0.2.0",
+        "slug": "packseal-0-2-0",
+        "description": "Build presets — five built in (Standard release, Source release, Client handoff, Minimal ZIP, Design assets) plus up to 20 saved sets in settings.json, holding the four options and the output-name suffix. Repeated paths are dropped before checking (collect_sources keeps order and removes exact repeats); two different folders that would write the same ZIP name are reported as duplicate_output on the second one.",
+        "summary": "Build presets — five built in (Standard release, Source release, Client handoff, Minimal ZIP, Design assets) plus up to 20 saved sets in settings.json, holding the four options and the output-name suffix. Repeated paths are dropped before checking (collect_sources keeps order and removes exact repeats); two different folders that would write the same ZIP name are reported as duplicate_output on the second one.",
+        "link": "https://dev.to/linkguardtools/packseal-020-a-read-only-pre-flight-for-20-folders-a-batch-seal-5-20-build-presets-and-a-bom-2p1e",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:31:12.000Z",
+        "keywords": [
+          "python",
+          "productivity",
+          "privacy",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "python",
+          "productivity",
+          "privacy"
+        ],
+        "pros": [
+          "Great for python",
+          "productivity-ready automation",
+          "Great for python"
+        ],
+        "cons": [
+          "Overkill for python experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for python experiments"
+        ],
+        "highlights": [
+          "The whole run gets packseal-batch-report.html (inline CSS only, no scripts or external links) and packseal-batch-report.csv (UTF-8 BOM, CRLF, formula-safe cells) beside the ZIPs.",
+          "PackSeal 0.2.0 (a desktop app for Windows / macOS / Linux, Python 3.10+, standard library only, no account, no upload) adds: A batch of up to 20 folders with a read-only pre-flight (preflight.py).",
+          "The blocking count it reports is the sample's ordinary secret findings (excluded from the ZIP anyway); blocked becomes a problem only when include_extra forces a key file in without force."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "ShareX for Bug",
+        "slug": "sharex-for-bug",
+        "description": "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps. Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+        "summary": "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps. Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+        "link": "https://dev.to/st_hint_36b05086b9a7519b0/sharex-for-bug-reports-3b65",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:30:16.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "opensource",
+          "testing",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "opensource"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps.",
+          "Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+          "Crop out anything that is not part of the bug.</p> <h2> Copy the error text </h2> <p>ShareX can read text from an image with OCR."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Building 500 Browser",
+        "slug": "building-500-browser",
+        "description": "Building many small tools is mostly an exercise in restraint: one job per page, shared interface patterns, local processing where it makes sense, honest status labels, and boring validation done well. When the catalogue reached 500 planned tools — 460 working today and 40 clearly marked as coming soon — consistency mattered more than cleverness.</p> <h2> Patterns that kept the work manageable </h2> <h3> 1.",
+        "summary": "Building many small tools is mostly an exercise in restraint: one job per page, shared interface patterns, local processing where it makes sense, honest status labels, and boring validation done well. When the catalogue reached 500 planned tools — 460 working today and 40 clearly marked as coming soon — consistency mattered more than cleverness.</p> <h2> Patterns that kept the work manageable </h2> <h3> 1.",
+        "link": "https://dev.to/freetoolzones/building-500-browser-tools-without-turning-each-one-into-a-separate-app-46jf",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:26:26.000Z",
+        "keywords": [
+          "webdev",
+          "javascript",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "webdev",
+          "javascript",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "javascript-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for javascript workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "The trade-off is discipline: browser code must stay small, avoid blocking the main thread on large inputs, and degrade gracefully when an API is unavailable.",
+          "Names, categories, keywords, and status fields look like paperwork at tool number ten; by tool number four hundred they are the difference between a searchable library and a pile of pages.",
+          "The trade-off is discipline: browser code must stay small, avoid blocking the main thread on large inputs, and degrade gracefully when an API is unavailable.</p> <h3> 3."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Reverse-Engineer an Image",
+        "slug": "reverse-engineer-an-image",
+        "description": "You find a reference image with exactly the mood you want — the lighting, the composition, the color palette — but turning that visual impression into words an image model understands is surprisingly hard. ToolFK Image to Prompts works in the opposite direction: upload an image and it generates a detailed prompt describing it, ready to copy into Midjourney, Stable Diffusion, or DALL·E and refine from there.",
+        "summary": "You find a reference image with exactly the mood you want — the lighting, the composition, the color palette — but turning that visual impression into words an image model understands is surprisingly hard. ToolFK Image to Prompts works in the opposite direction: upload an image and it generates a detailed prompt describing it, ready to copy into Midjourney, Stable Diffusion, or DALL·E and refine from there.",
+        "link": "https://dev.to/otyk_hey/reverse-engineer-an-image-into-an-ai-prompt-with-toolfk-image-to-prompts-jk4",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:15:05.000Z",
+        "keywords": [
+          "ai",
+          "productivity",
+          "tools",
+          "tutorial",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for ai",
+          "productivity-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "The page also includes general prompt-generator tabs, which are useful when you want to expand a short idea rather than describe an existing picture.",
+          "Copy the result into your image model, then adjust the parts that matter: subject, style, lighting, camera angle, and composition.",
+          "A description generated from a real image usually captures the layers that make the picture work: Subject and setting — what is in the frame and where."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-25T12:41:24.830Z",
+    "lastUpdated": "2026-12-25T12:41:24.830Z",
+    "visibleDate": "Dec 25, 2026",
+    "url": "pages/2026-12-25-124124830-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-25-124124830-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "PackSeal 0.2.0",
+      "ShareX for Bug"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include PackSeal 0.2.0, ShareX for Bug. Gitpod brings zer",
+    "tools": [
+      {
+        "name": "PackSeal 0.2.0",
+        "slug": "packseal-0-2-0",
+        "description": "Build presets — five built in (Standard release, Source release, Client handoff, Minimal ZIP, Design assets) plus up to 20 saved sets in settings.json, holding the four options and the output-name suffix. Repeated paths are dropped before checking (collect_sources keeps order and removes exact repeats); two different folders that would write the same ZIP name are reported as duplicate_output on the second one.",
+        "summary": "Build presets — five built in (Standard release, Source release, Client handoff, Minimal ZIP, Design assets) plus up to 20 saved sets in settings.json, holding the four options and the output-name suffix. Repeated paths are dropped before checking (collect_sources keeps order and removes exact repeats); two different folders that would write the same ZIP name are reported as duplicate_output on the second one.",
+        "link": "https://dev.to/linkguardtools/packseal-020-a-read-only-pre-flight-for-20-folders-a-batch-seal-5-20-build-presets-and-a-bom-2p1e",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:31:12.000Z",
+        "keywords": [
+          "python",
+          "productivity",
+          "privacy",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "python",
+          "productivity",
+          "privacy"
+        ],
+        "pros": [
+          "Great for python",
+          "productivity-ready automation",
+          "Great for python"
+        ],
+        "cons": [
+          "Overkill for python experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for python experiments"
+        ],
+        "highlights": [
+          "The whole run gets packseal-batch-report.html (inline CSS only, no scripts or external links) and packseal-batch-report.csv (UTF-8 BOM, CRLF, formula-safe cells) beside the ZIPs.",
+          "PackSeal 0.2.0 (a desktop app for Windows / macOS / Linux, Python 3.10+, standard library only, no account, no upload) adds: A batch of up to 20 folders with a read-only pre-flight (preflight.py).",
+          "The blocking count it reports is the sample's ordinary secret findings (excluded from the ZIP anyway); blocked becomes a problem only when include_extra forces a key file in without force."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "ShareX for Bug",
+        "slug": "sharex-for-bug",
+        "description": "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps. Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+        "summary": "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps. Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+        "link": "https://dev.to/st_hint_36b05086b9a7519b0/sharex-for-bug-reports-3b65",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:30:16.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "opensource",
+          "testing",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "opensource"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps.",
+          "Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+          "Crop out anything that is not part of the bug.</p> <h2> Copy the error text </h2> <p>ShareX can read text from an image with OCR."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-25T12:41:24.830Z",
+    "lastUpdated": "2026-12-25T12:41:24.830Z",
+    "visibleDate": "Dec 25, 2026",
+    "url": "pages/2026-12-25-124124830-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-25-124124830-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "PackSeal 0.2.0",
+      "ShareX for Bug",
+      "Building 500 Browser"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include PackSeal 0.2.0, ShareX for Bug, Building 500 Browser. New launches that ",
+    "tools": [
+      {
+        "name": "PackSeal 0.2.0",
+        "slug": "packseal-0-2-0",
+        "description": "Build presets — five built in (Standard release, Source release, Client handoff, Minimal ZIP, Design assets) plus up to 20 saved sets in settings.json, holding the four options and the output-name suffix. Repeated paths are dropped before checking (collect_sources keeps order and removes exact repeats); two different folders that would write the same ZIP name are reported as duplicate_output on the second one.",
+        "summary": "Build presets — five built in (Standard release, Source release, Client handoff, Minimal ZIP, Design assets) plus up to 20 saved sets in settings.json, holding the four options and the output-name suffix. Repeated paths are dropped before checking (collect_sources keeps order and removes exact repeats); two different folders that would write the same ZIP name are reported as duplicate_output on the second one.",
+        "link": "https://dev.to/linkguardtools/packseal-020-a-read-only-pre-flight-for-20-folders-a-batch-seal-5-20-build-presets-and-a-bom-2p1e",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:31:12.000Z",
+        "keywords": [
+          "python",
+          "productivity",
+          "privacy",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "python",
+          "productivity",
+          "privacy"
+        ],
+        "pros": [
+          "Great for python",
+          "productivity-ready automation",
+          "Great for python"
+        ],
+        "cons": [
+          "Overkill for python experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for python experiments"
+        ],
+        "highlights": [
+          "The whole run gets packseal-batch-report.html (inline CSS only, no scripts or external links) and packseal-batch-report.csv (UTF-8 BOM, CRLF, formula-safe cells) beside the ZIPs.",
+          "PackSeal 0.2.0 (a desktop app for Windows / macOS / Linux, Python 3.10+, standard library only, no account, no upload) adds: A batch of up to 20 folders with a read-only pre-flight (preflight.py).",
+          "The blocking count it reports is the sample's ordinary secret findings (excluded from the ZIP anyway); blocked becomes a problem only when include_extra forces a key file in without force."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "ShareX for Bug",
+        "slug": "sharex-for-bug",
+        "description": "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps. Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+        "summary": "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps. Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+        "link": "https://dev.to/st_hint_36b05086b9a7519b0/sharex-for-bug-reports-3b65",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:30:16.000Z",
+        "keywords": [
+          "productivity",
+          "tools",
+          "opensource",
+          "testing",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "tools",
+          "opensource"
+        ],
+        "pros": [
+          "Great for productivity",
+          "tools-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Screenshot: layout problems and error messages GIF: short steps that need no sound Video: longer steps, or when you want to explain by voice Use the built-in editor to add arrows and numbered steps.",
+          "Turn off automatic uploads before you capture customer data or passwords, and cover sensitive details with a solid box.",
+          "Crop out anything that is not part of the bug.</p> <h2> Copy the error text </h2> <p>ShareX can read text from an image with OCR."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Building 500 Browser",
+        "slug": "building-500-browser",
+        "description": "Building many small tools is mostly an exercise in restraint: one job per page, shared interface patterns, local processing where it makes sense, honest status labels, and boring validation done well. When the catalogue reached 500 planned tools — 460 working today and 40 clearly marked as coming soon — consistency mattered more than cleverness.</p> <h2> Patterns that kept the work manageable </h2> <h3> 1.",
+        "summary": "Building many small tools is mostly an exercise in restraint: one job per page, shared interface patterns, local processing where it makes sense, honest status labels, and boring validation done well. When the catalogue reached 500 planned tools — 460 working today and 40 clearly marked as coming soon — consistency mattered more than cleverness.</p> <h2> Patterns that kept the work manageable </h2> <h3> 1.",
+        "link": "https://dev.to/freetoolzones/building-500-browser-tools-without-turning-each-one-into-a-separate-app-46jf",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-25T12:26:26.000Z",
+        "keywords": [
+          "webdev",
+          "javascript",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "webdev",
+          "javascript",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "javascript-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for javascript workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "The trade-off is discipline: browser code must stay small, avoid blocking the main thread on large inputs, and degrade gracefully when an API is unavailable.",
+          "Names, categories, keywords, and status fields look like paperwork at tool number ten; by tool number four hundred they are the difference between a searchable library and a pile of pages.",
+          "The trade-off is discipline: browser code must stay small, avoid blocking the main thread on large inputs, and degrade gracefully when an API is unavailable.</p> <h3> 3."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-24T12:50:25.332Z",
     "lastUpdated": "2026-12-24T12:50:25.332Z",
     "visibleDate": "Dec 24, 2026",

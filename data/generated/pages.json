@@ -7,6 +7,671 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-26T11:58:47.978Z",
+    "lastUpdated": "2026-12-26T11:58:47.978Z",
+    "visibleDate": "Dec 26, 2026",
+    "url": "pages/2026-12-26-115847978-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-26-115847978-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I added a \"file box\" to my free tools site",
+      "London's facial recognition",
+      "I built 59 free browser-based dev tools in vanilla JS"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include I added a \"file box\" to my free tools site, London's facial recognition, I",
+    "tools": [
+      {
+        "name": "I added a \"file box\" to my free tools site",
+        "slug": "i-added-a-file-box-to-my-free-tools-site",
+        "description": "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor. There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+        "summary": "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor. There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+        "link": "https://dev.to/stevengongqwecode/i-added-a-file-box-to-my-free-tools-site-drop-files-in-tools-come-to-them-1nhn",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-26T11:42:14.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "showdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "There's now a red file box in the bottom-right corner: Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+          "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor.",
+          "There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "London's facial recognition",
+        "slug": "london-s-facial-recognition",
+        "description": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 20 # Comments: 2",
+        "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 20 # Comments: 2",
+        "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+        "source": "Hacker News",
+        "isoDate": "2026-12-26T11:10:31.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "I built 59 free browser-based dev tools in vanilla JS",
+        "slug": "i-built-59-free-browser-based-dev-tools-in-vanilla-js",
+        "description": "No Node.js backend No npm packages No webpack/vite/parcel No Google Analytics No cookies Everything runs on Web Crypto API, Canvas API, Web Audio API, and IndexedDB — all native to modern browsers. I've been quietly building Antigravity Tools — a collection of 59 free, browser-based developer utilities — and today I'm sharing everything I built and learned.",
+        "summary": "No Node.js backend No npm packages No webpack/vite/parcel No Google Analytics No cookies Everything runs on Web Crypto API, Canvas API, Web Audio API, and IndexedDB — all native to modern browsers. I've been quietly building Antigravity Tools — a collection of 59 free, browser-based developer utilities — and today I'm sharing everything I built and learned.",
+        "link": "https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bg3",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-26T10:29:54.000Z",
+        "keywords": [
+          "webdev",
+          "javascript",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "javascript",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "javascript-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for javascript workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "No Node.js backend No npm packages No webpack/vite/parcel No Google Analytics No cookies Everything runs on Web Crypto API, Canvas API, Web Audio API, and IndexedDB — all native to modern browsers.",
+          "I've been quietly building Antigravity Tools — a collection of 59 free, browser-based developer utilities — and today I'm sharing everything I built and learned.",
+          "</h2> <p>The main constraint I set for myself: <strong>zero dependencies, zero server, zero telemetry</strong>.</p> <p>When you paste your JWT token into jwt.io, it goes to their server."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Show HN",
+        "slug": "show-hn",
+        "description": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
+        "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
+        "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+        "source": "Hacker News",
+        "isoDate": "2026-12-26T10:26:18.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "solution"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [
+          "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?"
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "What a compress",
+        "slug": "what-a-compress",
+        "description": "Both files were mine, built this morning.</p> <p>The first was scan-like: one A4 page holding a single embedded JPEG of 1700 x 2200 pixels at 206 ppi, 389,254 bytes in total. The page size did not change (595.28 x 841.89 pt), but the picture inside did: it was resampled to 993 x 1286 pixels at 120 ppi, which took that image from 378 KB down to 103 KB.",
+        "summary": "Both files were mine, built this morning.</p> <p>The first was scan-like: one A4 page holding a single embedded JPEG of 1700 x 2200 pixels at 206 ppi, 389,254 bytes in total. The page size did not change (595.28 x 841.89 pt), but the picture inside did: it was resampled to 993 x 1286 pixels at 120 ppi, which took that image from 378 KB down to 103 KB.",
+        "link": "https://dev.to/pdfnox/what-a-compress-pdf-tool-actually-does-to-your-file-measured-on-one-text-page-and-one-scan-55p7",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-26T10:12:59.000Z",
+        "keywords": [
+          "productivity",
+          "webdev",
+          "pdf",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "productivity",
+          "webdev",
+          "pdf"
+        ],
+        "pros": [
+          "Great for productivity",
+          "webdev-ready automation",
+          "Great for productivity"
+        ],
+        "cons": [
+          "Overkill for productivity experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for productivity experiments"
+        ],
+        "highlights": [
+          "Both files were mine, built this morning.</p> <p>The first was scan-like: one A4 page holding a single embedded JPEG of 1700 x 2200 pixels at 206 ppi, 389,254 bytes in total.",
+          "The page size did not change (595.28 x 841.89 pt), but the picture inside did: it was resampled to 993 x 1286 pixels at 120 ppi, which took that image from 378 KB down to 103 KB.",
+          "The first was scan-like: one A4 page holding a single embedded JPEG of 1700 x 2200 pixels at 206 ppi, 389,254 bytes in total."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-26T11:58:47.978Z",
+    "lastUpdated": "2026-12-26T11:58:47.978Z",
+    "visibleDate": "Dec 26, 2026",
+    "url": "pages/2026-12-26-115847978-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-26-115847978-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I added a \"file box\" to my free tools site",
+      "London's facial recognition",
+      "I built 59 free browser-based dev tools in vanilla JS"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include I added a \"file box\" to my free tools site, London's facial recogn",
+    "tools": [
+      {
+        "name": "I added a \"file box\" to my free tools site",
+        "slug": "i-added-a-file-box-to-my-free-tools-site",
+        "description": "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor. There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+        "summary": "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor. There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+        "link": "https://dev.to/stevengongqwecode/i-added-a-file-box-to-my-free-tools-site-drop-files-in-tools-come-to-them-1nhn",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-26T11:42:14.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "showdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "There's now a red file box in the bottom-right corner: Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+          "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor.",
+          "There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "London's facial recognition",
+        "slug": "london-s-facial-recognition",
+        "description": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 20 # Comments: 2",
+        "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 20 # Comments: 2",
+        "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+        "source": "Hacker News",
+        "isoDate": "2026-12-26T11:10:31.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "I built 59 free browser-based dev tools in vanilla JS",
+        "slug": "i-built-59-free-browser-based-dev-tools-in-vanilla-js",
+        "description": "No Node.js backend No npm packages No webpack/vite/parcel No Google Analytics No cookies Everything runs on Web Crypto API, Canvas API, Web Audio API, and IndexedDB — all native to modern browsers. I've been quietly building Antigravity Tools — a collection of 59 free, browser-based developer utilities — and today I'm sharing everything I built and learned.",
+        "summary": "No Node.js backend No npm packages No webpack/vite/parcel No Google Analytics No cookies Everything runs on Web Crypto API, Canvas API, Web Audio API, and IndexedDB — all native to modern browsers. I've been quietly building Antigravity Tools — a collection of 59 free, browser-based developer utilities — and today I'm sharing everything I built and learned.",
+        "link": "https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bg3",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-26T10:29:54.000Z",
+        "keywords": [
+          "webdev",
+          "javascript",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "javascript",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "javascript-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for javascript workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "No Node.js backend No npm packages No webpack/vite/parcel No Google Analytics No cookies Everything runs on Web Crypto API, Canvas API, Web Audio API, and IndexedDB — all native to modern browsers.",
+          "I've been quietly building Antigravity Tools — a collection of 59 free, browser-based developer utilities — and today I'm sharing everything I built and learned.",
+          "</h2> <p>The main constraint I set for myself: <strong>zero dependencies, zero server, zero telemetry</strong>.</p> <p>When you paste your JWT token into jwt.io, it goes to their server."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Show HN",
+        "slug": "show-hn",
+        "description": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
+        "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?",
+        "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+        "source": "Hacker News",
+        "isoDate": "2026-12-26T10:26:18.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "solution"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [
+          "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution?"
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-26T11:58:47.978Z",
+    "lastUpdated": "2026-12-26T11:58:47.978Z",
+    "visibleDate": "Dec 26, 2026",
+    "url": "pages/2026-12-26-115847978-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-26-115847978-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I added a \"file box\" to my free tools site",
+      "London's facial recognition"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include I added a \"file box\" to my free tools site, Londo",
+    "tools": [
+      {
+        "name": "I added a \"file box\" to my free tools site",
+        "slug": "i-added-a-file-box-to-my-free-tools-site",
+        "description": "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor. There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+        "summary": "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor. There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+        "link": "https://dev.to/stevengongqwecode/i-added-a-file-box-to-my-free-tools-site-drop-files-in-tools-come-to-them-1nhn",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-26T11:42:14.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "showdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "There's now a red file box in the bottom-right corner: Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+          "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor.",
+          "There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "London's facial recognition",
+        "slug": "london-s-facial-recognition",
+        "description": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 20 # Comments: 2",
+        "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 20 # Comments: 2",
+        "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+        "source": "Hacker News",
+        "isoDate": "2026-12-26T11:10:31.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-26T11:58:47.978Z",
+    "lastUpdated": "2026-12-26T11:58:47.978Z",
+    "visibleDate": "Dec 26, 2026",
+    "url": "pages/2026-12-26-115847978-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-26-115847978-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "I added a \"file box\" to my free tools site",
+      "London's facial recognition",
+      "I built 59 free browser-based dev tools in vanilla JS"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include I added a \"file box\" to my free tools site, London's facial recognition,",
+    "tools": [
+      {
+        "name": "I added a \"file box\" to my free tools site",
+        "slug": "i-added-a-file-box-to-my-free-tools-site",
+        "description": "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor. There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+        "summary": "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor. There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+        "link": "https://dev.to/stevengongqwecode/i-added-a-file-box-to-my-free-tools-site-drop-files-in-tools-come-to-them-1nhn",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-26T11:42:14.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "showdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "There's now a red file box in the bottom-right corner: Drop your files into the box first — photo, spreadsheet, notes, multiple files at once.",
+          "Refresh-safe, never uploaded.</li> </ol> <p>Tested today: 3 files of different types in the box at once, still there after refresh, photo auto-loaded into the compressor.",
+          "There's now a red file box in the bottom-right corner:</p> <ol> <li>Drop your files into the box first — photo, spreadsheet, notes, multiple files at once."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "London's facial recognition",
+        "slug": "london-s-facial-recognition",
+        "description": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 20 # Comments: 2",
+        "summary": "Article URL: https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr Comments URL: https://news.ycombinator.com/item?id=51059804 Points: 20 # Comments: 2",
+        "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+        "source": "Hacker News",
+        "isoDate": "2026-12-26T11:10:31.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "I built 59 free browser-based dev tools in vanilla JS",
+        "slug": "i-built-59-free-browser-based-dev-tools-in-vanilla-js",
+        "description": "No Node.js backend No npm packages No webpack/vite/parcel No Google Analytics No cookies Everything runs on Web Crypto API, Canvas API, Web Audio API, and IndexedDB — all native to modern browsers. I've been quietly building Antigravity Tools — a collection of 59 free, browser-based developer utilities — and today I'm sharing everything I built and learned.",
+        "summary": "No Node.js backend No npm packages No webpack/vite/parcel No Google Analytics No cookies Everything runs on Web Crypto API, Canvas API, Web Audio API, and IndexedDB — all native to modern browsers. I've been quietly building Antigravity Tools — a collection of 59 free, browser-based developer utilities — and today I'm sharing everything I built and learned.",
+        "link": "https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bg3",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-26T10:29:54.000Z",
+        "keywords": [
+          "webdev",
+          "javascript",
+          "tools",
+          "programming",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "webdev",
+          "javascript",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "javascript-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for javascript workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "No Node.js backend No npm packages No webpack/vite/parcel No Google Analytics No cookies Everything runs on Web Crypto API, Canvas API, Web Audio API, and IndexedDB — all native to modern browsers.",
+          "I've been quietly building Antigravity Tools — a collection of 59 free, browser-based developer utilities — and today I'm sharing everything I built and learned.",
+          "</h2> <p>The main constraint I set for myself: <strong>zero dependencies, zero server, zero telemetry</strong>.</p> <p>When you paste your JWT token into jwt.io, it goes to their server."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-25T12:41:24.830Z",
     "lastUpdated": "2026-12-25T12:41:24.830Z",
     "visibleDate": "Dec 25, 2026",

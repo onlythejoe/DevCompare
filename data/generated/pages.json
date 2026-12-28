@@ -7,6 +7,682 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-28T14:53:33.230Z",
+    "lastUpdated": "2026-12-28T14:53:33.230Z",
+    "visibleDate": "Dec 28, 2026",
+    "url": "pages/2026-12-28-145333230-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-28-145333230-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Check",
+      "How to Play",
+      "Printing Korean Formtec"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include How to Check, How to Play, Printing Korean Formtec. Productivity stacks th",
+    "tools": [
+      {
+        "name": "How to Check",
+        "slug": "how-to-check",
+        "description": "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader. This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+        "summary": "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader. This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+        "link": "https://dev.to/antiq_labs/how-to-check-if-the-music-in-a-video-is-ai-generated-free-no-sign-up-nothing-uploaded-jlm",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:53:10.000Z",
+        "keywords": [
+          "ai",
+          "music",
+          "privacy",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "music",
+          "privacy"
+        ],
+        "pros": [
+          "Great for ai",
+          "music-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for music workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader.",
+          "This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+          "For YouTube, Vimeo, SoundCloud or Bandcamp, use desktop Chrome or Edge: play the music (after any ads), return to Detect, and share that tab with audio on."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Play",
+        "slug": "how-to-play",
+        "description": "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game. </h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+        "summary": "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game. </h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+        "link": "https://dev.to/deftoexplore/how-to-play-counter-strike-2-on-a-macbook-and-why-i-built-aurum-37na",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:52:54.000Z",
+        "keywords": [
+          "showdev",
+          "gamedev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "showdev",
+          "gamedev",
+          "tools"
+        ],
+        "pros": [
+          "Great for showdev",
+          "gamedev-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for gamedev workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+          "</h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+          "Mine was this: I wanted to play Counter-Strike 2 on my Apple Silicon MacBook, and I could not find a simple way to do it that suited me."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Printing Korean Formtec",
+        "slug": "printing-korean-formtec",
+        "description": "I built labelji.online, a free 100% browser-local Korean A4 label PDF generator that runs on macOS and Windows with zero installation, zero login, and zero file uploads. <p>Printing Korean A4 adhesive address labels (Formtec 3107, 3108, 3109, 3114) on macOS is painful because Formtec Design Pro 9 is Windows-only.",
+        "summary": "I built labelji.online, a free 100% browser-local Korean A4 label PDF generator that runs on macOS and Windows with zero installation, zero login, and zero file uploads. <p>Printing Korean A4 adhesive address labels (Formtec 3107, 3108, 3109, 3114) on macOS is painful because Formtec Design Pro 9 is Windows-only.",
+        "link": "https://dev.to/chenxistudio/printing-korean-formtec-a4-labels-on-macos-locally-exact-mm-specs-euc-kr-fix-1686",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:09:05.000Z",
+        "keywords": [
+          "javascript",
+          "productivity",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "javascript",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for javascript",
+          "productivity-ready automation",
+          "Great for javascript"
+        ],
+        "cons": [
+          "Overkill for javascript experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for javascript experiments"
+        ],
+        "highlights": [
+          "I built labelji.online, a free 100% browser-local Korean A4 label PDF generator that runs on macOS and Windows with zero installation, zero login, and zero file uploads.",
+          "Printing Korean A4 adhesive address labels (Formtec 3107, 3108, 3109, 3114) on macOS is painful because Formtec Design Pro 9 is Windows-only.",
+          "Multi-page 200 DPI A4 PDF export (/MediaBox [0 0 595.28 841.89]), half-used sheet start-cell selection, and ±5 mm printer calibration."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "DropReels vs OrionEdits vs TryChop",
+        "slug": "dropreels-vs-orionedits-vs-trychop",
+        "description": "Its homepage says you add it to Claude or ChatGPT once, give it a raw short clip, and get a finished Reel, Short, or TikTok with motion graphics, sound effects, and typography, made on your computer. DropReels is the paid local option for Mac and Windows, built for Claude, Codex, GrokBot, Antigravity, Gemini, and more, with reusable creator templates and a one-time Founder Price (limited time).",
+        "summary": "Its homepage says you add it to Claude or ChatGPT once, give it a raw short clip, and get a finished Reel, Short, or TikTok with motion graphics, sound effects, and typography, made on your computer. DropReels is the paid local option for Mac and Windows, built for Claude, Codex, GrokBot, Antigravity, Gemini, and more, with reusable creator templates and a one-time Founder Price (limited time).",
+        "link": "https://dev.to/dropreels/dropreels-vs-orionedits-vs-trychop-comparing-ai-agentic-video-editors-4003",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:05:52.000Z",
+        "keywords": [
+          "ai",
+          "video",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "video",
+          "productivity"
+        ],
+        "pros": [
+          "Great for ai",
+          "video-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for video workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Its homepage says you add it to Claude or ChatGPT once, give it a raw short clip, and get a finished Reel, Short, or TikTok with motion graphics, sound effects, and typography, made on your computer.",
+          "DropReels is the paid local option for Mac and Windows, built for Claude, Codex, GrokBot, Antigravity, Gemini, and more, with reusable creator templates and a one-time Founder Price (limited time).",
+          "You make videos with your Claude or Codex subscription, and you can save edits as reusable styles.</p> <p>The GitHub README says the packaged app is an Apple silicon build for macOS 14 or later."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "OpenSSH 10.7 Released",
+        "slug": "openssh-10-7-released",
+        "description": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 117 # Comments: 15",
+        "summary": "Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 117 # Comments: 15",
+        "link": "https://www.openssh.org/releasenotes.html",
+        "source": "Hacker News",
+        "isoDate": "2026-12-28T13:41:43.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-28T14:53:33.230Z",
+    "lastUpdated": "2026-12-28T14:53:33.230Z",
+    "visibleDate": "Dec 28, 2026",
+    "url": "pages/2026-12-28-145333230-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-28-145333230-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Check",
+      "How to Play",
+      "Printing Korean Formtec"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include How to Check, How to Play, Printing Korean Formtec. Reliable remot",
+    "tools": [
+      {
+        "name": "How to Check",
+        "slug": "how-to-check",
+        "description": "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader. This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+        "summary": "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader. This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+        "link": "https://dev.to/antiq_labs/how-to-check-if-the-music-in-a-video-is-ai-generated-free-no-sign-up-nothing-uploaded-jlm",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:53:10.000Z",
+        "keywords": [
+          "ai",
+          "music",
+          "privacy",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "music",
+          "privacy"
+        ],
+        "pros": [
+          "Great for ai",
+          "music-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for music workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader.",
+          "This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+          "For YouTube, Vimeo, SoundCloud or Bandcamp, use desktop Chrome or Edge: play the music (after any ads), return to Detect, and share that tab with audio on."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Play",
+        "slug": "how-to-play",
+        "description": "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game. </h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+        "summary": "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game. </h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+        "link": "https://dev.to/deftoexplore/how-to-play-counter-strike-2-on-a-macbook-and-why-i-built-aurum-37na",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:52:54.000Z",
+        "keywords": [
+          "showdev",
+          "gamedev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "showdev",
+          "gamedev",
+          "tools"
+        ],
+        "pros": [
+          "Great for showdev",
+          "gamedev-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for gamedev workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+          "</h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+          "Mine was this: I wanted to play Counter-Strike 2 on my Apple Silicon MacBook, and I could not find a simple way to do it that suited me."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Printing Korean Formtec",
+        "slug": "printing-korean-formtec",
+        "description": "I built labelji.online, a free 100% browser-local Korean A4 label PDF generator that runs on macOS and Windows with zero installation, zero login, and zero file uploads. <p>Printing Korean A4 adhesive address labels (Formtec 3107, 3108, 3109, 3114) on macOS is painful because Formtec Design Pro 9 is Windows-only.",
+        "summary": "I built labelji.online, a free 100% browser-local Korean A4 label PDF generator that runs on macOS and Windows with zero installation, zero login, and zero file uploads. <p>Printing Korean A4 adhesive address labels (Formtec 3107, 3108, 3109, 3114) on macOS is painful because Formtec Design Pro 9 is Windows-only.",
+        "link": "https://dev.to/chenxistudio/printing-korean-formtec-a4-labels-on-macos-locally-exact-mm-specs-euc-kr-fix-1686",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:09:05.000Z",
+        "keywords": [
+          "javascript",
+          "productivity",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "javascript",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for javascript",
+          "productivity-ready automation",
+          "Great for javascript"
+        ],
+        "cons": [
+          "Overkill for javascript experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for javascript experiments"
+        ],
+        "highlights": [
+          "I built labelji.online, a free 100% browser-local Korean A4 label PDF generator that runs on macOS and Windows with zero installation, zero login, and zero file uploads.",
+          "Printing Korean A4 adhesive address labels (Formtec 3107, 3108, 3109, 3114) on macOS is painful because Formtec Design Pro 9 is Windows-only.",
+          "Multi-page 200 DPI A4 PDF export (/MediaBox [0 0 595.28 841.89]), half-used sheet start-cell selection, and ±5 mm printer calibration."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "DropReels vs OrionEdits vs TryChop",
+        "slug": "dropreels-vs-orionedits-vs-trychop",
+        "description": "Its homepage says you add it to Claude or ChatGPT once, give it a raw short clip, and get a finished Reel, Short, or TikTok with motion graphics, sound effects, and typography, made on your computer. DropReels is the paid local option for Mac and Windows, built for Claude, Codex, GrokBot, Antigravity, Gemini, and more, with reusable creator templates and a one-time Founder Price (limited time).",
+        "summary": "Its homepage says you add it to Claude or ChatGPT once, give it a raw short clip, and get a finished Reel, Short, or TikTok with motion graphics, sound effects, and typography, made on your computer. DropReels is the paid local option for Mac and Windows, built for Claude, Codex, GrokBot, Antigravity, Gemini, and more, with reusable creator templates and a one-time Founder Price (limited time).",
+        "link": "https://dev.to/dropreels/dropreels-vs-orionedits-vs-trychop-comparing-ai-agentic-video-editors-4003",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:05:52.000Z",
+        "keywords": [
+          "ai",
+          "video",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "video",
+          "productivity"
+        ],
+        "pros": [
+          "Great for ai",
+          "video-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for video workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Its homepage says you add it to Claude or ChatGPT once, give it a raw short clip, and get a finished Reel, Short, or TikTok with motion graphics, sound effects, and typography, made on your computer.",
+          "DropReels is the paid local option for Mac and Windows, built for Claude, Codex, GrokBot, Antigravity, Gemini, and more, with reusable creator templates and a one-time Founder Price (limited time).",
+          "You make videos with your Claude or Codex subscription, and you can save edits as reusable styles.</p> <p>The GitHub README says the packaged app is an Apple silicon build for macOS 14 or later."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-28T14:53:33.230Z",
+    "lastUpdated": "2026-12-28T14:53:33.230Z",
+    "visibleDate": "Dec 28, 2026",
+    "url": "pages/2026-12-28-145333230-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-28-145333230-gitpod-vscode-comparison.md",
+    "categories": [],
+    "toolHighlights": [
+      "How to Check",
+      "How to Play"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include How to Check, How to Play. Gitpod brings zero-con",
+    "tools": [
+      {
+        "name": "How to Check",
+        "slug": "how-to-check",
+        "description": "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader. This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+        "summary": "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader. This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+        "link": "https://dev.to/antiq_labs/how-to-check-if-the-music-in-a-video-is-ai-generated-free-no-sign-up-nothing-uploaded-jlm",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:53:10.000Z",
+        "keywords": [
+          "ai",
+          "music",
+          "privacy",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "music",
+          "privacy"
+        ],
+        "pros": [
+          "Great for ai",
+          "music-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for music workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader.",
+          "This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+          "For YouTube, Vimeo, SoundCloud or Bandcamp, use desktop Chrome or Edge: play the music (after any ads), return to Detect, and share that tab with audio on."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Play",
+        "slug": "how-to-play",
+        "description": "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game. </h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+        "summary": "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game. </h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+        "link": "https://dev.to/deftoexplore/how-to-play-counter-strike-2-on-a-macbook-and-why-i-built-aurum-37na",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:52:54.000Z",
+        "keywords": [
+          "showdev",
+          "gamedev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "showdev",
+          "gamedev",
+          "tools"
+        ],
+        "pros": [
+          "Great for showdev",
+          "gamedev-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for gamedev workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+          "</h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+          "Mine was this: I wanted to play Counter-Strike 2 on my Apple Silicon MacBook, and I could not find a simple way to do it that suited me."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-28T14:53:33.230Z",
+    "lastUpdated": "2026-12-28T14:53:33.230Z",
+    "visibleDate": "Dec 28, 2026",
+    "url": "pages/2026-12-28-145333230-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-28-145333230-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "How to Check",
+      "How to Play",
+      "Printing Korean Formtec"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include How to Check, How to Play, Printing Korean Formtec. New launches that ar",
+    "tools": [
+      {
+        "name": "How to Check",
+        "slug": "how-to-check",
+        "description": "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader. This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+        "summary": "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader. This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+        "link": "https://dev.to/antiq_labs/how-to-check-if-the-music-in-a-video-is-ai-generated-free-no-sign-up-nothing-uploaded-jlm",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:53:10.000Z",
+        "keywords": [
+          "ai",
+          "music",
+          "privacy",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "music",
+          "privacy"
+        ],
+        "pros": [
+          "Great for ai",
+          "music-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for music workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "Treat the result the way a good editor treats any signal: A strong AI estimate is a reason to ask questions — request stems or session files, check the credits, contact the uploader.",
+          "This guide walks through a practical way to detect AI music in video using Detect by Antiq Labs, a free AI music detector that works without an account and analyzes media on your own device.",
+          "For YouTube, Vimeo, SoundCloud or Bandcamp, use desktop Chrome or Edge: play the music (after any ads), return to Detect, and share that tab with audio on."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Play",
+        "slug": "how-to-play",
+        "description": "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game. </h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+        "summary": "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game. </h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+        "link": "https://dev.to/deftoexplore/how-to-play-counter-strike-2-on-a-macbook-and-why-i-built-aurum-37na",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:52:54.000Z",
+        "keywords": [
+          "showdev",
+          "gamedev",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "showdev",
+          "gamedev",
+          "tools"
+        ],
+        "pros": [
+          "Great for showdev",
+          "gamedev-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for gamedev workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+          "</h2> <p>Because the gap was real, at least for me: a capable MacBook on the desk, a Steam library I already owned, and no straightforward path between the two for this one game.",
+          "Mine was this: I wanted to play Counter-Strike 2 on my Apple Silicon MacBook, and I could not find a simple way to do it that suited me."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Printing Korean Formtec",
+        "slug": "printing-korean-formtec",
+        "description": "I built labelji.online, a free 100% browser-local Korean A4 label PDF generator that runs on macOS and Windows with zero installation, zero login, and zero file uploads. <p>Printing Korean A4 adhesive address labels (Formtec 3107, 3108, 3109, 3114) on macOS is painful because Formtec Design Pro 9 is Windows-only.",
+        "summary": "I built labelji.online, a free 100% browser-local Korean A4 label PDF generator that runs on macOS and Windows with zero installation, zero login, and zero file uploads. <p>Printing Korean A4 adhesive address labels (Formtec 3107, 3108, 3109, 3114) on macOS is painful because Formtec Design Pro 9 is Windows-only.",
+        "link": "https://dev.to/chenxistudio/printing-korean-formtec-a4-labels-on-macos-locally-exact-mm-specs-euc-kr-fix-1686",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-28T14:09:05.000Z",
+        "keywords": [
+          "javascript",
+          "productivity",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "javascript",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for javascript",
+          "productivity-ready automation",
+          "Great for javascript"
+        ],
+        "cons": [
+          "Overkill for javascript experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for javascript experiments"
+        ],
+        "highlights": [
+          "I built labelji.online, a free 100% browser-local Korean A4 label PDF generator that runs on macOS and Windows with zero installation, zero login, and zero file uploads.",
+          "Printing Korean A4 adhesive address labels (Formtec 3107, 3108, 3109, 3114) on macOS is painful because Formtec Design Pro 9 is Windows-only.",
+          "Multi-page 200 DPI A4 PDF export (/MediaBox [0 0 595.28 841.89]), half-used sheet start-cell selection, and ±5 mm printer calibration."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-27T12:10:07.831Z",
     "lastUpdated": "2026-12-27T12:10:07.831Z",
     "visibleDate": "Dec 27, 2026",

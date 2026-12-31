@@ -7,6 +7,691 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2026-12-31T13:31:05.398Z",
+    "lastUpdated": "2026-12-31T13:31:05.398Z",
+    "visibleDate": "Dec 31, 2026",
+    "url": "pages/2026-12-31-133105398-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2026-12-31-133105398-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      },
+      {
+        "slug": "design-prototyping",
+        "name": "Design & Prototyping"
+      }
+    ],
+    "toolHighlights": [
+      "Notion Free Plan Limits in 2027",
+      "Zapier vs Make",
+      "Free PDF and"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Notion Free Plan Limits in 2027, Zapier vs Make, Free PDF and. Productivit",
+    "tools": [
+      {
+        "name": "Notion Free Plan Limits in 2027",
+        "slug": "notion-free-plan-limits-in-2027",
+        "description": "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource. Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+        "summary": "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource. Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+        "link": "https://dev.to/toolfixnotes/notion-free-plan-limits-in-2027-blocks-guests-storage-2ndd",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:27:06.000Z",
+        "keywords": [
+          "notion",
+          "productivity",
+          "tools",
+          "comparison",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "notion",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for notion",
+          "productivity-ready automation",
+          "Great for notion"
+        ],
+        "cons": [
+          "Overkill for notion experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for notion experiments"
+        ],
+        "highlights": [
+          "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource.",
+          "Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+          "A three-day grace period, then you can view, edit, move and export existing content but cannot add blocks; API writes that create blocks fail with HTTP 403 restricted_resource."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": "https://notion.so/?ref=XXXX"
+      },
+      {
+        "name": "Zapier vs Make",
+        "slug": "zapier-vs-make",
+        "description": "n8n: self-hosting adds a server bill plus backups, security patches and upgrades; Community lacks SSO, environments and projects (Business tier); Cloud AI beyond the plan's Assistant credits is not free. Yes: AI by Zapier can use more than one task per step, Make's AI-provider features may use more than one credit, and n8n Cloud AI is capped by the plan's Assistant credits while self-hosted AI uses your own API keys.",
+        "summary": "n8n: self-hosting adds a server bill plus backups, security patches and upgrades; Community lacks SSO, environments and projects (Business tier); Cloud AI beyond the plan's Assistant credits is not free. Yes: AI by Zapier can use more than one task per step, Make's AI-provider features may use more than one credit, and n8n Cloud AI is capped by the plan's Assistant credits while self-hosted AI uses your own API keys.",
+        "link": "https://dev.to/toolfixnotes/zapier-vs-make-vs-n8n-on-a-solo-budget-2027-pricing-task-math-47k0",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:22:13.000Z",
+        "keywords": [
+          "automation",
+          "productivity",
+          "comparison",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "automation",
+          "productivity",
+          "comparison"
+        ],
+        "pros": [
+          "Great for automation",
+          "productivity-ready automation",
+          "Great for automation"
+        ],
+        "cons": [
+          "Overkill for automation experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for automation experiments"
+        ],
+        "highlights": [
+          "This guide puts them on one scoreboard for a solo budget: December 2026 free-plan limits, paid-tier prices, and worked monthly costs for three common freelance automations.",
+          "Make: 2 active scenarios and a 15-minute minimum interval on Free; a polling trigger burns credits on every check, even when it finds nothing; prices vary by region.",
+          "The canvas has a slightly steeper learning curve.</li> <li> <strong>Pick n8n self-hosted if</strong> you can run a small server and want no per-step meter, code nodes and AI agents."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Free PDF and",
+        "slug": "free-pdf-and",
+        "description": "The same toolbox includes image compression, case conversion, word counting and quick unit conversions, all running in the browser.</p> <p>Small, focused utilities like these keep everyday document work fast.</p> No sign-up needed.</p> <p>When I need to combine documents, I use a <a href=\"https://theconvertertool.com/\" rel=\"noopener noreferrer\">Merge PDF tool</a> instead of installing desktop software.",
+        "summary": "The same toolbox includes image compression, case conversion, word counting and quick unit conversions, all running in the browser.</p> <p>Small, focused utilities like these keep everyday document work fast.</p> No sign-up needed.</p> <p>When I need to combine documents, I use a <a href=\"https://theconvertertool.com/\" rel=\"noopener noreferrer\">Merge PDF tool</a> instead of installing desktop software.",
+        "link": "https://dev.to/theconvertertool/free-pdf-and-image-tools-that-run-in-your-browser-3c46",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:19:01.000Z",
+        "keywords": [
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity",
+          "irtaza"
+        ],
+        "useCases": [
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "pros": [
+          "Great for tools",
+          "dev-ready automation",
+          "Great for tools"
+        ],
+        "cons": [
+          "Overkill for tools experiments",
+          "Needs extra setup for dev workflows",
+          "Overkill for tools experiments"
+        ],
+        "highlights": [
+          "No sign-up needed.</p> <p>When I need to combine documents, I use a <a href=\"https://theconvertertool.com/\" rel=\"noopener noreferrer\">Merge PDF tool</a> instead of installing desktop software.",
+          "The same toolbox includes image compression, case conversion, word counting and quick unit conversions, all running in the browser.",
+          "I built a collection of free browser-based tools for PDFs, images, text and everyday calculations."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Can you train",
+        "slug": "can-you-train",
+        "description": "A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it. A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it.",
+        "summary": "A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it. A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it.",
+        "link": "https://dev.to/guang_diyuzhi_74b0fec2c09/can-you-train-grok-with-claude-spacexs-anthropic-ai-use-and-api-2oim",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:00:39.000Z",
+        "keywords": [
+          "programming",
+          "webdev",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "programming",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "webdev-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it.",
+          "A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it.",
+          "If a company with its own model family still routes some data generation through a third-party API, then the \"just scrape and filter\" playbook is not sufficient even at large scale."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "I Built 159",
+        "slug": "i-built-159",
+        "description": "Latest update available.",
+        "summary": "Latest update available.",
+        "link": "https://dev.to/ameer_khan/i-built-159-free-online-tools-for-teachers-and-students-3304",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T12:34:19.000Z",
+        "keywords": [
+          "buildinpublic",
+          "productivity",
+          "sideprojects",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "buildinpublic",
+          "productivity",
+          "sideprojects"
+        ],
+        "pros": [
+          "Great for buildinpublic",
+          "productivity-ready automation",
+          "Great for buildinpublic"
+        ],
+        "cons": [
+          "Overkill for buildinpublic experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for buildinpublic experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2026-12-31T13:31:05.398Z",
+    "lastUpdated": "2026-12-31T13:31:05.398Z",
+    "visibleDate": "Dec 31, 2026",
+    "url": "pages/2026-12-31-133105398-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2026-12-31-133105398-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Notion Free Plan Limits in 2027",
+      "Zapier vs Make",
+      "Free PDF and"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Notion Free Plan Limits in 2027, Zapier vs Make, Free PDF and. Rel",
+    "tools": [
+      {
+        "name": "Notion Free Plan Limits in 2027",
+        "slug": "notion-free-plan-limits-in-2027",
+        "description": "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource. Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+        "summary": "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource. Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+        "link": "https://dev.to/toolfixnotes/notion-free-plan-limits-in-2027-blocks-guests-storage-2ndd",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:27:06.000Z",
+        "keywords": [
+          "notion",
+          "productivity",
+          "tools",
+          "comparison",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "notion",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for notion",
+          "productivity-ready automation",
+          "Great for notion"
+        ],
+        "cons": [
+          "Overkill for notion experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for notion experiments"
+        ],
+        "highlights": [
+          "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource.",
+          "Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+          "A three-day grace period, then you can view, edit, move and export existing content but cannot add blocks; API writes that create blocks fail with HTTP 403 restricted_resource."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": "https://notion.so/?ref=XXXX"
+      },
+      {
+        "name": "Zapier vs Make",
+        "slug": "zapier-vs-make",
+        "description": "n8n: self-hosting adds a server bill plus backups, security patches and upgrades; Community lacks SSO, environments and projects (Business tier); Cloud AI beyond the plan's Assistant credits is not free. Yes: AI by Zapier can use more than one task per step, Make's AI-provider features may use more than one credit, and n8n Cloud AI is capped by the plan's Assistant credits while self-hosted AI uses your own API keys.",
+        "summary": "n8n: self-hosting adds a server bill plus backups, security patches and upgrades; Community lacks SSO, environments and projects (Business tier); Cloud AI beyond the plan's Assistant credits is not free. Yes: AI by Zapier can use more than one task per step, Make's AI-provider features may use more than one credit, and n8n Cloud AI is capped by the plan's Assistant credits while self-hosted AI uses your own API keys.",
+        "link": "https://dev.to/toolfixnotes/zapier-vs-make-vs-n8n-on-a-solo-budget-2027-pricing-task-math-47k0",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:22:13.000Z",
+        "keywords": [
+          "automation",
+          "productivity",
+          "comparison",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "automation",
+          "productivity",
+          "comparison"
+        ],
+        "pros": [
+          "Great for automation",
+          "productivity-ready automation",
+          "Great for automation"
+        ],
+        "cons": [
+          "Overkill for automation experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for automation experiments"
+        ],
+        "highlights": [
+          "This guide puts them on one scoreboard for a solo budget: December 2026 free-plan limits, paid-tier prices, and worked monthly costs for three common freelance automations.",
+          "Make: 2 active scenarios and a 15-minute minimum interval on Free; a polling trigger burns credits on every check, even when it finds nothing; prices vary by region.",
+          "The canvas has a slightly steeper learning curve.</li> <li> <strong>Pick n8n self-hosted if</strong> you can run a small server and want no per-step meter, code nodes and AI agents."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Free PDF and",
+        "slug": "free-pdf-and",
+        "description": "The same toolbox includes image compression, case conversion, word counting and quick unit conversions, all running in the browser.</p> <p>Small, focused utilities like these keep everyday document work fast.</p> No sign-up needed.</p> <p>When I need to combine documents, I use a <a href=\"https://theconvertertool.com/\" rel=\"noopener noreferrer\">Merge PDF tool</a> instead of installing desktop software.",
+        "summary": "The same toolbox includes image compression, case conversion, word counting and quick unit conversions, all running in the browser.</p> <p>Small, focused utilities like these keep everyday document work fast.</p> No sign-up needed.</p> <p>When I need to combine documents, I use a <a href=\"https://theconvertertool.com/\" rel=\"noopener noreferrer\">Merge PDF tool</a> instead of installing desktop software.",
+        "link": "https://dev.to/theconvertertool/free-pdf-and-image-tools-that-run-in-your-browser-3c46",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:19:01.000Z",
+        "keywords": [
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity",
+          "irtaza"
+        ],
+        "useCases": [
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "pros": [
+          "Great for tools",
+          "dev-ready automation",
+          "Great for tools"
+        ],
+        "cons": [
+          "Overkill for tools experiments",
+          "Needs extra setup for dev workflows",
+          "Overkill for tools experiments"
+        ],
+        "highlights": [
+          "No sign-up needed.</p> <p>When I need to combine documents, I use a <a href=\"https://theconvertertool.com/\" rel=\"noopener noreferrer\">Merge PDF tool</a> instead of installing desktop software.",
+          "The same toolbox includes image compression, case conversion, word counting and quick unit conversions, all running in the browser.",
+          "I built a collection of free browser-based tools for PDFs, images, text and everyday calculations."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Can you train",
+        "slug": "can-you-train",
+        "description": "A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it. A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it.",
+        "summary": "A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it. A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it.",
+        "link": "https://dev.to/guang_diyuzhi_74b0fec2c09/can-you-train-grok-with-claude-spacexs-anthropic-ai-use-and-api-2oim",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:00:39.000Z",
+        "keywords": [
+          "programming",
+          "webdev",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "programming",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "webdev-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it.",
+          "A Hacker News post claiming SpaceX used Anthropic models in work tied to training Grok is a useful reminder that frontier labs increasingly buy their way to training data instead of scraping it.",
+          "If a company with its own model family still routes some data generation through a third-party API, then the \"just scrape and filter\" playbook is not sufficient even at large scale."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2026-12-31T13:31:05.398Z",
+    "lastUpdated": "2026-12-31T13:31:05.398Z",
+    "visibleDate": "Dec 31, 2026",
+    "url": "pages/2026-12-31-133105398-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2026-12-31-133105398-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Notion Free Plan Limits in 2027",
+      "Zapier vs Make"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Notion Free Plan Limits in 2027, Zapier vs Make. ",
+    "tools": [
+      {
+        "name": "Notion Free Plan Limits in 2027",
+        "slug": "notion-free-plan-limits-in-2027",
+        "description": "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource. Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+        "summary": "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource. Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+        "link": "https://dev.to/toolfixnotes/notion-free-plan-limits-in-2027-blocks-guests-storage-2ndd",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:27:06.000Z",
+        "keywords": [
+          "notion",
+          "productivity",
+          "tools",
+          "comparison",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "notion",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for notion",
+          "productivity-ready automation",
+          "Great for notion"
+        ],
+        "cons": [
+          "Overkill for notion experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for notion experiments"
+        ],
+        "highlights": [
+          "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource.",
+          "Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+          "A three-day grace period, then you can view, edit, move and export existing content but cannot add blocks; API writes that create blocks fail with HTTP 403 restricted_resource."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": "https://notion.so/?ref=XXXX"
+      },
+      {
+        "name": "Zapier vs Make",
+        "slug": "zapier-vs-make",
+        "description": "n8n: self-hosting adds a server bill plus backups, security patches and upgrades; Community lacks SSO, environments and projects (Business tier); Cloud AI beyond the plan's Assistant credits is not free. Yes: AI by Zapier can use more than one task per step, Make's AI-provider features may use more than one credit, and n8n Cloud AI is capped by the plan's Assistant credits while self-hosted AI uses your own API keys.",
+        "summary": "n8n: self-hosting adds a server bill plus backups, security patches and upgrades; Community lacks SSO, environments and projects (Business tier); Cloud AI beyond the plan's Assistant credits is not free. Yes: AI by Zapier can use more than one task per step, Make's AI-provider features may use more than one credit, and n8n Cloud AI is capped by the plan's Assistant credits while self-hosted AI uses your own API keys.",
+        "link": "https://dev.to/toolfixnotes/zapier-vs-make-vs-n8n-on-a-solo-budget-2027-pricing-task-math-47k0",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:22:13.000Z",
+        "keywords": [
+          "automation",
+          "productivity",
+          "comparison",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "automation",
+          "productivity",
+          "comparison"
+        ],
+        "pros": [
+          "Great for automation",
+          "productivity-ready automation",
+          "Great for automation"
+        ],
+        "cons": [
+          "Overkill for automation experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for automation experiments"
+        ],
+        "highlights": [
+          "This guide puts them on one scoreboard for a solo budget: December 2026 free-plan limits, paid-tier prices, and worked monthly costs for three common freelance automations.",
+          "Make: 2 active scenarios and a 15-minute minimum interval on Free; a polling trigger burns credits on every check, even when it finds nothing; prices vary by region.",
+          "The canvas has a slightly steeper learning curve.</li> <li> <strong>Pick n8n self-hosted if</strong> you can run a small server and want no per-step meter, code nodes and AI agents."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2026-12-31T13:31:05.398Z",
+    "lastUpdated": "2026-12-31T13:31:05.398Z",
+    "visibleDate": "Dec 31, 2026",
+    "url": "pages/2026-12-31-133105398-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2026-12-31-133105398-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Notion Free Plan Limits in 2027",
+      "Zapier vs Make",
+      "Free PDF and"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Notion Free Plan Limits in 2027, Zapier vs Make, Free PDF and. New launc",
+    "tools": [
+      {
+        "name": "Notion Free Plan Limits in 2027",
+        "slug": "notion-free-plan-limits-in-2027",
+        "description": "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource. Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+        "summary": "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource. Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+        "link": "https://dev.to/toolfixnotes/notion-free-plan-limits-in-2027-blocks-guests-storage-2ndd",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:27:06.000Z",
+        "keywords": [
+          "notion",
+          "productivity",
+          "tools",
+          "comparison",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "notion",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for notion",
+          "productivity-ready automation",
+          "Great for notion"
+        ],
+        "cons": [
+          "Overkill for notion experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for notion experiments"
+        ],
+        "highlights": [
+          "At the cap you get a three-day grace period; after that you can still view, edit and export existing content but cannot add blocks, and API writes fail with HTTP 403 restricted_resource.",
+          "Caveat: Notion's developer docs say old solo workspaces have no block limit, while the Help Center FAQ says solo users are limited — trust your own counter in Settings → Upgrade plan.",
+          "A three-day grace period, then you can view, edit, move and export existing content but cannot add blocks; API writes that create blocks fail with HTTP 403 restricted_resource."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": "https://notion.so/?ref=XXXX"
+      },
+      {
+        "name": "Zapier vs Make",
+        "slug": "zapier-vs-make",
+        "description": "n8n: self-hosting adds a server bill plus backups, security patches and upgrades; Community lacks SSO, environments and projects (Business tier); Cloud AI beyond the plan's Assistant credits is not free. Yes: AI by Zapier can use more than one task per step, Make's AI-provider features may use more than one credit, and n8n Cloud AI is capped by the plan's Assistant credits while self-hosted AI uses your own API keys.",
+        "summary": "n8n: self-hosting adds a server bill plus backups, security patches and upgrades; Community lacks SSO, environments and projects (Business tier); Cloud AI beyond the plan's Assistant credits is not free. Yes: AI by Zapier can use more than one task per step, Make's AI-provider features may use more than one credit, and n8n Cloud AI is capped by the plan's Assistant credits while self-hosted AI uses your own API keys.",
+        "link": "https://dev.to/toolfixnotes/zapier-vs-make-vs-n8n-on-a-solo-budget-2027-pricing-task-math-47k0",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:22:13.000Z",
+        "keywords": [
+          "automation",
+          "productivity",
+          "comparison",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "automation",
+          "productivity",
+          "comparison"
+        ],
+        "pros": [
+          "Great for automation",
+          "productivity-ready automation",
+          "Great for automation"
+        ],
+        "cons": [
+          "Overkill for automation experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for automation experiments"
+        ],
+        "highlights": [
+          "This guide puts them on one scoreboard for a solo budget: December 2026 free-plan limits, paid-tier prices, and worked monthly costs for three common freelance automations.",
+          "Make: 2 active scenarios and a 15-minute minimum interval on Free; a polling trigger burns credits on every check, even when it finds nothing; prices vary by region.",
+          "The canvas has a slightly steeper learning curve.</li> <li> <strong>Pick n8n self-hosted if</strong> you can run a small server and want no per-step meter, code nodes and AI agents."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Free PDF and",
+        "slug": "free-pdf-and",
+        "description": "The same toolbox includes image compression, case conversion, word counting and quick unit conversions, all running in the browser.</p> <p>Small, focused utilities like these keep everyday document work fast.</p> No sign-up needed.</p> <p>When I need to combine documents, I use a <a href=\"https://theconvertertool.com/\" rel=\"noopener noreferrer\">Merge PDF tool</a> instead of installing desktop software.",
+        "summary": "The same toolbox includes image compression, case conversion, word counting and quick unit conversions, all running in the browser.</p> <p>Small, focused utilities like these keep everyday document work fast.</p> No sign-up needed.</p> <p>When I need to combine documents, I use a <a href=\"https://theconvertertool.com/\" rel=\"noopener noreferrer\">Merge PDF tool</a> instead of installing desktop software.",
+        "link": "https://dev.to/theconvertertool/free-pdf-and-image-tools-that-run-in-your-browser-3c46",
+        "source": "Dev.to Tools",
+        "isoDate": "2026-12-31T13:19:01.000Z",
+        "keywords": [
+          "tools",
+          "dev",
+          "saas",
+          "software",
+          "productivity",
+          "irtaza"
+        ],
+        "useCases": [
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "pros": [
+          "Great for tools",
+          "dev-ready automation",
+          "Great for tools"
+        ],
+        "cons": [
+          "Overkill for tools experiments",
+          "Needs extra setup for dev workflows",
+          "Overkill for tools experiments"
+        ],
+        "highlights": [
+          "No sign-up needed.</p> <p>When I need to combine documents, I use a <a href=\"https://theconvertertool.com/\" rel=\"noopener noreferrer\">Merge PDF tool</a> instead of installing desktop software.",
+          "The same toolbox includes image compression, case conversion, word counting and quick unit conversions, all running in the browser.",
+          "I built a collection of free browser-based tools for PDFs, images, text and everyday calculations."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-30T13:12:59.797Z",
     "lastUpdated": "2026-12-30T13:12:59.797Z",
     "visibleDate": "Dec 30, 2026",

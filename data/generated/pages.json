@@ -7,6 +7,691 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2027-01-01T13:59:15.991Z",
+    "lastUpdated": "2027-01-01T13:59:15.991Z",
+    "visibleDate": "Jan 1, 2027",
+    "url": "pages/2027-01-01-135915991-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2027-01-01-135915991-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Show DEV",
+      "Best bank statement converters for bookkeepers in 2027",
+      "5 Free Online"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include Show DEV, Best bank statement converters for bookkeepers in 2027, 5 Free O",
+    "tools": [
+      {
+        "name": "Show DEV",
+        "slug": "show-dev",
+        "description": "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast. Half of those sites want a sign-up, and some quietly upload your files to a server.",
+        "summary": "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast. Half of those sites want a sign-up, and some quietly upload your files to a server.",
+        "link": "https://dev.to/toolninjas/show-dev-toolninjas-free-browser-tools-for-the-small-jobs-between-real-work-5d6g",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:48:16.000Z",
+        "keywords": [
+          "showdev",
+          "webdev",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "showdev",
+          "webdev",
+          "productivity"
+        ],
+        "pros": [
+          "Great for showdev",
+          "webdev-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast.",
+          "Half of those sites want a sign-up, and some quietly upload your files to a server.",
+          "ToolNinjas is our attempt at one tidy place for those jobs."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Best bank statement converters for bookkeepers in 2027",
+        "slug": "best-bank-statement-converters-for-bookkeepers-in-2027",
+        "description": "Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover. Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover.",
+        "summary": "Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover. Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover.",
+        "link": "https://dev.to/tietrace/best-bank-statement-converters-for-bookkeepers-in-2027-ten-tools-compared-on-their-own-pages-1o9g",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:38:32.000Z",
+        "keywords": [
+          "accounting",
+          "bookkeeping",
+          "tools",
+          "smallbusiness",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "accounting",
+          "bookkeeping",
+          "tools"
+        ],
+        "pros": [
+          "Great for accounting",
+          "bookkeeping-ready automation",
+          "Great for accounting"
+        ],
+        "cons": [
+          "Overkill for accounting experiments",
+          "Needs extra setup for bookkeeping workflows",
+          "Overkill for accounting experiments"
+        ],
+        "highlights": [
+          "We did not run a single corrupted statement through all ten tools - that would need a paid account with each - so no tool is given a score out of ten and no review count is made up.",
+          "If you want the cheapest route for digital English PDFs, WaveSpeed is free with no page limit, and FlowParse's free tier gives 10 pages a month with QBO, Xero and OFX exports.",
+          "We did not run a single corrupted statement through all ten tools - that would need a paid account with each - so no tool is given a score out of ten and no review count is made up."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "5 Free Online",
+        "slug": "5-free-online",
+        "description": "Its homepage points readers to the PTA portal and the 668 SMS service for confirming SIMs registered in their own name.</p> <p>Treat any third-party claim to reveal a stranger's complete identity with scepticism. The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+        "summary": "Its homepage points readers to the PTA portal and the 668 SMS service for confirming SIMs registered in their own name.</p> <p>Treat any third-party claim to reveal a stranger's complete identity with scepticism. The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+        "link": "https://dev.to/freeonlinetools/5-free-online-tools-for-documents-tiktok-media-and-sim-safety-checks-17c4",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:19:40.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+          "The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+          "SimDeta also focuses on Pakistan SIM information, with guides on CNIC checks, network-specific questions, blocking unknown calls, and the risks of unofficial SIM-data apps and websites."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "I Built 4",
+        "slug": "i-built-4",
+        "description": "RETURNING).</p> <ol> <li>Live Webhook Inspector &amp; Tester (tempgo.app/webhook) Gives you a unique capture URL (/api/hook/) accepting POST, GET, PUT, PATCH, DELETE, and HEAD. Zero-Knowledge Burn-After-Reading Secret Notes (tempgo.app/secret) How the encryption stays genuinely zero-knowledge: Encryption runs 100% in the browser via the Web Crypto API (AES-256-GCM).",
+        "summary": "RETURNING).</p> <ol> <li>Live Webhook Inspector &amp; Tester (tempgo.app/webhook) Gives you a unique capture URL (/api/hook/) accepting POST, GET, PUT, PATCH, DELETE, and HEAD. Zero-Knowledge Burn-After-Reading Secret Notes (tempgo.app/secret) How the encryption stays genuinely zero-knowledge: Encryption runs 100% in the browser via the Web Crypto API (AES-256-GCM).",
+        "link": "https://dev.to/tempgo_mail/i-built-4-free-zero-signup-privacy-dev-tools-in-one-app-temp-email-e2e-secret-notes-webhook-36h5",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:19:06.000Z",
+        "keywords": [
+          "privacy",
+          "showdev",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "privacy",
+          "showdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for privacy",
+          "showdev-ready automation",
+          "Great for privacy"
+        ],
+        "cons": [
+          "Overkill for privacy experiments",
+          "Needs extra setup for showdev workflows",
+          "Overkill for privacy experiments"
+        ],
+        "highlights": [
+          "Zero-Knowledge Burn-After-Reading Secret Notes (tempgo.app/secret) How the encryption stays genuinely zero-knowledge: Encryption runs 100% in the browser via the Web Crypto API (AES-256-GCM).",
+          "RETURNING).</p> <ol> <li>Live Webhook Inspector &amp; Tester (tempgo.app/webhook) Gives you a unique capture URL (/api/hook/) accepting POST, GET, PUT, PATCH, DELETE, and HEAD.",
+          "Try all four free at https://tempgo.app — and check out the short developer guides at tempgo.app/guides! Feedback, bug reports, and edge-case ideas are always welcome in the comments."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to keep SSH keys off your laptop with YubiKey and 1Password",
+        "slug": "how-to-keep-ssh-keys-off-your-laptop-with-yubikey-and-1password",
+        "description": "Both approaches move the signing operation somewhere your filesystem cannot casually leak it: a FIDO2 credential on a USB key, or an encrypted vault that hands signatures to a local agent socket. It means two narrower things: no plaintext private key at rest on a disk that gets backed up, synced, imaged, or stolen, and a signing step that you can gate with a physical touch or a PIN.",
+        "summary": "Both approaches move the signing operation somewhere your filesystem cannot casually leak it: a FIDO2 credential on a USB key, or an encrypted vault that hands signatures to a local agent socket. It means two narrower things: no plaintext private key at rest on a disk that gets backed up, synced, imaged, or stolen, and a signing step that you can gate with a physical touch or a PIN.",
+        "link": "https://dev.to/guang_diyuzhi_74b0fec2c09/how-to-keep-ssh-keys-off-your-laptop-with-yubikey-and-1password-3-4cad",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:06:00.000Z",
+        "keywords": [
+          "programming",
+          "webdev",
+          "tools",
+          "productivity",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "programming",
+          "webdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "webdev-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "Both approaches move the signing operation somewhere your filesystem cannot casually leak it: a FIDO2 credential on a USB key, or an encrypted vault that hands signatures to a local agent socket.",
+          "It means two narrower things: no plaintext private key at rest on a disk that gets backed up, synced, imaged, or stolen, and a signing step that you can gate with a physical touch or a PIN.",
+          "If you are already running a short-lived SSH certificate setup with a proper CA, you may be solving a different problem — see our notes on sandboxing and trust boundaries for the adjacent argument."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2027-01-01T13:59:15.991Z",
+    "lastUpdated": "2027-01-01T13:59:15.991Z",
+    "visibleDate": "Jan 1, 2027",
+    "url": "pages/2027-01-01-135915991-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2027-01-01-135915991-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Show DEV",
+      "Best bank statement converters for bookkeepers in 2027",
+      "5 Free Online"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include Show DEV, Best bank statement converters for bookkeepers in 2027, ",
+    "tools": [
+      {
+        "name": "Show DEV",
+        "slug": "show-dev",
+        "description": "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast. Half of those sites want a sign-up, and some quietly upload your files to a server.",
+        "summary": "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast. Half of those sites want a sign-up, and some quietly upload your files to a server.",
+        "link": "https://dev.to/toolninjas/show-dev-toolninjas-free-browser-tools-for-the-small-jobs-between-real-work-5d6g",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:48:16.000Z",
+        "keywords": [
+          "showdev",
+          "webdev",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "showdev",
+          "webdev",
+          "productivity"
+        ],
+        "pros": [
+          "Great for showdev",
+          "webdev-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast.",
+          "Half of those sites want a sign-up, and some quietly upload your files to a server.",
+          "ToolNinjas is our attempt at one tidy place for those jobs."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Best bank statement converters for bookkeepers in 2027",
+        "slug": "best-bank-statement-converters-for-bookkeepers-in-2027",
+        "description": "Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover. Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover.",
+        "summary": "Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover. Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover.",
+        "link": "https://dev.to/tietrace/best-bank-statement-converters-for-bookkeepers-in-2027-ten-tools-compared-on-their-own-pages-1o9g",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:38:32.000Z",
+        "keywords": [
+          "accounting",
+          "bookkeeping",
+          "tools",
+          "smallbusiness",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "accounting",
+          "bookkeeping",
+          "tools"
+        ],
+        "pros": [
+          "Great for accounting",
+          "bookkeeping-ready automation",
+          "Great for accounting"
+        ],
+        "cons": [
+          "Overkill for accounting experiments",
+          "Needs extra setup for bookkeeping workflows",
+          "Overkill for accounting experiments"
+        ],
+        "highlights": [
+          "We did not run a single corrupted statement through all ten tools - that would need a paid account with each - so no tool is given a score out of ten and no review count is made up.",
+          "If you want the cheapest route for digital English PDFs, WaveSpeed is free with no page limit, and FlowParse's free tier gives 10 pages a month with QBO, Xero and OFX exports.",
+          "We did not run a single corrupted statement through all ten tools - that would need a paid account with each - so no tool is given a score out of ten and no review count is made up."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "5 Free Online",
+        "slug": "5-free-online",
+        "description": "Its homepage points readers to the PTA portal and the 668 SMS service for confirming SIMs registered in their own name.</p> <p>Treat any third-party claim to reveal a stranger's complete identity with scepticism. The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+        "summary": "Its homepage points readers to the PTA portal and the 668 SMS service for confirming SIMs registered in their own name.</p> <p>Treat any third-party claim to reveal a stranger's complete identity with scepticism. The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+        "link": "https://dev.to/freeonlinetools/5-free-online-tools-for-documents-tiktok-media-and-sim-safety-checks-17c4",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:19:40.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+          "The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+          "SimDeta also focuses on Pakistan SIM information, with guides on CNIC checks, network-specific questions, blocking unknown calls, and the risks of unofficial SIM-data apps and websites."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "I Built 4",
+        "slug": "i-built-4",
+        "description": "RETURNING).</p> <ol> <li>Live Webhook Inspector &amp; Tester (tempgo.app/webhook) Gives you a unique capture URL (/api/hook/) accepting POST, GET, PUT, PATCH, DELETE, and HEAD. Zero-Knowledge Burn-After-Reading Secret Notes (tempgo.app/secret) How the encryption stays genuinely zero-knowledge: Encryption runs 100% in the browser via the Web Crypto API (AES-256-GCM).",
+        "summary": "RETURNING).</p> <ol> <li>Live Webhook Inspector &amp; Tester (tempgo.app/webhook) Gives you a unique capture URL (/api/hook/) accepting POST, GET, PUT, PATCH, DELETE, and HEAD. Zero-Knowledge Burn-After-Reading Secret Notes (tempgo.app/secret) How the encryption stays genuinely zero-knowledge: Encryption runs 100% in the browser via the Web Crypto API (AES-256-GCM).",
+        "link": "https://dev.to/tempgo_mail/i-built-4-free-zero-signup-privacy-dev-tools-in-one-app-temp-email-e2e-secret-notes-webhook-36h5",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:19:06.000Z",
+        "keywords": [
+          "privacy",
+          "showdev",
+          "tools",
+          "webdev",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "privacy",
+          "showdev",
+          "tools"
+        ],
+        "pros": [
+          "Great for privacy",
+          "showdev-ready automation",
+          "Great for privacy"
+        ],
+        "cons": [
+          "Overkill for privacy experiments",
+          "Needs extra setup for showdev workflows",
+          "Overkill for privacy experiments"
+        ],
+        "highlights": [
+          "Zero-Knowledge Burn-After-Reading Secret Notes (tempgo.app/secret) How the encryption stays genuinely zero-knowledge: Encryption runs 100% in the browser via the Web Crypto API (AES-256-GCM).",
+          "RETURNING).</p> <ol> <li>Live Webhook Inspector &amp; Tester (tempgo.app/webhook) Gives you a unique capture URL (/api/hook/) accepting POST, GET, PUT, PATCH, DELETE, and HEAD.",
+          "Try all four free at https://tempgo.app — and check out the short developer guides at tempgo.app/guides! Feedback, bug reports, and edge-case ideas are always welcome in the comments."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2027-01-01T13:59:15.991Z",
+    "lastUpdated": "2027-01-01T13:59:15.991Z",
+    "visibleDate": "Jan 1, 2027",
+    "url": "pages/2027-01-01-135915991-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2027-01-01-135915991-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Show DEV",
+      "Best bank statement converters for bookkeepers in 2027"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include Show DEV, Best bank statement converters for book",
+    "tools": [
+      {
+        "name": "Show DEV",
+        "slug": "show-dev",
+        "description": "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast. Half of those sites want a sign-up, and some quietly upload your files to a server.",
+        "summary": "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast. Half of those sites want a sign-up, and some quietly upload your files to a server.",
+        "link": "https://dev.to/toolninjas/show-dev-toolninjas-free-browser-tools-for-the-small-jobs-between-real-work-5d6g",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:48:16.000Z",
+        "keywords": [
+          "showdev",
+          "webdev",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "showdev",
+          "webdev",
+          "productivity"
+        ],
+        "pros": [
+          "Great for showdev",
+          "webdev-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast.",
+          "Half of those sites want a sign-up, and some quietly upload your files to a server.",
+          "ToolNinjas is our attempt at one tidy place for those jobs."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Best bank statement converters for bookkeepers in 2027",
+        "slug": "best-bank-statement-converters-for-bookkeepers-in-2027",
+        "description": "Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover. Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover.",
+        "summary": "Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover. Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover.",
+        "link": "https://dev.to/tietrace/best-bank-statement-converters-for-bookkeepers-in-2027-ten-tools-compared-on-their-own-pages-1o9g",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:38:32.000Z",
+        "keywords": [
+          "accounting",
+          "bookkeeping",
+          "tools",
+          "smallbusiness",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "accounting",
+          "bookkeeping",
+          "tools"
+        ],
+        "pros": [
+          "Great for accounting",
+          "bookkeeping-ready automation",
+          "Great for accounting"
+        ],
+        "cons": [
+          "Overkill for accounting experiments",
+          "Needs extra setup for bookkeeping workflows",
+          "Overkill for accounting experiments"
+        ],
+        "highlights": [
+          "We did not run a single corrupted statement through all ten tools - that would need a paid account with each - so no tool is given a score out of ten and no review count is made up.",
+          "If you want the cheapest route for digital English PDFs, WaveSpeed is free with no page limit, and FlowParse's free tier gives 10 pages a month with QBO, Xero and OFX exports.",
+          "We did not run a single corrupted statement through all ten tools - that would need a paid account with each - so no tool is given a score out of ten and no review count is made up."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2027-01-01T13:59:15.991Z",
+    "lastUpdated": "2027-01-01T13:59:15.991Z",
+    "visibleDate": "Jan 1, 2027",
+    "url": "pages/2027-01-01-135915991-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2027-01-01-135915991-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "Show DEV",
+      "Best bank statement converters for bookkeepers in 2027",
+      "5 Free Online"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include Show DEV, Best bank statement converters for bookkeepers in 2027, 5 Free",
+    "tools": [
+      {
+        "name": "Show DEV",
+        "slug": "show-dev",
+        "description": "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast. Half of those sites want a sign-up, and some quietly upload your files to a server.",
+        "summary": "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast. Half of those sites want a sign-up, and some quietly upload your files to a server.",
+        "link": "https://dev.to/toolninjas/show-dev-toolninjas-free-browser-tools-for-the-small-jobs-between-real-work-5d6g",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:48:16.000Z",
+        "keywords": [
+          "showdev",
+          "webdev",
+          "productivity",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "showdev",
+          "webdev",
+          "productivity"
+        ],
+        "pros": [
+          "Great for showdev",
+          "webdev-ready automation",
+          "Great for showdev"
+        ],
+        "cons": [
+          "Overkill for showdev experiments",
+          "Needs extra setup for webdev workflows",
+          "Overkill for showdev experiments"
+        ],
+        "highlights": [
+          "Every developer has a folder of bookmarks for tiny jobs: pretty-print some JSON, peek inside a CSV, shrink a screenshot before it goes into a README, check whether that grey text passes contrast.",
+          "Half of those sites want a sign-up, and some quietly upload your files to a server.",
+          "ToolNinjas is our attempt at one tidy place for those jobs."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Best bank statement converters for bookkeepers in 2027",
+        "slug": "best-bank-statement-converters-for-bookkeepers-in-2027",
+        "description": "Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover. Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover.",
+        "summary": "Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover. Second, the older per-page pricing stayed expensive: AutoEntry still bills 3 credits on every uploaded page with 90-day expiry, and Dext still counts one sheet on every page processed with no rollover.",
+        "link": "https://dev.to/tietrace/best-bank-statement-converters-for-bookkeepers-in-2027-ten-tools-compared-on-their-own-pages-1o9g",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:38:32.000Z",
+        "keywords": [
+          "accounting",
+          "bookkeeping",
+          "tools",
+          "smallbusiness",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "accounting",
+          "bookkeeping",
+          "tools"
+        ],
+        "pros": [
+          "Great for accounting",
+          "bookkeeping-ready automation",
+          "Great for accounting"
+        ],
+        "cons": [
+          "Overkill for accounting experiments",
+          "Needs extra setup for bookkeeping workflows",
+          "Overkill for accounting experiments"
+        ],
+        "highlights": [
+          "We did not run a single corrupted statement through all ten tools - that would need a paid account with each - so no tool is given a score out of ten and no review count is made up.",
+          "If you want the cheapest route for digital English PDFs, WaveSpeed is free with no page limit, and FlowParse's free tier gives 10 pages a month with QBO, Xero and OFX exports.",
+          "We did not run a single corrupted statement through all ten tools - that would need a paid account with each - so no tool is given a score out of ten and no review count is made up."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "5 Free Online",
+        "slug": "5-free-online",
+        "description": "Its homepage points readers to the PTA portal and the 668 SMS service for confirming SIMs registered in their own name.</p> <p>Treat any third-party claim to reveal a stranger's complete identity with scepticism. The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+        "summary": "Its homepage points readers to the PTA portal and the 668 SMS service for confirming SIMs registered in their own name.</p> <p>Treat any third-party claim to reveal a stranger's complete identity with scepticism. The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+        "link": "https://dev.to/freeonlinetools/5-free-online-tools-for-documents-tiktok-media-and-sim-safety-checks-17c4",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-01T13:19:40.000Z",
+        "keywords": [
+          "webdev",
+          "productivity",
+          "tools",
+          "dev",
+          "saas",
+          "software"
+        ],
+        "useCases": [
+          "webdev",
+          "productivity",
+          "tools"
+        ],
+        "pros": [
+          "Great for webdev",
+          "productivity-ready automation",
+          "Great for webdev"
+        ],
+        "cons": [
+          "Overkill for webdev experiments",
+          "Needs extra setup for productivity workflows",
+          "Overkill for webdev experiments"
+        ],
+        "highlights": [
+          "The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+          "The official PTA service is designed to tell you the number of SIMs registered against your own CNIC, broken down by operator; it does not publicly reveal another person's name, address, or CNIC.",
+          "SimDeta also focuses on Pakistan SIM information, with guides on CNIC checks, network-specific questions, blocking unknown calls, and the risks of unofficial SIM-data apps and websites."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2026-12-31T13:31:05.398Z",
     "lastUpdated": "2026-12-31T13:31:05.398Z",
     "visibleDate": "Dec 31, 2026",

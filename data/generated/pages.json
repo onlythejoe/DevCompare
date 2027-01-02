@@ -7,6 +7,679 @@
     "description": "Daily curated picks for developer tools that accelerate workflows.",
     "summary": "Productivity stacks that keep developer teams in sync.",
     "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
+    "publishedDate": "2027-01-02T12:40:38.410Z",
+    "lastUpdated": "2027-01-02T12:40:38.410Z",
+    "visibleDate": "Jan 2, 2027",
+    "url": "pages/2027-01-02-124038410-best-dev-tools-for-productivity.html",
+    "markdownPath": "data/generated/markdown/2027-01-02-124038410-best-dev-tools-for-productivity.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "The quality gate is the product",
+      "Setting the Context",
+      "How to Use"
+    ],
+    "metaDescription": "Daily curated picks for developer tools that accelerate workflows. Highlights include The quality gate is the product, Setting the Context, How to Use. Producti",
+    "tools": [
+      {
+        "name": "The quality gate is the product",
+        "slug": "the-quality-gate-is-the-product",
+        "description": "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable. <p>Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+        "summary": "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable. <p>Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+        "link": "https://dev.to/hexiangle_story/the-quality-gate-is-the-product-local-ocr-without-silently-shipping-garbage-1p5a",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T12:26:13.000Z",
+        "keywords": [
+          "programming",
+          "software",
+          "tools",
+          "dev",
+          "saas",
+          "productivity"
+        ],
+        "useCases": [
+          "programming",
+          "software",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "software-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for software workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable.",
+          "Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+          "The hard part is what happens when the page contains Devanagari mixed with English, faint pencil, or a rotated phone photo."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Setting the Context",
+        "slug": "setting-the-context",
+        "description": "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults. Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+        "summary": "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults. Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+        "link": "https://dev.to/mtbdorion/setting-the-context-window-after-switching-models-in-codex-cli-2ida",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T12:10:26.000Z",
+        "keywords": [
+          "ai",
+          "cli",
+          "llm",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "cli",
+          "llm"
+        ],
+        "pros": [
+          "Great for ai",
+          "cli-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for cli workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults.",
+          "Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+          "Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Use",
+        "slug": "how-to-use",
+        "description": "Work out the text first, because the character limits are tight: Row Limit Placeholder Top 10 characters 20th Middle 12 characters CENTURY Bottom 12 characters STUDIOS Only the bottom row is required. If it still doesn't fit, email them, since they take requests for longer text.</p> <p><strong>Are there other intro creator themes?</strong><br> More than 30, including Star Wars, Universal and Netflix styles.",
+        "summary": "Work out the text first, because the character limits are tight: Row Limit Placeholder Top 10 characters 20th Middle 12 characters CENTURY Bottom 12 characters STUDIOS Only the bottom row is required. If it still doesn't fit, email them, since they take requests for longer text.</p> <p><strong>Are there other intro creator themes?</strong><br> More than 30, including Star Wars, Universal and Netflix styles.",
+        "link": "https://dev.to/illeanavoviews/how-to-use-a-20th-century-fox-intro-maker-intro-creator-walkthrough-21l7",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T11:59:19.000Z",
+        "keywords": [
+          "tutorial",
+          "video",
+          "youtube",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "tutorial",
+          "video",
+          "youtube"
+        ],
+        "pros": [
+          "Great for tutorial",
+          "video-ready automation",
+          "Great for tutorial"
+        ],
+        "cons": [
+          "Overkill for tutorial experiments",
+          "Needs extra setup for video workflows",
+          "Overkill for tutorial experiments"
+        ],
+        "highlights": [
+          "The look and the fanfare belong to a real studio, and Stargazer's own FAQ says the videos may contain copyrighted audio or visuals and asks you to judge your own use.",
+          "The look and the fanfare belong to a real studio, and Stargazer's own FAQ says the videos may contain copyrighted audio or visuals and asks you to judge your own use.",
+          "If a day goes by with nothing, check spam first and then write to <a href=\"mailto:contact@gostargazer.com\">contact@gostargazer.com</a>.</p> <p>You get an MP4 (H.264) with the audio already in it."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Ajax is a",
+        "slug": "ajax-is-a",
+        "description": "Article URL: https://data.pewdiepie.com/ Comments URL: https://news.ycombinator.com/item?id=51159124 Points: 46 # Comments: 17",
+        "summary": "Article URL: https://data.pewdiepie.com/ Comments URL: https://news.ycombinator.com/item?id=51159124 Points: 46 # Comments: 17",
+        "link": "https://data.pewdiepie.com/",
+        "source": "Hacker News",
+        "isoDate": "2027-01-02T11:58:16.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Teaching Novice Computing",
+        "slug": "teaching-novice-computing",
+        "description": "Article URL: https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/ Comments URL: https://news.ycombinator.com/item?id=51159069 Points: 11 # Comments: 1",
+        "summary": "Article URL: https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/ Comments URL: https://news.ycombinator.com/item?id=51159069 Points: 11 # Comments: 1",
+        "link": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+        "source": "Hacker News",
+        "isoDate": "2027-01-02T11:48:35.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "top-software-for-remote-debugging",
+    "title": "Top Software for Remote Debugging and Observability",
+    "type": "top-software",
+    "focus": "Debugging & Observability",
+    "description": "The most cited tools for tracing, remote debugging, and incident analysis.",
+    "summary": "Reliable remote debugging minimizes downtime and cognitive load.",
+    "conclusion": "Combine teleportation-like tooling with rich traces to spot regressions sooner.",
+    "publishedDate": "2027-01-02T12:40:38.410Z",
+    "lastUpdated": "2027-01-02T12:40:38.410Z",
+    "visibleDate": "Jan 2, 2027",
+    "url": "pages/2027-01-02-124038410-top-software-for-remote-debugging.html",
+    "markdownPath": "data/generated/markdown/2027-01-02-124038410-top-software-for-remote-debugging.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "The quality gate is the product",
+      "Setting the Context",
+      "How to Use"
+    ],
+    "metaDescription": "The most cited tools for tracing, remote debugging, and incident analysis. Highlights include The quality gate is the product, Setting the Context, How to Use. ",
+    "tools": [
+      {
+        "name": "The quality gate is the product",
+        "slug": "the-quality-gate-is-the-product",
+        "description": "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable. <p>Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+        "summary": "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable. <p>Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+        "link": "https://dev.to/hexiangle_story/the-quality-gate-is-the-product-local-ocr-without-silently-shipping-garbage-1p5a",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T12:26:13.000Z",
+        "keywords": [
+          "programming",
+          "software",
+          "tools",
+          "dev",
+          "saas",
+          "productivity"
+        ],
+        "useCases": [
+          "programming",
+          "software",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "software-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for software workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable.",
+          "Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+          "The hard part is what happens when the page contains Devanagari mixed with English, faint pencil, or a rotated phone photo."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Setting the Context",
+        "slug": "setting-the-context",
+        "description": "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults. Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+        "summary": "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults. Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+        "link": "https://dev.to/mtbdorion/setting-the-context-window-after-switching-models-in-codex-cli-2ida",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T12:10:26.000Z",
+        "keywords": [
+          "ai",
+          "cli",
+          "llm",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "cli",
+          "llm"
+        ],
+        "pros": [
+          "Great for ai",
+          "cli-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for cli workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults.",
+          "Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+          "Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Use",
+        "slug": "how-to-use",
+        "description": "Work out the text first, because the character limits are tight: Row Limit Placeholder Top 10 characters 20th Middle 12 characters CENTURY Bottom 12 characters STUDIOS Only the bottom row is required. If it still doesn't fit, email them, since they take requests for longer text.</p> <p><strong>Are there other intro creator themes?</strong><br> More than 30, including Star Wars, Universal and Netflix styles.",
+        "summary": "Work out the text first, because the character limits are tight: Row Limit Placeholder Top 10 characters 20th Middle 12 characters CENTURY Bottom 12 characters STUDIOS Only the bottom row is required. If it still doesn't fit, email them, since they take requests for longer text.</p> <p><strong>Are there other intro creator themes?</strong><br> More than 30, including Star Wars, Universal and Netflix styles.",
+        "link": "https://dev.to/illeanavoviews/how-to-use-a-20th-century-fox-intro-maker-intro-creator-walkthrough-21l7",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T11:59:19.000Z",
+        "keywords": [
+          "tutorial",
+          "video",
+          "youtube",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "tutorial",
+          "video",
+          "youtube"
+        ],
+        "pros": [
+          "Great for tutorial",
+          "video-ready automation",
+          "Great for tutorial"
+        ],
+        "cons": [
+          "Overkill for tutorial experiments",
+          "Needs extra setup for video workflows",
+          "Overkill for tutorial experiments"
+        ],
+        "highlights": [
+          "The look and the fanfare belong to a real studio, and Stargazer's own FAQ says the videos may contain copyrighted audio or visuals and asks you to judge your own use.",
+          "The look and the fanfare belong to a real studio, and Stargazer's own FAQ says the videos may contain copyrighted audio or visuals and asks you to judge your own use.",
+          "If a day goes by with nothing, check spam first and then write to <a href=\"mailto:contact@gostargazer.com\">contact@gostargazer.com</a>.</p> <p>You get an MP4 (H.264) with the audio already in it."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Ajax is a",
+        "slug": "ajax-is-a",
+        "description": "Article URL: https://data.pewdiepie.com/ Comments URL: https://news.ycombinator.com/item?id=51159124 Points: 46 # Comments: 17",
+        "summary": "Article URL: https://data.pewdiepie.com/ Comments URL: https://news.ycombinator.com/item?id=51159124 Points: 46 # Comments: 17",
+        "link": "https://data.pewdiepie.com/",
+        "source": "Hacker News",
+        "isoDate": "2027-01-02T11:58:16.000Z",
+        "keywords": [
+          "dev",
+          "tools",
+          "saas",
+          "software",
+          "productivity",
+          "url"
+        ],
+        "useCases": [
+          "dev",
+          "tools",
+          "saas"
+        ],
+        "pros": [
+          "Great for dev",
+          "tools-ready automation",
+          "Great for dev"
+        ],
+        "cons": [
+          "Overkill for dev experiments",
+          "Needs extra setup for tools workflows",
+          "Overkill for dev experiments"
+        ],
+        "highlights": [],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "gitpod-vscode-comparison",
+    "title": "Gitpod vs. VS Code: Browser IDE vs. Desktop Power",
+    "type": "comparison",
+    "focus": "IDE Experience",
+    "description": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience.",
+    "summary": "Gitpod brings zero-config workspaces while VS Code offers fine-grained extensions.",
+    "conclusion": "Use Gitpod when environment parity matters and VS Code when hardware access is critical.",
+    "publishedDate": "2027-01-02T12:40:38.410Z",
+    "lastUpdated": "2027-01-02T12:40:38.410Z",
+    "visibleDate": "Jan 2, 2027",
+    "url": "pages/2027-01-02-124038410-gitpod-vscode-comparison.html",
+    "markdownPath": "data/generated/markdown/2027-01-02-124038410-gitpod-vscode-comparison.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "The quality gate is the product",
+      "Setting the Context"
+    ],
+    "metaDescription": "Compare the browser-first Gitpod workspaces with the desktop Visual Studio Code experience. Highlights include The quality gate is the product, Setting the Cont",
+    "tools": [
+      {
+        "name": "The quality gate is the product",
+        "slug": "the-quality-gate-is-the-product",
+        "description": "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable. <p>Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+        "summary": "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable. <p>Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+        "link": "https://dev.to/hexiangle_story/the-quality-gate-is-the-product-local-ocr-without-silently-shipping-garbage-1p5a",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T12:26:13.000Z",
+        "keywords": [
+          "programming",
+          "software",
+          "tools",
+          "dev",
+          "saas",
+          "productivity"
+        ],
+        "useCases": [
+          "programming",
+          "software",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "software-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for software workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable.",
+          "Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+          "The hard part is what happens when the page contains Devanagari mixed with English, faint pencil, or a rotated phone photo."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Setting the Context",
+        "slug": "setting-the-context",
+        "description": "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults. Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+        "summary": "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults. Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+        "link": "https://dev.to/mtbdorion/setting-the-context-window-after-switching-models-in-codex-cli-2ida",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T12:10:26.000Z",
+        "keywords": [
+          "ai",
+          "cli",
+          "llm",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "cli",
+          "llm"
+        ],
+        "pros": [
+          "Great for ai",
+          "cli-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for cli workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults.",
+          "Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+          "Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "new-collections-this-week",
+    "title": "New Tools This Week: Fresh Releases in Dev Productivity",
+    "type": "weekly-roundup",
+    "focus": "Fresh Releases",
+    "description": "Summaries of the newest developer tools pulled from developer feeds.",
+    "summary": "New launches that are shipping with automation-friendly APIs.",
+    "conclusion": "Bookmark this page and refresh the RSS for the latest releases.",
+    "publishedDate": "2027-01-02T12:40:38.410Z",
+    "lastUpdated": "2027-01-02T12:40:38.410Z",
+    "visibleDate": "Jan 2, 2027",
+    "url": "pages/2027-01-02-124038410-new-collections-this-week.html",
+    "markdownPath": "data/generated/markdown/2027-01-02-124038410-new-collections-this-week.md",
+    "categories": [
+      {
+        "slug": "developer-productivity",
+        "name": "Developer Productivity"
+      }
+    ],
+    "toolHighlights": [
+      "The quality gate is the product",
+      "Setting the Context",
+      "How to Use"
+    ],
+    "metaDescription": "Summaries of the newest developer tools pulled from developer feeds. Highlights include The quality gate is the product, Setting the Context, How to Use. New la",
+    "tools": [
+      {
+        "name": "The quality gate is the product",
+        "slug": "the-quality-gate-is-the-product",
+        "description": "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable. <p>Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+        "summary": "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable. <p>Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+        "link": "https://dev.to/hexiangle_story/the-quality-gate-is-the-product-local-ocr-without-silently-shipping-garbage-1p5a",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T12:26:13.000Z",
+        "keywords": [
+          "programming",
+          "software",
+          "tools",
+          "dev",
+          "saas",
+          "productivity"
+        ],
+        "useCases": [
+          "programming",
+          "software",
+          "tools"
+        ],
+        "pros": [
+          "Great for programming",
+          "software-ready automation",
+          "Great for programming"
+        ],
+        "cons": [
+          "Overkill for programming experiments",
+          "Needs extra setup for software workflows",
+          "Overkill for programming experiments"
+        ],
+        "highlights": [
+          "On a tidy English handwriting sample, the local engine read 8 of 8 lines correctly and marked the job ready_for_delivery=true; the generated PDF text was searchable.",
+          "Most OCR demos stop at the happy path: a clean scan goes in, text comes out, and the screenshot looks impressive.",
+          "The hard part is what happens when the page contains Devanagari mixed with English, faint pencil, or a rotated phone photo."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "Setting the Context",
+        "slug": "setting-the-context",
+        "description": "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults. Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+        "summary": "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults. Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+        "link": "https://dev.to/mtbdorion/setting-the-context-window-after-switching-models-in-codex-cli-2ida",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T12:10:26.000Z",
+        "keywords": [
+          "ai",
+          "cli",
+          "llm",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "ai",
+          "cli",
+          "llm"
+        ],
+        "pros": [
+          "Great for ai",
+          "cli-ready automation",
+          "Great for ai"
+        ],
+        "cons": [
+          "Overkill for ai experiments",
+          "Needs extra setup for cli workflows",
+          "Overkill for ai experiments"
+        ],
+        "highlights": [
+          "When switching models in Codex CLI, first comment out any old model_context_window and model_auto_compact_token_limit entries so the new model can use its defaults.",
+          "Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted.",
+          "Otherwise, test overrides temporarily with -c: model_context_window sets the client’s budget, while model_auto_compact_token_limit independently sets when history is compacted."
+        ],
+        "pricing": "Pricing varies; check vendor site",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      },
+      {
+        "name": "How to Use",
+        "slug": "how-to-use",
+        "description": "Work out the text first, because the character limits are tight: Row Limit Placeholder Top 10 characters 20th Middle 12 characters CENTURY Bottom 12 characters STUDIOS Only the bottom row is required. If it still doesn't fit, email them, since they take requests for longer text.</p> <p><strong>Are there other intro creator themes?</strong><br> More than 30, including Star Wars, Universal and Netflix styles.",
+        "summary": "Work out the text first, because the character limits are tight: Row Limit Placeholder Top 10 characters 20th Middle 12 characters CENTURY Bottom 12 characters STUDIOS Only the bottom row is required. If it still doesn't fit, email them, since they take requests for longer text.</p> <p><strong>Are there other intro creator themes?</strong><br> More than 30, including Star Wars, Universal and Netflix styles.",
+        "link": "https://dev.to/illeanavoviews/how-to-use-a-20th-century-fox-intro-maker-intro-creator-walkthrough-21l7",
+        "source": "Dev.to Tools",
+        "isoDate": "2027-01-02T11:59:19.000Z",
+        "keywords": [
+          "tutorial",
+          "video",
+          "youtube",
+          "tools",
+          "dev",
+          "saas"
+        ],
+        "useCases": [
+          "tutorial",
+          "video",
+          "youtube"
+        ],
+        "pros": [
+          "Great for tutorial",
+          "video-ready automation",
+          "Great for tutorial"
+        ],
+        "cons": [
+          "Overkill for tutorial experiments",
+          "Needs extra setup for video workflows",
+          "Overkill for tutorial experiments"
+        ],
+        "highlights": [
+          "The look and the fanfare belong to a real studio, and Stargazer's own FAQ says the videos may contain copyrighted audio or visuals and asks you to judge your own use.",
+          "The look and the fanfare belong to a real studio, and Stargazer's own FAQ says the videos may contain copyrighted audio or visuals and asks you to judge your own use.",
+          "If a day goes by with nothing, check spam first and then write to <a href=\"mailto:contact@gostargazer.com\">contact@gostargazer.com</a>.</p> <p>You get an MP4 (H.264) with the audio already in it."
+        ],
+        "pricing": "Free tier available",
+        "mentions": 1,
+        "affiliates": [],
+        "affiliate": null
+      }
+    ]
+  },
+  {
+    "slug": "best-dev-tools-for-productivity",
+    "title": "Best Developer Tools for Productivity Workflows",
+    "type": "best-tools",
+    "focus": "Productivity & Automation",
+    "description": "Daily curated picks for developer tools that accelerate workflows.",
+    "summary": "Productivity stacks that keep developer teams in sync.",
+    "conclusion": "Pick tools that map to your delivery rhythm and instrument the workflows with APIs.",
     "publishedDate": "2027-01-01T13:59:15.991Z",
     "lastUpdated": "2027-01-01T13:59:15.991Z",
     "visibleDate": "Jan 1, 2027",
